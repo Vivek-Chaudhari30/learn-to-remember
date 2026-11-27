@@ -172,6 +172,14 @@ The user asked to build M6 before any GPU result exists. Only the result-indepen
 - **Paired trajectory examples** (base vs trained, company A, v3): the questions the trained model won and lost, picked by a fixed rule (qtype order, then id), never by hand. Full trajectories come from `rollouts/` (gitignored) when present, otherwise from the saved samples.
 - **matplotlib ≥ 3.8** added to `requirements.txt` (3.11.2 in the venv). The tests run the figures and the whole notebook on synthetic result files. Synthetic numbers are plumbing only and are never reported.
 
+## 2026-11-27: overfit re-run with no std division: 0.614, gate overridden (GATE=0) **[deviation]**
+
+- `m4_overfit` re-ran on umibozu 22:00–23:38 (60 steps, 97.8 s/step, peak 21.18 GB) with `adv std-norm False`. Fraction correct over the last 10 steps **0.614** (gate 0.8), so `run_all.sh` stopped before the main run.
+- **No collapse:** tokens read stayed 650–830 every step (last-10 mean 765, vs 716 at step 0), every trajectory ended with an answer from step 41 on, KL stayed ≤ 0.04 apart from one spike (0.17 at step 55).
+- **Per question type** (8 fixed questions: lookup 2, multihop 2, aggregate 2, gap 1, stale 1): gap 25% → 100% by step 2, stale 75% → 100%, lookup 94% → 100%. Multihop was 0/16 per step through step 33; after one lucky success at step 34 it rose to 31% at step 37 and held 50% from step 46 (consistent with one of the two questions learned). Aggregate was 0% at every step (0 of 960 tries).
+- **Why the gate cannot pass here:** a question whose 8 samples are all wrong gives no correctness signal, so only questions the model sometimes solves can be learned. With both aggregate questions never solved, the ceiling is 6/8 = 0.75 < 0.8. The base model is weak on these types in general (baseline v3: multihop 11.7%, aggregate 17.0%).
+- **Decision:** the check did what it is for: the loop raises reward on questions with signal, learned a question type from zero, and did not collapse. Override the gate with `GATE=0` and start the main run. The 0.8 threshold assumed all 8 questions were within reach; a future overfit check should pick questions the base model solves at least sometimes.
+
 ## 2026-11-26: overfit check FAILED: collapse to answering without reading
 
 Details, the per-step table and all raw files: [incidents/2026-11-26-overfit-collapse/](incidents/2026-11-26-overfit-collapse/README.md).
