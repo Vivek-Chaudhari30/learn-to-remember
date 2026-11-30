@@ -1,0 +1,1699 @@
+{
+ "meta": {
+  "adapter": null,
+  "company": "company_a",
+  "condition": "v3",
+  "date": "2026-11-25 20:27:33",
+  "device": "cuda:0",
+  "dtype": "torch.bfloat16",
+  "dtype_arg": "bf16",
+  "env": {
+   "cost_budget": 4000,
+   "cost_lambda": 0.2,
+   "max_context_tokens": 4096,
+   "max_gen_tokens": 256,
+   "max_output_tokens": 400,
+   "max_turns": 6
+  },
+  "episodes_per_rollout": 64,
+  "gen_batch": 16,
+  "git_commit": "8a6a141",
+  "gpu": "NVIDIA RTX A6000",
+  "greedy": true,
+  "host": "umibozu",
+  "limit": 32,
+  "model_id": "Qwen/Qwen3-1.7B",
+  "n_questions": 32,
+  "python": "3.12.16",
+  "seconds_per_question": 1.192575797187601,
+  "subset": "all",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.24.1",
+  "wall_seconds": 38.16242551000323
+ },
+ "rows": [
+  {
+   "answer": "The Highland Analytics account is managed by Priya Weber.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    29,
+    26,
+    43,
+    51,
+    29
+   ],
+   "gold": "Priya Weber",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0000",
+   "n_calls_total": 5,
+   "n_lookups": 4,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0717,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    187,
+    93,
+    82,
+    204
+   ],
+   "tokens_read": 566,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "search_files",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1552,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Redwood Insurance is headquartered in Toronto.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    23,
+    27,
+    29,
+    49,
+    26
+   ],
+   "gold": "Toronto",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0001",
+   "n_calls_total": 5,
+   "n_lookups": 4,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0721,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    184,
+    138,
+    72,
+    164
+   ],
+   "tokens_read": 558,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "search_files",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1519,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The client for contract C-3007 is Stonebridge Retail.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    26,
+    29,
+    16,
+    33
+   ],
+   "gold": "Stonebridge Retail",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0002",
+   "n_calls_total": 4,
+   "n_lookups": 2,
+   "n_turns": 4,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0799,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    212,
+    155
+   ],
+   "tokens_read": 402,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "no_tool_call",
+    "answer"
+   ],
+   "traj_tokens": 1302,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Contract C-7011 is linked to Project Night Flint.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    26,
+    29,
+    32
+   ],
+   "gold": "Night Flint",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0003",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.08165,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    212,
+    155
+   ],
+   "tokens_read": 367,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1235,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The contract C-4972 was signed on April 22, 2023.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    26,
+    29,
+    52,
+    23,
+    40
+   ],
+   "gold": "2023-04-22",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0004",
+   "n_calls_total": 5,
+   "n_lookups": 3,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0680500000000002,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    211,
+    117,
+    276
+   ],
+   "tokens_read": 639,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "read_file",
+    "no_tool_call",
+    "answer"
+   ],
+   "traj_tokens": 1620,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 4,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Contract C-5216 is worth $1,400,000 now.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    32,
+    55,
+    32,
+    29,
+    39
+   ],
+   "gold": "$1,400,000",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0005",
+   "n_calls_total": 5,
+   "n_lookups": 3,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.06165,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    386,
+    212,
+    118
+   ],
+   "tokens_read": 767,
+   "tools": [
+    "search_files",
+    "read_note",
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1767,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The current head of the Oslo office is Aisha Mwangi.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    23,
+    25,
+    32
+   ],
+   "gold": "Aisha Mwangi",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0006",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0852000000000002,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    172,
+    124
+   ],
+   "tokens_read": 296,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1154,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Omar Ortiz currently reports to himself.",
+   "condition": "v3",
+   "correct": false,
+   "ended": "answer",
+   "gen_lens": [
+    22,
+    26,
+    50,
+    49,
+    50,
+    26
+   ],
+   "gold": "Aisha Rossi",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0007",
+   "n_calls_total": 6,
+   "n_lookups": 5,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 0.045899999999999996,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    168,
+    195,
+    226,
+    232,
+    261
+   ],
+   "tokens_read": 1082,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "read_file",
+    "read_file",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 2129,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 6,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The office where Amara Mwangi works is the Toronto office.",
+   "condition": "v3",
+   "correct": false,
+   "ended": "answer",
+   "gen_lens": [
+    24,
+    27,
+    41,
+    51,
+    15,
+    32
+   ],
+   "gold": "Seoul",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0008",
+   "n_calls_total": 6,
+   "n_lookups": 4,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 0.06970000000000001,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    185,
+    100,
+    81,
+    205
+   ],
+   "tokens_read": 606,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "search_files",
+    "read_file",
+    "no_tool_call",
+    "answer"
+   ],
+   "traj_tokens": 1624,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Mei Ortiz holds the role of Senior Product Designer.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    22,
+    27,
+    29
+   ],
+   "gold": "Senior Product Designer",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0009",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0826500000000001,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    170,
+    177
+   ],
+   "tokens_read": 347,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1202,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Lina Nolan's start date is 2018-04-09.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    22,
+    26,
+    37
+   ],
+   "gold": "2018-04-09",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0010",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0845,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    136,
+    174
+   ],
+   "tokens_read": 310,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1172,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Ana Garcia is on the Analytics team.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    21,
+    27,
+    27,
+    49,
+    26
+   ],
+   "gold": "Analytics",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0011",
+   "n_calls_total": 5,
+   "n_lookups": 4,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0741500000000002,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    163,
+    105,
+    77,
+    172
+   ],
+   "tokens_read": 517,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "search_files",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1474,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The current budget of Project Condor is $3,380,000.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    29,
+    25,
+    43,
+    50,
+    37
+   ],
+   "gold": "$3,380,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0012",
+   "n_calls_total": 5,
+   "n_lookups": 4,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.05245,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    194,
+    196,
+    356,
+    205
+   ],
+   "tokens_read": 951,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "search_files",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1946,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The client for Project Sequoia is Riverbend Media.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    23,
+    26,
+    14,
+    31
+   ],
+   "gold": "Riverbend Media",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0013",
+   "n_calls_total": 4,
+   "n_lookups": 2,
+   "n_turns": 4,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0783500000000001,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    196,
+    202
+   ],
+   "tokens_read": 433,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "no_tool_call",
+    "answer"
+   ],
+   "traj_tokens": 1321,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The Project Red Nebula is scheduled to be completed by 2024-06-08.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    29,
+    51,
+    23,
+    26,
+    24,
+    41
+   ],
+   "gold": "2024-06-08",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0014",
+   "n_calls_total": 6,
+   "n_lookups": 3,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0594000000000001,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    345,
+    184,
+    201
+   ],
+   "tokens_read": 812,
+   "tools": [
+    "search_files",
+    "read_note",
+    "search_notes",
+    "read_note",
+    "no_tool_call",
+    "answer"
+   ],
+   "traj_tokens": 1834,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The person responsible for Project Quartz is Zara Ferreira.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    27,
+    24,
+    30
+   ],
+   "gold": "Zara Ferreira",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0015",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0811000000000002,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    185,
+    193
+   ],
+   "tokens_read": 378,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1238,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The start date of Project Night Flint is 2024-02-25.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    22,
+    26,
+    21,
+    38
+   ],
+   "gold": "2024-02-25",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0016",
+   "n_calls_total": 4,
+   "n_lookups": 2,
+   "n_turns": 4,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.07865,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    195,
+    197
+   ],
+   "tokens_read": 427,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "no_tool_call",
+    "answer"
+   ],
+   "traj_tokens": 1324,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Project Ibis is completed.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    28,
+    25,
+    50,
+    50,
+    49,
+    24
+   ],
+   "gold": "completed",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0017",
+   "n_calls_total": 6,
+   "n_lookups": 5,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0398,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    195,
+    197,
+    264,
+    268,
+    280
+   ],
+   "tokens_read": 1204,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "read_file",
+    "read_file",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 2261,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 6,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The team responsible for Project Night Flint is Payments.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    22,
+    26,
+    11,
+    28
+   ],
+   "gold": "Payments",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0018",
+   "n_calls_total": 4,
+   "n_lookups": 2,
+   "n_turns": 4,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.07865,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    195,
+    197
+   ],
+   "tokens_read": 427,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "no_tool_call",
+    "answer"
+   ],
+   "traj_tokens": 1306,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Hugo Chen leads the Developer Tools team.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    23,
+    26,
+    27
+   ],
+   "gold": "Hugo Chen",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0019",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0854000000000001,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    173,
+    119
+   ],
+   "tokens_read": 292,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1143,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The Billing team is based in the Seoul office.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    27,
+    25,
+    26,
+    50,
+    28
+   ],
+   "gold": "Seoul",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0020",
+   "n_calls_total": 5,
+   "n_lookups": 4,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.05115,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    171,
+    155,
+    315,
+    336
+   ],
+   "tokens_read": 977,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "search_files",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1942,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The account manager for Harborview Insurance is Tomas Larsen.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    23,
+    29,
+    30
+   ],
+   "gold": "Tomas Larsen",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0021",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0861500000000002,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    185,
+    92
+   ],
+   "tokens_read": 277,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1137,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Westgate Retail's headquarters is in Porto.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    28,
+    28,
+    27
+   ],
+   "gold": "Porto",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0022",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.086,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    176,
+    104
+   ],
+   "tokens_read": 280,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1141,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The client for contract C-5678 is Summitview Insurance.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    26,
+    29,
+    33
+   ],
+   "gold": "Summitview Insurance",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0023",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.08335,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    213,
+    120
+   ],
+   "tokens_read": 333,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1201,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Contract C-5467 is linked to Project Sequoia.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    26,
+    29,
+    33
+   ],
+   "gold": "Sequoia",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0024",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.07965,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    214,
+    193
+   ],
+   "tokens_read": 407,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1276,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The signing date of contract C-2970 is 2024-11-12.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    31,
+    54,
+    42
+   ],
+   "gold": "2024-11-12",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0025",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0821,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    159,
+    199
+   ],
+   "tokens_read": 358,
+   "tools": [
+    "search_files",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1267,
+   "used_files": true,
+   "used_notes": false,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Contract C-1589 is worth $1.1 million now.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    32,
+    52,
+    34
+   ],
+   "gold": "$1,100,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0026",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.06925,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    394,
+    221
+   ],
+   "tokens_read": 615,
+   "tools": [
+    "search_files",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1513,
+   "used_files": true,
+   "used_notes": false,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Diego Weber heads the Toronto office.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    22,
+    26,
+    26
+   ],
+   "gold": "Diego Weber",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0027",
+   "n_calls_total": 3,
+   "n_lookups": 2,
+   "n_turns": 3,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0764500000000001,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    174,
+    297
+   ],
+   "tokens_read": 471,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "answer"
+   ],
+   "traj_tokens": 1319,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    28,
+    43,
+    51,
+    50,
+    50
+   ],
+   "gold": "Aisha Mwangi",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0028",
+   "n_calls_total": 6,
+   "n_lookups": 5,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.05865000000000001,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    163,
+    146,
+    324,
+    253,
+    287
+   ],
+   "tokens_read": 1173,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "search_files",
+    "read_file",
+    "read_file",
+    "read_file"
+   ],
+   "traj_tokens": 2246,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 6,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "The office where James Jovanovic is based is the Dublin office.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    23,
+    26,
+    15,
+    32
+   ],
+   "gold": "Dublin",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0029",
+   "n_calls_total": 4,
+   "n_lookups": 2,
+   "n_turns": 4,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0788,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    178,
+    211
+   ],
+   "tokens_read": 424,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "no_tool_call",
+    "answer"
+   ],
+   "traj_tokens": 1314,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Fatima Yilmaz's current job title is Design Lead.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    24,
+    28,
+    30,
+    49,
+    31
+   ],
+   "gold": "Design Lead",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0030",
+   "n_calls_total": 5,
+   "n_lookups": 4,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0695000000000001,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    181,
+    141,
+    70,
+    218
+   ],
+   "tokens_read": 610,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "search_files",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1585,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": "Asha Pereira started at the company on 22 August 2024.",
+   "condition": "v3",
+   "correct": true,
+   "ended": "answer",
+   "gen_lens": [
+    29,
+    27,
+    54,
+    54,
+    37
+   ],
+   "gold": "2024-08-22",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0031",
+   "n_calls_total": 5,
+   "n_lookups": 4,
+   "n_turns": 5,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": 1.0610000000000002,
+   "seconds": 1.1897031596563465,
+   "tokens_per_lookup": [
+    174,
+    149,
+    237,
+    220
+   ],
+   "tokens_read": 780,
+   "tools": [
+    "search_notes",
+    "read_note",
+    "read_file",
+    "read_file",
+    "answer"
+   ],
+   "traj_tokens": 1792,
+   "used_files": true,
+   "used_notes": true,
+   "valid_answer": true,
+   "valid_calls": 5,
+   "zero_lookup_answer": false
+  }
+ ],
+ "summary": {
+  "by_qtype": {
+   "lookup": {
+    "accuracy": {
+     "ci95": [
+      0.81171875,
+      1.0
+     ],
+     "value": 0.90625
+    },
+    "ended": {
+     "answer": 31,
+     "turn_limit": 1
+    },
+    "fallback_rate": null,
+    "false_alarm_rate": {
+     "ci95": [
+      0.34375,
+      0.6875
+     ],
+     "value": 0.5
+    },
+    "gen_tokens_per_turn": {
+     "max": 55,
+     "mean": 31.791044776119403,
+     "median": 28.0
+    },
+    "lookups_per_q": {
+     "ci95": [
+      2.49921875,
+      3.21953125
+     ],
+     "value": 2.875
+    },
+    "max_traj_tokens": 2261,
+    "mean_reward": {
+     "ci95": [
+      0.8642498046875,
+      1.07218546875
+     ],
+     "value": 0.9748656250000001
+    },
+    "mean_tokens_read": {
+     "ci95": [
+      477.58359375,
+      657.746875
+     ],
+     "value": 565.1875
+    },
+    "mean_turns": {
+     "ci95": [
+      3.78046875,
+      4.62578125
+     ],
+     "value": 4.1875
+    },
+    "median_tokens_per_lookup": {
+     "ci95": [
+      176.4875,
+      197.0
+     ],
+     "value": 190.0
+    },
+    "n": 32,
+    "repeated_calls_per_q": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "seconds_per_question": 1.1897031596563465,
+    "turns_hit_gen_cap": 0.0,
+    "valid_call_rate": {
+     "ci95": [
+      0.9057899691886341,
+      0.970838402270884
+     ],
+     "value": 0.9402985074626866
+    },
+    "zero_lookup_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    }
+   }
+  },
+  "condition": "v3",
+  "overall": {
+   "accuracy": {
+    "ci95": [
+     0.81171875,
+     1.0
+    ],
+    "value": 0.90625
+   },
+   "ended": {
+    "answer": 31,
+    "turn_limit": 1
+   },
+   "fallback_rate": null,
+   "false_alarm_rate": {
+    "ci95": [
+     0.34375,
+     0.6875
+    ],
+    "value": 0.5
+   },
+   "gen_tokens_per_turn": {
+    "max": 55,
+    "mean": 31.791044776119403,
+    "median": 28.0
+   },
+   "lookups_per_q": {
+    "ci95": [
+     2.49921875,
+     3.21953125
+    ],
+    "value": 2.875
+   },
+   "max_traj_tokens": 2261,
+   "mean_reward": {
+    "ci95": [
+     0.8642498046875,
+     1.07218546875
+    ],
+    "value": 0.9748656250000001
+   },
+   "mean_tokens_read": {
+    "ci95": [
+     477.58359375,
+     657.746875
+    ],
+    "value": 565.1875
+   },
+   "mean_turns": {
+    "ci95": [
+     3.78046875,
+     4.62578125
+    ],
+    "value": 4.1875
+   },
+   "median_tokens_per_lookup": {
+    "ci95": [
+     176.4875,
+     197.0
+    ],
+    "value": 190.0
+   },
+   "n": 32,
+   "repeated_calls_per_q": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "value": 0.0
+   },
+   "seconds_per_question": 1.1897031596563465,
+   "turns_hit_gen_cap": 0.0,
+   "valid_call_rate": {
+    "ci95": [
+     0.9057899691886341,
+     0.970838402270884
+    ],
+    "value": 0.9402985074626866
+   },
+   "zero_lookup_rate": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "value": 0.0
+   }
+  }
+ }
+}

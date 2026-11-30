@@ -1,0 +1,705 @@
+[
+ {
+  "id": "company_a-eval-0032",
+  "question": "Which team is Yuki Dubois on?",
+  "gold": "Design Systems",
+  "qtype": "lookup",
+  "answer": "Yuki Dubois is on the Design Systems team.",
+  "correct": true,
+  "reward": 1.06315,
+  "ended": "answer",
+  "tokens_read": 737,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Yuki Dubois\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Yuki Dubois"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Yuki Dubois':\n1. notes/people/yuki-dubois | Yuki Dubois | as_of 2025-06-30 | team: Design Systems\n2. notes/teams/design-systems | Design Systems team | as_of 2025-06-30 | - Yuki Dubois\n3. notes/offices/toronto | Toronto office | as_of 2025-06-30 | - Yuki Dubois\n4. notes/clients/stonebridge-retail | Stonebridge Retail | as_of 2025-06-30 | account_manager: Yuki Dubois\n5. notes/people/yuki-popescu | Yuki Popescu | as_of 2025-06-30 | team: Design Systems",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/yuki-dubois\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/yuki-dubois"
+    },
+    "error": null,
+    "observation": "# Yuki Dubois\nnote_id: notes/people/yuki-dubois\ntype: person\nas_of: 2025-06-30\nteam: Design Systems\nrole: Engineering Manager\nmanager: Diego Weber\nstart_date: 2017-08-17\noffice: Toronto\nsources:\n- files/2024/12/2024-12-31-hr-announcement-yuki-dubois-0381.md\n- files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md\n- files/2025/02/2025-02-24-hr-announcement-design-systems-0402.md\n",
+    "tokens": 179
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Yuki Dubois\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Yuki Dubois",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Yuki Dubois':\n1. files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md | 2025-01-29 | New team lead: Design Systems | Effective today, Yuki Dubois takes over as lead of the Design Systems team.",
+    "tokens": 83
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md"
+    },
+    "error": null,
+    "observation": "# New team lead: Design Systems\nDate: 2025-01-29\nType: hr announcement\n\nEffective today, Yuki Dubois takes over as lead of the Design Systems team.\nYuki Dubois moves into the role of Engineering Manager.\nYuki Dubois will report to Nora Ahmed.\nThe following people now report to Yuki Dubois:\n- Diego Weber\n- Ines Carvalho\n- Priya Weber\n- Tomas Larsen\n- Ana Keller\n- Victor Ueda\n- Asha Ortiz\n- Yuki Popescu\n\nUpdated org charts will follow in the internal directory.\nOnboarding materials are available on the intranet.\nAccess requests are being handled by IT.\nPlease make them feel welcome.\nThis announcement is shared with the whole company.\nReach out to People Operations with any questions.\nThank you for your continued support during these changes.\nManagers have been briefed on the change.\nThis summary will also be linked from the weekly newsletter.\nOffice hours for questions continue on Thursday afternoons.\nThanks for keeping the trackers and tickets up to date.\nPlease keep customer details out of public channels.\nAs always, the shared calendar has the latest meeting times.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 259
+   },
+   {
+    "assistant": "The answer is: Yuki Dubois is on the Design Systems team.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Yuki Dubois is on the Design Systems team.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Yuki Dubois is on the Design Systems team."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   27,
+   29,
+   52,
+   16,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0179",
+  "question": "Who does Tomas Larsen currently report to?",
+  "gold": "Diego Weber",
+  "qtype": "lookup",
+  "answer": "Tomas Larsen currently reports to Diego Weber.",
+  "correct": false,
+  "reward": 0.0825,
+  "ended": "answer",
+  "tokens_read": 350,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Tomas Larsen\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Tomas Larsen"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Tomas Larsen':\n1. notes/people/tomas-larsen | Tomas Larsen | as_of 2025-06-30 | team: Design Systems\n2. notes/clients/harborview-insurance | Harborview Insurance | as_of 2025-06-30 | account_manager: Tomas Larsen\n3. notes/people/tomas-gupta | Tomas Gupta | as_of 2025-06-30 | role: Data Analyst\n4. notes/teams/design-systems | Design Systems team | as_of 2025-06-30 | - Tomas Larsen\n5. notes/offices/toronto | Toronto office | as_of 2025-06-30 | - Tomas Larsen",
+    "tokens": 175
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/tomas-larsen\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/tomas-larsen"
+    },
+    "error": null,
+    "observation": "# Tomas Larsen\nnote_id: notes/people/tomas-larsen\ntype: person\nas_of: 2025-06-30\nteam: Design Systems\nrole: Product Designer\nmanager: Diego Weber\nstart_date: 2015-01-13\noffice: Toronto\nsources:\n- files/2024/01/2024-01-03-team-roster-design-systems-0010.md\n- files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md\n- files/2025/02/2025-02-24-hr-announcement-design-systems-0402.md\n",
+    "tokens": 175
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Tomas Larsen currently reports to Diego Weber.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Tomas Larsen currently reports to Diego Weber."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   27,
+   28
+  ]
+ },
+ {
+  "id": "company_a-eval-0077",
+  "question": "Who manages the account of the client that Project Aspen is for?",
+  "gold": "Victor Vargas",
+  "qtype": "multihop",
+  "answer": "The account of the client that Project Aspen is for is managed by Victor Vargas.",
+  "correct": true,
+  "reward": 1.0519,
+  "ended": "answer",
+  "tokens_read": 962,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Aspen\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Aspen",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Aspen':\n1. notes/projects/aspen | Project Aspen | as_of 2025-06-30 | owner: Hana Osei\n2. notes/clients/westgate-insurance | Westgate Insurance | as_of 2025-06-30 | - Project Aspen (active)\n3. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Aspen: notes/projects/aspen\n4. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Aspen (active)\n5. notes/teams/payments | Payments team | as_of 2025-06-30 | - Project Wren (active)",
+    "tokens": 171
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/aspen\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/aspen"
+    },
+    "error": null,
+    "observation": "# Project Aspen\nnote_id: notes/projects/aspen\ntype: project\nas_of: 2025-06-30\nowner: Hana Osei\nteam: Billing\nbudget: $1,190,000\nstatus: active\nstart_date: 2024-09-21\nend_date: 2025-10-09\nclient: Westgate Insurance\nsources:\n- files/2025/01/2025-01-28-email-aspen-0391.md\n- files/2025/03/2025-03-08-meeting-notes-seoul-0619.md\n- files/2025/04/2025-04-29-status-report-aspen-0235.md\n",
+    "tokens": 193
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Westgate Insurance\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Westgate Insurance",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Westgate Insurance':\n1. files/2024/01/2024-01-04-client-accounts-westgate-insurance-0036.md | 2024-01-04 | Client account: Westgate Insurance | Client: Westgate Insurance\n2. files/2024/09/2024-09-11-email-westgate-insurance-0340.md | 2024-09-11 | Account handover: Westgate Insurance | Victor Vargas is taking over as account manager for Westgate Insurance from James Jovanovic.\n3. files/2024/02/2024-02-08-email-westgate-insurance-0270.md | 2024-02-08 | Account handover: Westgate Insurance | James Jovanovic is taking over as account manager for Westgate Insurance from Omar Lambert.\n4. files/2025/12/2025-12-25-year-end-review-westgate-insurance-0702.md | 2025-12-25 | Year-end account review: Westgate Insurance | Client: Westgate Insurance\n5. files/2024/12/2024-12-29-status-report-aspen-0234.md | 2024-12-29 | Status report: Project Aspen | Client: Westgate Insurance",
+    "tokens": 335
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-25-year-end-review-westgate-insurance-0702.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-25-year-end-review-westgate-insurance-0702.md"
+    },
+    "error": null,
+    "observation": "# Year-end account review: Westgate Insurance\nDate: 2025-12-25\nType: year end review\n\nClient: Westgate Insurance\nAccount manager: Victor Vargas\nContracts:\n- none\nProjects delivered for this client:\n- Project Topaz: completed\n- Project Aspen: completed\n\nMetrics are reviewed weekly by the project leads.\nDocumentation was refreshed for the current milestone.\nTesting coverage improved slightly over the last cycle.\nDependencies with other teams are tracked in the shared board.\nThe team held its regular demo for interested stakeholders.\nVendor coordination is proceeding as planned.\nStakeholder communication continues on the usual cadence.\nNo new security findings were raised this period.\nOverall delivery remains on the agreed scope.\nOpen questions are listed in the project wiki.\nPlease keep customer details out of public channels.\nThe internal wiki has background reading for new joiners.\nOffice hours for questions continue on Thursday afternoons.\nThe quarterly planning templates are available in the shared drive.\nIf anything here looks wrong, reply directly and we will correct it.\nHoliday schedules may affect response times over the coming weeks.\nAs always, the shared calendar has the latest meeting times.\nWe are trying to keep these updates short and easy to scan.\nWe will send a follow-up once the remaining questions are answered.\n",
+    "tokens": 263
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The account of the client that Project Aspen is for is managed by Victor Vargas.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The account of the client that Project Aspen is for is managed by Victor Vargas."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   27,
+   24,
+   28,
+   52,
+   35
+  ]
+ },
+ {
+  "id": "company_a-eval-0076",
+  "question": "What is the job title of Sara Wright's manager?",
+  "gold": "Director of Engineering",
+  "qtype": "multihop",
+  "answer": "Sara Wright's manager is Aisha Mwangi.",
+  "correct": false,
+  "reward": 0.07665,
+  "ended": "answer",
+  "tokens_read": 467,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Sara Wright\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Sara Wright",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 2 notes for 'Sara Wright':\n1. notes/teams/partnerships | Partnerships team | as_of 2025-06-30 | - Sara Wright\n2. notes/offices/oslo | Oslo office | as_of 2025-06-30 | - Sara Wright",
+    "tokens": 69
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/partnerships\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/partnerships"
+    },
+    "error": null,
+    "observation": "# Partnerships team\nnote_id: notes/teams/partnerships\ntype: team\nas_of: 2025-06-30\noffice: Oslo\nlead: Aisha Mwangi\nmembers (7):\n- Aisha Mwangi\n- Grace Marsh\n- Sara Wright\n- Kofi Gallo\n- Omar Lambert\n- David Sato\n- Victor Vargas\nprojects (0):\nsources:\n- files/2024/01/2024-01-02-directory-oslo-0001.md\n",
+    "tokens": 122
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-02-directory-oslo-0001.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-02-directory-oslo-0001.md"
+    },
+    "error": null,
+    "observation": "# Office directory: Oslo\nDate: 2024-01-02\nType: directory\n\nOffice: Oslo\nOffice head: Aisha Mwangi\n\nTeams based in Oslo:\n- Partnerships (lead: Aisha Mwangi)\nThis announcement is shared with the whole company.\nPlease make them feel welcome.\nOnboarding materials are available on the intranet.\nManagers have been briefed on the change.\nUpdated org charts will follow in the internal directory.\nReach out to People Operations with any questions.\nThank you for your continued support during these changes.\nAccess requests are being handled by IT.\nA short survey about tooling will go out later this month.\nPlease keep customer details out of public channels.\nComments on the draft process document are still welcome.\nHoliday schedules may affect response times over the coming weeks.\nThe quarterly planning templates are available in the shared drive.\nThanks for keeping the trackers and tickets up to date.\nThe support rotation for next month has been posted.\nWe are trying to keep these updates short and easy to scan.\nThis summary will also be linked from the weekly newsletter.\nThe internal wiki has background reading for new joiners.\nAs always, the shared calendar has the latest meeting times.\nA recording of the last review is available for anyone who missed it.\nIf anything here looks wrong, reply directly and we will correct it.\n",
+    "tokens": 276
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Sara Wright's manager is Aisha Mwangi.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Sara Wright's manager is Aisha Mwangi."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   26,
+   48,
+   30
+  ]
+ },
+ {
+  "id": "company_a-eval-0146",
+  "question": "How many projects run by the Dublin office have been completed?",
+  "gold": "4",
+  "qtype": "aggregate",
+  "answer": "The number of projects run by the Dublin office that have been completed is 4.",
+  "correct": true,
+  "reward": 1.0645,
+  "ended": "answer",
+  "tokens_read": 710,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Dublin office projects completed\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Dublin office projects completed"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Dublin office projects completed':\n1. notes/offices/dublin | Dublin office | as_of 2025-06-30 | projects (4):\n2. notes/clients/highland-logistics | Highland Logistics | as_of 2025-06-30 | hq_city: Dublin\n3. notes/index/offices | Index: offices | as_of 2025-06-30 | - Dublin office: notes/offices/dublin\n4. notes/offices/toronto | Toronto office | as_of 2025-06-30 | projects (6):\n5. notes/offices/seoul | Seoul office | as_of 2025-06-30 | projects (22):",
+    "tokens": 171
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/dublin\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/dublin"
+    },
+    "error": null,
+    "observation": "# Dublin office\nnote_id: notes/offices/dublin\ntype: office\nas_of: 2025-06-30\nhead: Grace Adeyemi\nteams (2):\n- Analytics\n- Finance Systems\nprojects (4):\n- Project Little Lyra (completed)\n- Project Juniper (planning)\n- Project Harbor (active)\n- Project Mesa (active)\npeople (15):\n- Zara Haddad\n- Ravi Juarez\n- Grace Adeyemi\n- Iris Zeller\n- Mateo Iyer\n- Ana Garcia\n- Arjun Kuznetsov\n- Hana Fischer\n- James Jovanovic\n- Laura Patel\n- Marco Gallo\n- Noah Hale\n- Zara Costa\n- Victor Ueda\n- Asha Ferreira\nsources:\n- files/2024/01/2024-01-02-directory-dublin-0003.md\n",
+    "tokens": 204
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Dublin office projects completed\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Dublin office projects completed",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Dublin office projects completed':\n1. files/2025/12/2025-12-17-year-end-review-dublin-0665.md | 2025-12-17 | Year-end portfolio review: Dublin office | Projects run by teams in the Dublin office, with current status:",
+    "tokens": 80
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-17-year-end-review-dublin-0665.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-17-year-end-review-dublin-0665.md"
+    },
+    "error": null,
+    "observation": "# Year-end portfolio review: Dublin office\nDate: 2025-12-17\nType: year end review\n\nProjects run by teams in the Dublin office, with current status:\n- Project Little Lyra (Finance Systems): completed\n- Project Juniper (Analytics): completed\n- Project Harbor (Analytics): completed\n- Project Mesa (Finance Systems): completed\n- Project Jasper (Finance Systems): planning\n\nNo new security findings were raised this period.\nDependencies with other teams are tracked in the shared board.\nOpen questions are listed in the project wiki.\nThe team held its regular demo for interested stakeholders.\nDocumentation was refreshed for the current milestone.\nVendor coordination is proceeding as planned.\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nOverall delivery remains on the agreed scope.\nTesting coverage improved slightly over the last cycle.\nPlease keep customer details out of public channels.\nThe support rotation for next month has been posted.\nOffice hours for questions continue on Thursday afternoons.\nAny travel requests should go through the usual approval flow.\nThe internal wiki has background reading for new joiners.\nThe quarterly planning templates are available in the shared drive.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 255
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The number of projects run by the Dublin office that have been completed is 4.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The number of projects run by the Dublin office that have been completed is 4."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   24,
+   26,
+   30,
+   51,
+   35
+  ]
+ },
+ {
+  "id": "company_a-eval-0163",
+  "question": "How many projects do we run for Summitview Insurance?",
+  "gold": "2",
+  "qtype": "aggregate",
+  "answer": null,
+  "correct": false,
+  "reward": -0.038450000000000005,
+  "ended": "turn_limit",
+  "tokens_read": 769,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Summitview Insurance\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Summitview Insurance"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Summitview Insurance':\n1. notes/clients/summitview-insurance | Summitview Insurance | as_of 2025-06-30 | industry: insurance\n2. notes/index/clients | Index: clients | as_of 2025-06-30 | - Summitview Insurance: notes/clients/summitview-insurance\n3. notes/contracts/c-7264 | C-7264 | as_of 2025-06-30 | client: Summitview Insurance\n4. notes/contracts/c-5678 | C-5678 | as_of 2025-06-30 | client: Summitview Insurance\n5. notes/projects/blue-topaz | Project Blue Topaz | as_of 2025-06-30 | client: Summitview Insurance",
+    "tokens": 195
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/blue-topaz\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/blue-topaz"
+    },
+    "error": null,
+    "observation": "# Project Blue Topaz\nnote_id: notes/projects/blue-topaz\ntype: project\nas_of: 2025-06-30\nowner: James Lucero\nteam: Payments\nstatus: completed\nstart_date: 2023-01-02\nend_date: 2024-11-22\nclient: Summitview Insurance\nsources:\n- files/2024/05/2024-05-15-status-report-blue-topaz-0194.md\n- files/2024/09/2024-09-21-status-report-blue-topaz-0195.md\n- files/2024/11/2024-11-22-email-blue-topaz-0366.md\n",
+    "tokens": 184
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"status-report-blue-topaz-0194\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "status-report-blue-topaz-0194",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'status-report-blue-topaz-0194':\n1. files/2024/01/2024-01-08-status-report-blue-topaz-0193.md | 2024-01-08 | Status report: Project Blue Topaz | Project: Project Blue Topaz",
+    "tokens": 77
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-08-status-report-blue-topaz-0193.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-08-status-report-blue-topaz-0193.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Blue Topaz\nDate: 2024-01-08\nType: status report\nFrom: James Lucero\n\nProject: Project Blue Topaz\nOwner: James Lucero\nTeam: Payments\nStatus: active\nBudget: 3,970,000 USD\nStart date: Jan 2, 2023\nTarget end date: 17 Nov 2023\nClient: Summitview Insurance\n\nSeparately, Fatima Yilmaz shared a short demo of Project Little Quartz.\nDependencies with other teams are tracked in the shared board.\nThe team held its regular demo for interested stakeholders.\nVendor coordination is proceeding as planned.\nTesting coverage improved slightly over the last cycle.\nOpen questions are listed in the project wiki.\nMetrics are reviewed weekly by the project leads.\nDocumentation was refreshed for the current milestone.\nOverall delivery remains on the agreed scope.\nStakeholder communication continues on the usual cadence.\nNo new security findings were raised this period.\nThis summary will also be linked from the weekly newsletter.\n",
+    "tokens": 221
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"email-blue-topaz-0366\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "email-blue-topaz-0366",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'email-blue-topaz-0366':\n1. files/2024/11/2024-11-22-email-blue-topaz-0366.md | 2024-11-22 | Update: Project Blue Topaz | Project Blue Topaz is now completed; it wrapped up on 2024-11-22.",
+    "tokens": 92
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/11/2024-11-22-email-blue-topaz-0366.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/11/2024-11-22-email-blue-topaz-0366.md"
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   25,
+   35,
+   50,
+   34,
+   49
+  ]
+ },
+ {
+  "id": "company_a-eval-0198",
+  "question": "In which office does Yuki Hughes work?",
+  "gold": "Denver",
+  "qtype": "gap",
+  "answer": "The office where Yuki Hughes works is the Denver office.",
+  "correct": true,
+  "reward": 1.07555,
+  "ended": "answer",
+  "tokens_read": 489,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Yuki Hughes\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Yuki Hughes"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Yuki Hughes':\n1. notes/clients/riverbend-media | Riverbend Media | as_of 2025-06-30 | account_manager: Yuki Hughes\n2. notes/teams/developer-tools | Developer Tools team | as_of 2025-06-30 | - Yuki Hughes\n3. notes/people/yuki-dubois | Yuki Dubois | as_of 2025-06-30 | team: Design Systems\n4. notes/people/yuki-popescu | Yuki Popescu | as_of 2025-06-30 | team: Design Systems\n5. notes/offices/denver | Denver office | as_of 2025-06-30 | - Yuki Hughes",
+    "tokens": 178
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/denver\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/denver"
+    },
+    "error": null,
+    "observation": "# Denver office\nnote_id: notes/offices/denver\ntype: office\nas_of: 2025-06-30\nhead: Aisha Rossi\nteams (3):\n- Marketing Tech\n- Infrastructure\n- Developer Tools\nprojects (8):\n- Project Basalt (active)\n- Project Ibis (completed)\n- Project Heron (active)\n- Project Pulsar (cancelled)\n- Project Hazel (completed)\n- Project North Swift (active)\n- Project Condor (cancelled)\n- Project Vega (active)\npeople (19):\n- Aisha Rossi\n- Hugo Chen\n- Nadia Xu\n- Samuel Haddad\n- Grace Murphy\n- Priya Tran\n- Yuki Hughes\n- Daniel Kim\n- Maria Suzuki\n- Diego Romero\n- Daniel Osei\n- David Gupta\n- Nadia Pinto\n- James Nowak\n- Samuel Iyer\n- Mei Ortiz\n- Mateo Ishikawa\n- Nadia Romero\n- Diego Ali\nsources:\n- files/2024/01/2024-01-02-directory-denver-0005.md\n- files/2024/06/2024-06-20-hr-announcement-denver-0314.md\n",
+    "tokens": 276
+   },
+   {
+    "assistant": "The office where Yuki Hughes works is the Denver office.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The office where Yuki Hughes works is the Denver office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The office where Yuki Hughes works is the Denver office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   26,
+   13,
+   30
+  ]
+ },
+ {
+  "id": "company_a-eval-0205",
+  "question": "Who is the current owner of Project Summit?",
+  "gold": "Grace Murphy",
+  "qtype": "gap",
+  "answer": null,
+  "correct": false,
+  "reward": -0.0487,
+  "ended": "turn_limit",
+  "tokens_read": 974,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Summit\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Summit"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Summit':\n1. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Aspen: notes/projects/aspen\n2. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Wren (active)\n3. notes/teams/payments | Payments team | as_of 2025-06-30 | - Project Wren (active)\n4. notes/offices/madrid | Madrid office | as_of 2025-06-30 | - Project Falcon (active)\n5. notes/offices/denver | Denver office | as_of 2025-06-30 | - Project Basalt (active)",
+    "tokens": 171
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/index/projects\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/index/projects"
+    },
+    "error": null,
+    "observation": "# Index: projects\nnote_id: notes/index/projects\nas_of: 2025-06-30\n\n- Project Aspen: notes/projects/aspen\n- Project Basalt: notes/projects/basalt\n- Project Blue Topaz: notes/projects/blue-topaz\n- Project Cedar: notes/projects/cedar\n- Project Cobalt: notes/projects/cobalt\n- Project Condor: notes/projects/condor\n- Project Crane: notes/projects/crane\n- Project Falcon: notes/projects/falcon\n- Project Fjord: notes/projects/fjord\n- Project Flint: notes/projects/flint\n- Project Garnet: notes/projects/garnet\n- Project Grey Quasar: notes/projects/grey-quasar\n- Project Hazel: notes/projects/hazel\n- Project Heron: notes/projects/heron\n- Project Ibis: notes/projects/ibis\n- Project Juniper: notes/projects/juniper\n- Project Kestrel: notes/projects/kestrel\n- Project Laurel: notes/projects/laurel\n- Project Little Lyra: notes/projects/little-lyra\n- Project Lyra: notes/projects/lyra\n- Project Meridian: notes/projects/meridian\n- Project Mesa: notes/projects/mesa\n- Project Nebula: notes/projects/nebula\n- Project Night Flint: notes/projects/night-flint\n- Project North Swift: notes/projects/north-swift\n- Project Nova: notes/projects/nova\n- Project Orion: notes/projects/orion\n- Project Plover: notes/projects/plover\n- Project Pulsar: notes/projects/pulsar\n- Project Quartz: notes/projects/quartz\n- Project Quasar: notes/projects/quasar\n- Project Red Hazel: notes/projects/red-hazel\n- Project Red Nebula: notes/projects/red-nebula\n- Project Rowan: notes/projects/rowan\n- Project\n[... truncated]",
+    "tokens": 400
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/basalt\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/basalt"
+    },
+    "error": null,
+    "observation": "# Project Basalt\nnote_id: notes/projects/basalt\ntype: project\nas_of: 2025-06-30\nowner: Nadia Xu\nteam: Marketing Tech\nbudget: $2,430,000\nstatus: active\nstart_date: 2023-11-12\nend_date: 2025-03-15\nclient: Highland Logistics\nsources:\n- files/2024/09/2024-09-26-status-report-basalt-0062.md\n- files/2025/01/2025-01-26-status-report-basalt-0063.md\n- files/2025/04/2025-04-29-status-report-basalt-0064.md\n",
+    "tokens": 197
+   },
+   {
+    "assistant": "The current owner of Project Summit is Nadia Xu.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Summit\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Summit"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Summit':\n1. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Aspen: notes/projects/aspen\n2. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Wren (active)\n3. notes/teams/payments | Payments team | as_of 2025-06-30 | - Project Wren (active)\n4. notes/offices/madrid | Madrid office | as_of 2025-06-30 | - Project Falcon (active)\n5. notes/offices/denver | Denver office | as_of 2025-06-30 | - Project Basalt (active)",
+    "tokens": 171
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/basalt\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/basalt"
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   21,
+   23,
+   25,
+   12,
+   21,
+   25
+  ]
+ },
+ {
+  "id": "company_a-eval-0264",
+  "question": "Is Project Wren active, on hold, completed, cancelled or in planning?",
+  "gold": "completed",
+  "qtype": "stale",
+  "answer": "Project Wren is completed.",
+  "correct": true,
+  "reward": 1.05085,
+  "ended": "answer",
+  "tokens_read": 983,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Wren\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Wren",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Wren':\n1. notes/projects/wren | Project Wren | as_of 2025-06-30 | owner: Iris Svoboda\n2. notes/contracts/c-2418 | C-2418 | as_of 2025-06-30 | project: Project Wren\n3. notes/clients/granite-insurance | Granite Insurance | as_of 2025-06-30 | - Project Wren (active)\n4. notes/teams/payments | Payments team | as_of 2025-06-30 | - Project Wren (active)\n5. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Wren: notes/projects/wren",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/wren\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/wren"
+    },
+    "error": null,
+    "observation": "# Project Wren\nnote_id: notes/projects/wren\ntype: project\nas_of: 2025-06-30\nowner: Iris Svoboda\nteam: Payments\nbudget: $2,480,000\nstatus: active\nstart_date: 2024-02-26\nend_date: 2025-11-10\nclient: Granite Insurance\nsources:\n- files/2025/02/2025-02-14-status-report-wren-0046.md\n- files/2025/06/2025-06-01-status-report-wren-0047.md\n- files/2025/06/2025-06-11-email-wren-0443.md\n",
+    "tokens": 192
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Wren\", \"k\": 5, \"since\": \"2025-02-26\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Wren",
+     "k": 5,
+     "since": "2025-02-26"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Wren' since 2025-02-26:\n1. files/2025/10/2025-10-26-email-wren-0512.md | 2025-10-26 | Update: Project Wren | Project Wren is now completed; it wrapped up on 2025-10-26.\n2. files/2025/10/2025-10-08-email-wren-0489.md | 2025-10-08 | Update: Project Wren | Finance approved a new budget of $1,270,000 for Project Wren (previously 1,750,000 USD).\n3. files/2025/10/2025-10-04-status-report-wren-0048.md | 2025-10-04 | Status report: Project Wren | Project: Project Wren\n4. files/2025/06/2025-06-01-status-report-wren-0047.md | 2025-06-01 | Status report: Project Wren | Project: Project Wren\n5. files/2025/06/2025-06-11-email-wren-0443.md | 2025-06-11 | Update: Project Wren | Project Wren has a new target end date of Nov 10, 2025 (previously Aug 30, 2025).",
+    "tokens": 381
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/10/2025-10-26-email-wren-0512.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/10/2025-10-26-email-wren-0512.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Wren\nDate: 2025-10-26\nType: email\nFrom: Iris Svoboda\n\nHi all,\n\nProject Wren is now completed; it wrapped up on 2025-10-26.\n\nLet me know if you have any questions.\nHappy to walk anyone through the reasoning in more detail.\nPlease flag any concerns before the end of the week.\nThe decision log has been updated accordingly.\nA reminder that Nora Kuznetsov is collecting feedback on Project North Falcon.\nThanks to everyone who contributed to the review this week.\nI will share the updated plan in the usual channel.\nThe standard reporting templates still apply.\nApologies for the late notice on this one.\nFinance has been looped in and has the details.\nWe will revisit this at the next quarterly planning session.\nPlease update any dashboards or trackers that reference this.\nNo action is needed from most of you.\n",
+    "tokens": 194
+   },
+   {
+    "assistant": "The final answer is: Project Wren is completed.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Wren is completed.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Wren is completed."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   24,
+   43,
+   48,
+   12,
+   24
+  ]
+ },
+ {
+  "id": "company_a-eval-0254",
+  "question": "What state is Project Juniper in right now?",
+  "gold": "completed",
+  "qtype": "stale",
+  "answer": "Project Juniper is in the planning stage.",
+  "correct": false,
+  "reward": 0.06345,
+  "ended": "answer",
+  "tokens_read": 731,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Juniper\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Juniper"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Juniper':\n1. notes/projects/juniper | Project Juniper | as_of 2025-06-30 | owner: Arjun Kuznetsov\n2. notes/teams/analytics | Analytics team | as_of 2025-06-30 | - Project Juniper (planning)\n3. notes/offices/dublin | Dublin office | as_of 2025-06-30 | - Project Juniper (planning)\n4. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Juniper: notes/projects/juniper\n5. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Wren (active)",
+    "tokens": 179
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/juniper\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/juniper"
+    },
+    "error": null,
+    "observation": "# Project Juniper\nnote_id: notes/projects/juniper\ntype: project\nas_of: 2025-06-30\nowner: Arjun Kuznetsov\nteam: Analytics\nbudget: $4,390,000\nstatus: planning\nstart_date: 2024-01-22\nend_date: 2024-08-05\nsources:\n- files/2025/05/2025-05-10-email-juniper-0431.md\n- files/2025/06/2025-06-10-status-report-juniper-0132.md\n- files/2025/06/2025-06-23-email-juniper-0448.md\n",
+    "tokens": 192
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Juniper\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Juniper",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Project Juniper':\n1. files/2024/11/2024-11-18-status-report-juniper-0130.md | 2024-11-18 | Status report: Project Juniper | Project: Project Juniper",
+    "tokens": 68
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/11/2024-11-18-status-report-juniper-0130.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/11/2024-11-18-status-report-juniper-0130.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Juniper\nDate: 2024-11-18\nType: status report\nFrom: Zara Haddad\n\nProject: Project Juniper\nOwner: Zara Haddad\nTeam: Analytics\nStatus: planning\nBudget: $5.92 million\nStart date: Jan 22, 2024\nTarget end date: August 5, 2024\nClient: internal project\n\nAmara Kuznetsov mentioned that Project Juniper will present at the next all-hands.\nOpen questions are listed in the project wiki.\nMetrics are reviewed weekly by the project leads.\nTesting coverage improved slightly over the last cycle.\nDependencies with other teams are tracked in the shared board.\nDocumentation was refreshed for the current milestone.\nOverall delivery remains on the agreed scope.\nStakeholder communication continues on the usual cadence.\nThe team held its regular demo for interested stakeholders.\nNo new security findings were raised this period.\nVendor coordination is proceeding as planned.\nPlease keep customer details out of public channels.\nThanks for keeping the trackers and tickets up to date.\nA recording of the last review is available for anyone who missed it.\nIf anything here looks wrong, reply directly and we will correct it.\nAs always, the shared calendar has the latest meeting times.\nOffice hours for questions continue on Thursday afternoons.\nThe quarterly planning templates are available in the shared drive.\n",
+    "tokens": 292
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Juniper is in the planning stage.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Juniper is in the planning stage."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   25,
+   28,
+   50,
+   27
+  ]
+ }
+]

@@ -1,0 +1,529 @@
+[
+ {
+  "id": "company_a-eval-0055",
+  "question": "Who is the client for Project Meridian?",
+  "gold": "Sunpeak Motors",
+  "qtype": "lookup",
+  "answer": "The client for Project Meridian is Sunpeak Motors.",
+  "correct": true,
+  "reward": 1.07145,
+  "ended": "answer",
+  "tokens_read": 571,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Meridian\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Meridian"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Meridian':\n1. files/2024/04/2024-04-22-status-report-meridian-0144.md | 2024-04-22 | Status report: Project Meridian | Project: Project Meridian\n2. files/2024/01/2024-01-18-status-report-meridian-0143.md | 2024-01-18 | Status report: Project Meridian | Project: Project Meridian\n3. files/2025/12/2025-12-25-year-end-review-sunpeak-motors-0693.md | 2025-12-25 | Year-end account review: Sunpeak Motors | - Project Meridian: completed\n4. files/2024/04/2024-04-24-meeting-notes-madrid-0584.md | 2024-04-24 | Weekly portfolio sync: Madrid office | Thanks to Marco Barros for help with the Project Meridian review.\n5. files/2025/04/2025-04-02-meeting-notes-toronto-0622.md | 2025-04-02 | Weekly portfolio sync: Toronto office | Priya Tran mentioned that Project Meridian will present at the next all-hands.",
+    "tokens": 333
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/04/2024-04-22-status-report-meridian-0144.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/04/2024-04-22-status-report-meridian-0144.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Meridian\nDate: 2024-04-22\nType: status report\nFrom: Nora Kuznetsov\n\nProject: Project Meridian\nOwner: Nora Kuznetsov\nTeam: Customer Success\nStatus: active\nBudget: $3.98 million\nStart date: 2023-03-12\nTarget end date: Jul 7, 2024\nClient: Sunpeak Motors\n\nNo new security findings were raised this period.\nDependencies with other teams are tracked in the shared board.\nOpen questions are listed in the project wiki.\nDocumentation was refreshed for the current milestone.\nMetrics are reviewed weekly by the project leads.\nOverall delivery remains on the agreed scope.\nTesting coverage improved slightly over the last cycle.\nVendor coordination is proceeding as planned.\nThe team held its regular demo for interested stakeholders.\nStakeholder communication continues on the usual cadence.\nComments on the draft process document are still welcome.\n",
+    "tokens": 203
+   },
+   {
+    "assistant": "The client for Project Meridian is Sunpeak Motors.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The client for Project Meridian is Sunpeak Motors.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The client for Project Meridian is Sunpeak Motors."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   50,
+   12,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0019",
+  "question": "Who leads the Developer Tools team?",
+  "gold": "Hugo Chen",
+  "qtype": "lookup",
+  "answer": "Nora Ahmed is moving from the Developer Tools team to the Security team, based in the Seoul office, and will report to James Castillo.",
+  "correct": false,
+  "reward": 0.0728,
+  "ended": "answer",
+  "tokens_read": 544,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Developer Tools team leader\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Developer Tools team leader"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Developer Tools team leader':\n1. files/2025/12/2025-12-24-year-end-review-denver-0670.md | 2025-12-24 | Year-end headcount: Denver office | - Hugo Chen (Developer Tools)\n2. files/2024/01/2024-01-03-team-roster-developer-tools-0016.md | 2024-01-03 | Team roster: Developer Tools | Team: Developer Tools\n3. files/2025/12/2025-12-20-team-roster-developer-tools-0682.md | 2025-12-20 | Year-end roster: Developer Tools | Team: Developer Tools (Denver office)\n4. files/2025/12/2025-12-07-hr-announcement-nora-ahmed-0568.md | 2025-12-07 | Team change: Nora Ahmed | Nora Ahmed is moving from the Developer Tools team to the Security team, based in the Seoul office, and will report to James Castillo.\n5. files/2024/11/2024-11-03-hr-announcement-daniel-osei-0359.md | 2024-11-03 | Team change: Daniel Osei | Daniel Osei is moving from the Partnerships team to the Developer Tools team, based in the Denver office, and will report to Hugo Chen.",
+    "tokens": 361
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-07-hr-announcement-nora-ahmed-0568.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-07-hr-announcement-nora-ahmed-0568.md"
+    },
+    "error": null,
+    "observation": "# Team change: Nora Ahmed\nDate: 2025-12-07\nType: hr announcement\n\nNora Ahmed is moving from the Developer Tools team to the Security team, based in the Seoul office, and will report to James Castillo.\n\nPlease make them feel welcome.\nThis announcement is shared with the whole company.\nReach out to People Operations with any questions.\nOnboarding materials are available on the intranet.\nManagers have been briefed on the change.\nUpdated org charts will follow in the internal directory.\nAccess requests are being handled by IT.\nThank you for your continued support during these changes.\nA recording of the last review is available for anyone who missed it.\nOffice hours for questions continue on Thursday afternoons.\nThe internal wiki has background reading for new joiners.\nThe support rotation for next month has been posted.\nThanks for keeping the trackers and tickets up to date.\n",
+    "tokens": 183
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Nora Ahmed is moving from the Developer Tools team to the Security team, based in the Seoul office, and will report to James Castillo.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Nora Ahmed is moving from the Developer Tools team to the Security team, based in the Seoul office, and will report to James Castillo."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   54,
+   46
+  ]
+ },
+ {
+  "id": "company_a-eval-0086",
+  "question": "Who leads the team responsible for Project Beryl?",
+  "gold": "James Castillo",
+  "qtype": "multihop",
+  "answer": "The team responsible for Project Beryl is the Security team, led by James Castillo.",
+  "correct": true,
+  "reward": 1.07365,
+  "ended": "answer",
+  "tokens_read": 527,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Beryl\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Beryl"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Beryl':\n1. files/2024/05/2024-05-24-status-report-beryl-0124.md | 2024-05-24 | Status report: Project Beryl | Project: Project Beryl\n2. files/2024/12/2024-12-17-email-beryl-0374.md | 2024-12-17 | Update: Project Beryl | Project Beryl status changed to cancelled.\n3. files/2024/09/2024-09-01-status-report-beryl-0125.md | 2024-09-01 | Status report: Project Beryl | Project: Project Beryl\n4. files/2024/12/2024-12-13-status-report-beryl-0126.md | 2024-12-13 | Status report: Project Beryl | Project: Project Beryl\n5. files/2024/01/2024-01-19-status-report-beryl-0123.md | 2024-01-19 | Status report: Project Beryl | Project: Project Beryl",
+    "tokens": 304
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/05/2024-05-24-status-report-beryl-0124.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/05/2024-05-24-status-report-beryl-0124.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Beryl\nDate: 2024-05-24\nType: status report\nFrom: James Castillo\n\nProject: Project Beryl\nOwner: James Castillo\nTeam: Security\nStatus: on hold\nBudget: 1,890,000 USD\nStart date: Mar 14, 2023\nTarget end date: Dec 27, 2023\nClient: internal project\n\nStakeholder communication continues on the usual cadence.\nLina Nolan mentioned that Project Kestrel will present at the next all-hands.\nVendor coordination is proceeding as planned.\nOpen questions are listed in the project wiki.\nDependencies with other teams are tracked in the shared board.\nDocumentation was refreshed for the current milestone.\nThe team held its regular demo for interested stakeholders.\nMetrics are reviewed weekly by the project leads.\nNo new security findings were raised this period.\nOverall delivery remains on the agreed scope.\nTesting coverage improved slightly over the last cycle.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 223
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The team responsible for Project Beryl is the Security team, led by James Castillo.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The team responsible for Project Beryl is the Security team, led by James Castillo."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   50,
+   35
+  ]
+ },
+ {
+  "id": "company_a-eval-0062",
+  "question": "What is the job title of Marco Barros's manager?",
+  "gold": "Senior Engineering Manager",
+  "qtype": "multihop",
+  "answer": "The manager of Marco Barros is Ana Toivonen.",
+  "correct": false,
+  "reward": 0.0684,
+  "ended": "answer",
+  "tokens_read": 632,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Marco Barros manager\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Marco Barros manager"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Marco Barros manager':\n1. files/2024/01/2024-01-03-team-roster-customer-success-0018.md | 2024-01-03 | Team roster: Customer Success | - Marco Barros | Principal Engineer | Madrid | 2022-10-15 | Mateo Sato\n2. files/2025/12/2025-12-22-team-roster-customer-success-0684.md | 2025-12-22 | Year-end roster: Customer Success | - Marco Barros | Principal Engineer | Mateo Sato\n3. files/2024/04/2024-04-24-meeting-notes-madrid-0584.md | 2024-04-24 | Weekly portfolio sync: Madrid office | Thanks to Marco Barros for help with the Project Meridian review.\n4. files/2025/12/2025-12-04-email-highland-logistics-0553.md | 2025-12-04 | Account handover: Highland Logistics | Marco Barros is taking over as account manager for Highland Logistics from Amara Mwangi.\n5. files/2025/10/2025-10-05-meeting-notes-madrid-0639.md | 2025-10-05 | Weekly portfolio sync: Madrid office | Attendees: Marco Abbasi, Marco Barros, Mateo Sato, Fatima Keller",
+    "tokens": 371
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-04-email-highland-logistics-0553.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-04-email-highland-logistics-0553.md"
+    },
+    "error": null,
+    "observation": "# Account handover: Highland Logistics\nDate: 2025-12-04\nType: email\n\nHi all,\n\nMarco Barros is taking over as account manager for Highland Logistics from Amara Mwangi.\nPlease route client requests accordingly.\n\nSeparately, Ana Toivonen shared a short demo of Project Mesa.\nFinance has been looped in and has the details.\nApologies for the late notice on this one.\nThe decision log has been updated accordingly.\nHappy to walk anyone through the reasoning in more detail.\nI will share the updated plan in the usual channel.\nThe standard reporting templates still apply.\nPlease flag any concerns before the end of the week.\nThanks to everyone who contributed to the review this week.\nNo action is needed from most of you.\nWe will revisit this at the next quarterly planning session.\nPlease update any dashboards or trackers that reference this.\nLet me know if you have any questions.\nA short survey about tooling will go out later this month.\nThanks for keeping the trackers and tickets up to date.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 226
+   },
+   {
+    "assistant": "The manager of Marco Barros is Ana Toivonen.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The manager of Marco Barros is Ana Toivonen.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The manager of Marco Barros is Ana Toivonen."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   50,
+   13,
+   30
+  ]
+ },
+ {
+  "id": "company_a-eval-0130",
+  "question": "How many projects has the Mobile Apps team completed?",
+  "gold": "1",
+  "qtype": "aggregate",
+  "answer": "The Mobile Apps team has completed 1 project: Project Nova.",
+  "correct": true,
+  "reward": 1.06965,
+  "ended": "answer",
+  "tokens_read": 607,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Mobile Apps team completed projects\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Mobile Apps team completed projects"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Mobile Apps team completed projects':\n1. files/2025/12/2025-12-18-year-end-review-toronto-0667.md | 2025-12-18 | Year-end portfolio review: Toronto office | - Project Nova (Mobile Apps): completed\n2. files/2025/12/2025-12-23-team-roster-mobile-apps-0685.md | 2025-12-23 | Year-end roster: Mobile Apps | Team: Mobile Apps (Toronto office)\n3. files/2025/12/2025-12-23-year-end-review-toronto-0668.md | 2025-12-23 | Year-end headcount: Toronto office | - Fatima Young (Mobile Apps)\n4. files/2025/11/2025-11-06-hr-announcement-mobile-apps-0519.md | 2025-11-06 | New team lead: Mobile Apps | Effective today, Ana Toivonen takes over as lead of the Mobile Apps team.\n5. files/2025/09/2025-09-15-hr-announcement-mobile-apps-0479.md | 2025-09-15 | New team lead: Mobile Apps | Effective today, Ana Sharma takes over as lead of the Mobile Apps team.",
+    "tokens": 343
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-18-year-end-review-toronto-0667.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-18-year-end-review-toronto-0667.md"
+    },
+    "error": null,
+    "observation": "# Year-end portfolio review: Toronto office\nDate: 2025-12-18\nType: year end review\n\nProjects run by teams in the Toronto office, with current status:\n- Project Nova (Mobile Apps): completed\n- Project Nebula (Design Systems): completed\n- Project Sequoia (Mobile Apps): on hold\n- Project Tern (Design Systems): completed\n- Project Cobalt (Design Systems): completed\n- Project Rowan (Design Systems): completed\n- Project Lark (Mobile Apps): planning\n\nNo new security findings were raised this period.\nStakeholder communication continues on the usual cadence.\nOpen questions are listed in the project wiki.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nThe team held its regular demo for interested stakeholders.\nVendor coordination is proceeding as planned.\nDocumentation was refreshed for the current milestone.\nTesting coverage improved slightly over the last cycle.\nDependencies with other teams are tracked in the shared board.\nWe will send a follow-up once the remaining questions are answered.\nIf anything here looks wrong, reply directly and we will correct it.\nThis summary will also be linked from the weekly newsletter.\nPlease keep customer details out of public channels.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 264
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Mobile Apps team has completed 1 project: Project Nova.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Mobile Apps team has completed 1 project: Project Nova."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   24,
+   51,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0165",
+  "question": "How many completed projects does the Denver office have?",
+  "gold": "4",
+  "qtype": "aggregate",
+  "answer": "The Denver office has 7 completed projects.",
+  "correct": false,
+  "reward": 0.07315,
+  "ended": "answer",
+  "tokens_read": 537,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Denver office projects\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Denver office projects"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Denver office projects':\n1. files/2025/12/2025-12-19-year-end-review-denver-0669.md | 2025-12-19 | Year-end portfolio review: Denver office | Projects run by teams in the Denver office, with current status:\n2. files/2025/12/2025-12-22-team-roster-marketing-tech-0677.md | 2025-12-22 | Year-end roster: Marketing Tech | Team: Marketing Tech (Denver office)\n3. files/2024/01/2024-01-03-team-roster-developer-tools-0016.md | 2024-01-03 | Team roster: Developer Tools | Members (name | role | office | start date | manager):\n4. files/2024/01/2024-01-03-team-roster-infrastructure-0014.md | 2024-01-03 | Team roster: Infrastructure | Members (name | role | office | start date | manager):\n5. files/2024/01/2024-01-03-team-roster-marketing-tech-0011.md | 2024-01-03 | Team roster: Marketing Tech | Members (name | role | office | start date | manager):",
+    "tokens": 335
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-19-year-end-review-denver-0669.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-19-year-end-review-denver-0669.md"
+    },
+    "error": null,
+    "observation": "# Year-end portfolio review: Denver office\nDate: 2025-12-19\nType: year end review\n\nProjects run by teams in the Denver office, with current status:\n- Project Basalt (Marketing Tech): completed\n- Project Ibis (Infrastructure): completed\n- Project Heron (Marketing Tech): completed\n- Project Pulsar (Infrastructure): cancelled\n- Project Hazel (Marketing Tech): completed\n- Project North Swift (Infrastructure): active\n- Project Condor (Marketing Tech): cancelled\n- Project Vega (Infrastructure): active\n- Project Summit (Developer Tools): planning\n\nNo new security findings were raised this period.\nStakeholder communication continues on the usual cadence.\nOpen questions are listed in the project wiki.\nOverall delivery remains on the agreed scope.\nThe team held its regular demo for interested stakeholders.\nDependencies with other teams are tracked in the shared board.\nMetrics are reviewed weekly by the project leads.\nTesting coverage improved slightly over the last cycle.\n",
+    "tokens": 202
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Denver office has 7 completed projects.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Denver office has 7 completed projects."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   50,
+   27
+  ]
+ },
+ {
+  "id": "company_a-eval-0227",
+  "question": "Who is the current lead of the Mobile Apps team?",
+  "gold": "Ana Toivonen",
+  "qtype": "gap",
+  "answer": "The current lead of the Mobile Apps team is Ana Toivonen.",
+  "correct": true,
+  "reward": 1.07135,
+  "ended": "answer",
+  "tokens_read": 573,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"lead Mobile Apps team\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "lead Mobile Apps team"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'lead Mobile Apps team':\n1. files/2025/11/2025-11-06-hr-announcement-mobile-apps-0519.md | 2025-11-06 | New team lead: Mobile Apps | Effective today, Ana Toivonen takes over as lead of the Mobile Apps team.\n2. files/2025/09/2025-09-15-hr-announcement-mobile-apps-0479.md | 2025-09-15 | New team lead: Mobile Apps | Effective today, Ana Sharma takes over as lead of the Mobile Apps team.\n3. files/2025/12/2025-12-23-year-end-review-toronto-0668.md | 2025-12-23 | Year-end headcount: Toronto office | - Fatima Young (Mobile Apps)\n4. files/2025/12/2025-12-23-team-roster-mobile-apps-0685.md | 2025-12-23 | Year-end roster: Mobile Apps | Team: Mobile Apps (Toronto office)\n5. files/2024/01/2024-01-03-team-roster-mobile-apps-0019.md | 2024-01-03 | Team roster: Mobile Apps | Team: Mobile Apps",
+    "tokens": 335
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/11/2025-11-06-hr-announcement-mobile-apps-0519.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/11/2025-11-06-hr-announcement-mobile-apps-0519.md"
+    },
+    "error": null,
+    "observation": "# New team lead: Mobile Apps\nDate: 2025-11-06\nType: hr announcement\n\nEffective today, Ana Toivonen takes over as lead of the Mobile Apps team.\nAna Toivonen moves into the role of Engineering Manager.\nAna Toivonen will report to Diego Weber.\nThe following people now report to Ana Toivonen:\n- Ana Sharma\n- Fatima Young\n- Chloe Vidal\n- Aisha Svoboda\n- Maria Mensah\n- Fatima Adeyemi\n\nAccess requests are being handled by IT.\nThis announcement is shared with the whole company.\nOnboarding materials are available on the intranet.\nThank you for your continued support during these changes.\nUpdated org charts will follow in the internal directory.\nManagers have been briefed on the change.\nPlease make them feel welcome.\nReach out to People Operations with any questions.\nAny travel requests should go through the usual approval flow.\nComments on the draft process document are still welcome.\n",
+    "tokens": 203
+   },
+   {
+    "assistant": "The current lead of the Mobile Apps team is Ana Toivonen.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current lead of the Mobile Apps team is Ana Toivonen.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current lead of the Mobile Apps team is Ana Toivonen."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   52,
+   15,
+   32
+  ]
+ },
+ {
+  "id": "company_a-eval-0204",
+  "question": "When is Project Plover expected to finish?",
+  "gold": "2024-03-20",
+  "qtype": "gap",
+  "answer": "Project Plover is expected to present at the next all-hands meeting, with the exact date not yet confirmed.",
+  "correct": false,
+  "reward": 0.05695,
+  "ended": "answer",
+  "tokens_read": 861,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Plover\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Plover"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Plover':\n1. files/2024/01/2024-01-25-status-report-plover-0066.md | 2024-01-25 | Status report: Project Plover | Project: Project Plover\n2. files/2024/04/2024-04-06-email-plover-0293.md | 2024-04-06 | Update: Project Plover | Project Plover is now on hold.\n3. files/2024/06/2024-06-01-status-report-plover-0067.md | 2024-06-01 | Status report: Project Plover | Project: Project Plover\n4. files/2024/01/2024-01-04-client-accounts-stonebridge-retail-0037.md | 2024-01-04 | Client account: Stonebridge Retail | Chloe Vidal mentioned that Project Plover will present at the next all-hands.\n5. files/2024/01/2024-01-04-client-accounts-riverbend-pharma-0039.md | 2024-01-04 | Client account: Riverbend Pharma | Separately, Ravi Juarez shared a short demo of Project Plover.",
+    "tokens": 331
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-04-client-accounts-stonebridge-retail-0037.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-04-client-accounts-stonebridge-retail-0037.md"
+    },
+    "error": null,
+    "observation": "# Client account: Stonebridge Retail\nDate: 2024-01-04\nType: client accounts\n\nClient: Stonebridge Retail\nIndustry: retail\nHeadquarters: Singapore\nAccount manager: Lucas Yamada\n\nContracts on file:\n- C-5431: $1.73M, signed Feb 8, 2023, covering Project Hazel\n- C-8597: $1.81 million, signed July 27, 2022, covering Project Hazel\n- C-6570: $710K, signed 2022-06-29, covering Project Quartz\n- C-8520: 470,000 USD, signed 27 Jul 2022, covering Project Quartz\n- C-7720: 1,810,000 USD, signed September 20, 2023, covering Project Quartz\nTesting coverage improved slightly over the last cycle.\nChloe Vidal mentioned that Project Plover will present at the next all-hands.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nDependencies with other teams are tracked in the shared board.\nDocumentation was refreshed for the current milestone.\nOpen questions are listed in the project wiki.\n",
+    "tokens": 286
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-04-client-accounts-riverbend-pharma-0039.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-04-client-accounts-riverbend-pharma-0039.md"
+    },
+    "error": null,
+    "observation": "# Client account: Riverbend Pharma\nDate: 2024-01-04\nType: client accounts\n\nClient: Riverbend Pharma\nIndustry: pharmaceuticals\nHeadquarters: Dublin\nAccount manager: Yuki Hughes\n\nContracts on file:\n- C-7178: $690K, signed Jul 21, 2023, covering Project Crane\nDocumentation was refreshed for the current milestone.\nOpen questions are listed in the project wiki.\nDependencies with other teams are tracked in the shared board.\nTesting coverage improved slightly over the last cycle.\nSeparately, Ravi Juarez shared a short demo of Project Plover.\nThe team held its regular demo for interested stakeholders.\nNo new security findings were raised this period.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nVendor coordination is proceeding as planned.\nStakeholder communication continues on the usual cadence.\nA recording of the last review is available for anyone who missed it.\nThanks for keeping the trackers and tickets up to date.\nA short survey about tooling will go out later this month.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 244
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Plover is expected to present at the next all-hands meeting, with the exact date not yet confirmed.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Plover is expected to present at the next all-hands meeting, with the exact date not yet confirmed."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   53,
+   54,
+   41
+  ]
+ },
+ {
+  "id": "company_a-eval-0287",
+  "question": "What is the current value of contract C-8749?",
+  "gold": "$1,410,000",
+  "qtype": "stale",
+  "answer": "The current value of contract C-8749 is 1,410,000 USD.",
+  "correct": true,
+  "reward": 1.0701,
+  "ended": "answer",
+  "tokens_read": 598,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"contract C-8749\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "contract C-8749"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'contract C-8749':\n1. files/2025/11/2025-11-13-contract-summary-c-8749-0529.md | 2025-11-13 | Contract summary: C-8749 | Contract C-8749 with Pinehill Energy has been amended.\n2. files/2025/09/2025-09-13-contract-summary-c-8749-0477.md | 2025-09-13 | Contract summary: C-8749 | Contract C-8749 with Pinehill Energy has been amended.\n3. files/2024/02/2024-02-26-contract-summary-c-8749-0277.md | 2024-02-26 | Contract summary: C-8749 | Contract C-8749 with Pinehill Energy has been signed.\n4. files/2024/06/2024-06-04-contract-summary-c-8856-0308.md | 2024-06-04 | Contract summary: C-8856 | Contract C-8856 with Ironwood Pharma has been amended.\n5. files/2025/11/2025-11-24-contract-summary-c-7264-0539.md | 2025-11-24 | Contract summary: C-7264 | Contract C-7264 with Summitview Insurance has been amended.",
+    "tokens": 389
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/11/2025-11-13-contract-summary-c-8749-0529.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/11/2025-11-13-contract-summary-c-8749-0529.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-8749\nDate: 2025-11-13\nType: contract summary\nFrom: Diego Romero\n\nContract C-8749 with Pinehill Energy has been amended.\nThe contract value changes from 1,100,000 USD to 1,410,000 USD.\nLinked project: Project Ibis\n\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nDependencies with other teams are tracked in the shared board.\nThe team held its regular demo for interested stakeholders.\nDocumentation was refreshed for the current milestone.\nTesting coverage improved slightly over the last cycle.\nOpen questions are listed in the project wiki.\nNo new security findings were raised this period.\nOverall delivery remains on the agreed scope.\nVendor coordination is proceeding as planned.\nThis summary will also be linked from the weekly newsletter.\nThanks for keeping the trackers and tickets up to date.\nComments on the draft process document are still welcome.\n",
+    "tokens": 209
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current value of contract C-8749 is 1,410,000 USD.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current value of contract C-8749 is 1,410,000 USD."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   54,
+   42
+  ]
+ },
+ {
+  "id": "company_a-eval-0288",
+  "question": "Who does Maria Mensah currently report to?",
+  "gold": "Ana Toivonen",
+  "qtype": "stale",
+  "answer": "Maria Mensah currently reports to Diego Weber.",
+  "correct": false,
+  "reward": 0.06985000000000001,
+  "ended": "answer",
+  "tokens_read": 603,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Maria Mensah\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Maria Mensah"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Maria Mensah':\n1. files/2025/05/2025-05-28-hr-announcement-maria-mensah-0438.md | 2025-05-28 | Welcome: Maria Mensah | Please welcome Maria Mensah, who joins the Mobile Apps team in Toronto as Senior Data Analyst.\n2. files/2025/12/2025-12-12-meeting-notes-toronto-0660.md | 2025-12-12 | Weekly portfolio sync: Toronto office | Attendees: Maria Mensah, Tomas Larsen, Laura Fischer, Fatima Adeyemi\n3. files/2025/10/2025-10-09-hr-announcement-maria-mensah-0490.md | 2025-10-09 | Promotion: Maria Mensah | Please join us in congratulating Maria Mensah, who has been promoted to Lead Data Analyst.\n4. files/2025/12/2025-12-06-meeting-notes-seoul-0654.md | 2025-12-06 | Weekly portfolio sync: Seoul office | Maria Suzuki and Maria Mensah are pairing on documentation this week.\n5. files/2025/12/2025-12-23-year-end-review-toronto-0668.md | 2025-12-23 | Year-end headcount: Toronto office | - Maria Mensah (Mobile Apps)",
+    "tokens": 363
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-23-year-end-review-toronto-0668.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-23-year-end-review-toronto-0668.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Toronto office\nDate: 2025-12-23\nType: year end review\n\nOffice head: Diego Weber\nEveryone based in the Toronto office at year end:\n- Diego Weber (Design Systems)\n- Fatima Young (Mobile Apps)\n- Priya Weber (Design Systems)\n- Ana Toivonen (Mobile Apps)\n- Tomas Larsen (Design Systems)\n- Yuki Dubois (Design Systems)\n- Ana Keller (Design Systems)\n- Chloe Vidal (Mobile Apps)\n- Asha Ortiz (Design Systems)\n- Yuki Popescu (Design Systems)\n- Aisha Svoboda (Mobile Apps)\n- Laura Fischer (Design Systems)\n- Maria Mensah (Mobile Apps)\n- Ana Sharma (Mobile Apps)\n- Fatima Adeyemi (Mobile Apps)\n\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nVendor coordination is proceeding as planned.\nNo new security findings were raised this period.\n",
+    "tokens": 205
+   },
+   {
+    "assistant": "The answer is: Maria Mensah currently reports to Diego Weber.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Maria Mensah currently reports to Diego Weber.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Maria Mensah currently reports to Diego Weber."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   51,
+   14,
+   27
+  ]
+ }
+]

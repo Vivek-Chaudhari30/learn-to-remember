@@ -1,0 +1,20 @@
+{
+ "steps_measured": 3,
+ "sec_per_step": [
+  104.23639222991187,
+  127.5251073470572,
+  94.53533146507107
+ ],
+ "mean_sec_per_step": 108.76561034734671,
+ "mean_sec_rollout": 66.21636955168408,
+ "mean_sec_update": 42.5472710726317,
+ "wall_seconds": 327.042332299985,
+ "P": 8,
+ "G": 8,
+ "micro_batch": 2,
+ "gen_batch": 32,
+ "gpu": "NVIDIA RTX A6000",
+ "dtype": "torch.bfloat16",
+ "model": "Qwen/Qwen3-1.7B",
+ "peak_gpu_gb": 18.87
+}

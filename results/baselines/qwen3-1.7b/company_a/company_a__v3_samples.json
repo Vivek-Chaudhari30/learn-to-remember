@@ -1,0 +1,711 @@
+[
+ {
+  "id": "company_a-eval-0026",
+  "question": "How much is contract C-1589 worth now?",
+  "gold": "$1,100,000",
+  "qtype": "lookup",
+  "answer": "Contract C-1589 is worth $1,100,000 now.",
+  "correct": true,
+  "reward": 1.0703500000000001,
+  "ended": "answer",
+  "tokens_read": 593,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-1589\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-1589"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-1589':\n1. notes/contracts/c-1589 | C-1589 | as_of 2025-09-30 | client: Highland Logistics\n2. notes/index/contracts | Index: contracts | as_of 2025-09-30 | - C-1589: notes/contracts/c-1589\n3. notes/clients/highland-logistics | Highland Logistics | as_of 2025-09-30 | - C-1589\n4. notes/contracts/c-5467 | C-5467 | as_of 2025-09-30 | client: Riverbend Media\n5. notes/contracts/c-8036 | C-8036 | as_of 2025-09-30 | client: Riverbend Media",
+    "tokens": 209
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-1589\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-1589"
+    },
+    "error": null,
+    "observation": "# C-1589\nnote_id: notes/contracts/c-1589\ntype: contract\nas_of: 2025-09-30\nclient: Highland Logistics\nvalue: $1,100,000\nsigned_date: 2023-06-25\nproject: Project Basalt\nsources:\n- files/2024/01/2024-01-04-client-accounts-highland-logistics-0031.md\n",
+    "tokens": 116
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"project Basalt\", \"k\": 1, \"since\": \"2025-09-30\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "project Basalt",
+     "k": 1,
+     "since": "2025-09-30"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'project Basalt' since 2025-09-30:\n1. files/2025/11/2025-11-07-email-basalt-0520.md | 2025-11-07 | Update: Project Basalt | Project Basalt is now completed; it wrapped up on 7 Nov 2025.",
+    "tokens": 94
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/11/2025-11-07-email-basalt-0520.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/11/2025-11-07-email-basalt-0520.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Basalt\nDate: 2025-11-07\nType: email\nFrom: Nadia Xu\n\nHi all,\n\nProject Basalt is now completed; it wrapped up on 7 Nov 2025.\n\nThe standard reporting templates still apply.\nFinance has been looped in and has the details.\nI will share the updated plan in the usual channel.\nLet me know if you have any questions.\nNo action is needed from most of you.\nThe decision log has been updated accordingly.\nThanks to everyone who contributed to the review this week.\nApologies for the late notice on this one.\nPlease flag any concerns before the end of the week.\nWe will revisit this at the next quarterly planning session.\nPlease update any dashboards or trackers that reference this.\nHappy to walk anyone through the reasoning in more detail.\n",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Contract C-1589 is worth $1,100,000 now.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Contract C-1589 is worth $1,100,000 now."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   29,
+   43,
+   49,
+   39
+  ]
+ },
+ {
+  "id": "company_a-eval-0058",
+  "question": "When did Project Red Hazel start?",
+  "gold": "2023-06-25",
+  "qtype": "lookup",
+  "answer": null,
+  "correct": false,
+  "reward": -0.031400000000000004,
+  "ended": "turn_limit",
+  "tokens_read": 628,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Red Hazel\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Red Hazel"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Red Hazel':\n1. notes/projects/red-hazel | Project Red Hazel | as_of 2025-09-30 | owner: Tomas Gupta\n2. notes/index/projects | Index: projects | as_of 2025-09-30 | - Project Red Hazel: notes/projects/red-hazel\n3. notes/clients/riverbend-pharma | Riverbend Pharma | as_of 2025-09-30 | - Project Red Hazel (on hold)\n4. notes/projects/red-nebula | Project Red Nebula | as_of 2025-09-30 | owner: Ravi Dalton\n5. notes/teams/payments | Payments team | as_of 2025-09-30 | - Project Red Hazel (on hold)",
+    "tokens": 182
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/red-hazel\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/red-hazel"
+    },
+    "error": null,
+    "observation": "# Project Red Hazel\nnote_id: notes/projects/red-hazel\ntype: project\nas_of: 2025-09-30\nowner: Tomas Gupta\nteam: Payments\nbudget: $2,110,000\nstatus: on hold\nstart_date: 2023-06-25\nend_date: 2024-10-09\nclient: Riverbend Pharma\nsources:\n- files/2025/06/2025-06-15-meeting-notes-seoul-0626.md\n- files/2025/06/2025-06-20-email-red-hazel-0447.md\n- files/2025/07/2025-07-27-status-report-red-hazel-0157.md\n",
+    "tokens": 197
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"2023-06-25\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "2023-06-25",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for '2023-06-25':\n1. files/2024/01/2024-01-25-status-report-plover-0066.md | 2024-01-25 | Status report: Project Plover | Start date: 2023-06-25",
+    "tokens": 83
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"2023-06-25\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "2023-06-25",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for '2023-06-25':\n1. files/2024/01/2024-01-25-status-report-plover-0066.md | 2024-01-25 | Status report: Project Plover | Start date: 2023-06-25",
+    "tokens": 83
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"2023-06-25\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "2023-06-25",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for '2023-06-25':\n1. files/2024/01/2024-01-25-status-report-plover-0066.md | 2024-01-25 | Status report: Project Plover | Start date: 2023-06-25",
+    "tokens": 83
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"2023-06-25\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "2023-06-25",
+     "k": 1
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   25,
+   35,
+   35,
+   35,
+   35
+  ]
+ },
+ {
+  "id": "company_a-eval-0066",
+  "question": "Which office is the team behind Project Quasar based in?",
+  "gold": "Seoul",
+  "qtype": "multihop",
+  "answer": "The team behind Project Quasar is based in the Seoul office.",
+  "correct": true,
+  "reward": 1.07115,
+  "ended": "answer",
+  "tokens_read": 577,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Quasar\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Quasar"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Quasar':\n1. notes/projects/quasar | Project Quasar | as_of 2025-09-30 | owner: Grace Akhtar\n2. notes/projects/grey-quasar | Project Grey Quasar | as_of 2025-09-30 | owner: Ravi Dalton\n3. notes/teams/data-platform | Data Platform team | as_of 2025-09-30 | - Project Quasar (completed)\n4. notes/index/projects | Index: projects | as_of 2025-09-30 | - Project Grey Quasar: notes/projects/grey-quasar\n5. notes/offices/seoul | Seoul office | as_of 2025-09-30 | - Project Quasar (completed)",
+    "tokens": 177
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/seoul\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/seoul"
+    },
+    "error": null,
+    "observation": "# Seoul office\nnote_id: notes/offices/seoul\ntype: office\nas_of: 2025-09-30\nhead: James Castillo\nteams (4):\n- Data Platform\n- Billing\n- Security\n- Payments\nprojects (22):\n- Project Wren (active)\n- Project Quasar (completed)\n- Project Grey Quasar (on hold)\n- Project Plover (cancelled)\n- Project Lyra (completed)\n- Project Topaz (completed)\n- Project Quartz (active)\n- Project Garnet (completed)\n- Project Little Quartz (cancelled)\n- Project Beryl (cancelled)\n- Project Red Nebula (completed)\n- Project Swift (completed)\n- Project Crane (planning)\n- Project Cedar (completed)\n- Project Red Hazel (on hold)\n- Project Night Flint (completed)\n- Project Blue Topaz (completed)\n- Project Kestrel (planning)\n- Project Comet (planning)\n- Project Laurel (planning)\n- Project Aspen (active)\n- Project Fjord (planning)\npeople (28):\n- Grace Akhtar\n- Victor Ivanova\n- James Castillo\n- James Abbasi\n- Elena Moreau\n- Yuki Yilmaz\n- Noah Ivanova\n- Maria Popescu\n- Ravi Dalton\n- Nora Kuznetsov\n- Iris Svoboda\n- Zara Ferreira\n- Lucas Yamada\n- Lucas Silva\n- Priya Farouk\n- Ravi Murphy\n- Hana Esposito\n- Amara Mwangi\n- Tomas Gupta\n- Lina Nolan\n- James Lucero\n- Arjun Esposito\n- Asha Fontaine\n- Chloe Nilsen\n- Asha Pereira\n- Hana Osei\n- Leila Walsh\n- Nadia Toivonen\nsources:\n- files/2024/01/2\n[... truncated]",
+    "tokens": 400
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The team behind Project Quasar is based in the Seoul office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The team behind Project Quasar is based in the Seoul office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   25,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0078",
+  "question": "Who does the owner of Project Wren report to?",
+  "gold": "James Abbasi",
+  "qtype": "multihop",
+  "answer": "The owner of Project Wren is Iris Svoboda.",
+  "correct": false,
+  "reward": 0.050800000000000005,
+  "ended": "answer",
+  "tokens_read": 984,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Wren\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Wren",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Wren':\n1. notes/projects/wren | Project Wren | as_of 2025-09-30 | owner: Iris Svoboda\n2. notes/contracts/c-2418 | C-2418 | as_of 2025-09-30 | project: Project Wren\n3. notes/teams/payments | Payments team | as_of 2025-09-30 | - Project Wren (active)\n4. notes/clients/granite-insurance | Granite Insurance | as_of 2025-09-30 | - Project Wren (active)\n5. notes/index/projects | Index: projects | as_of 2025-09-30 | - Project Wren: notes/projects/wren",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/wren\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/wren"
+    },
+    "error": null,
+    "observation": "# Project Wren\nnote_id: notes/projects/wren\ntype: project\nas_of: 2025-09-30\nowner: Iris Svoboda\nteam: Payments\nbudget: $1,750,000\nstatus: active\nstart_date: 2024-02-26\nend_date: 2025-11-10\nclient: Granite Insurance\nsources:\n- files/2025/06/2025-06-01-status-report-wren-0047.md\n- files/2025/06/2025-06-11-email-wren-0443.md\n- files/2025/09/2025-09-17-meeting-notes-seoul-0633.md\n",
+    "tokens": 193
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Wren\", \"k\": 5, \"since\": \"2025-06-01\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Wren",
+     "k": 5,
+     "since": "2025-06-01"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Wren' since 2025-06-01:\n1. files/2025/10/2025-10-26-email-wren-0512.md | 2025-10-26 | Update: Project Wren | Project Wren is now completed; it wrapped up on 2025-10-26.\n2. files/2025/10/2025-10-08-email-wren-0489.md | 2025-10-08 | Update: Project Wren | Finance approved a new budget of $1,270,000 for Project Wren (previously 1,750,000 USD).\n3. files/2025/10/2025-10-04-status-report-wren-0048.md | 2025-10-04 | Status report: Project Wren | Project: Project Wren\n4. files/2025/06/2025-06-01-status-report-wren-0047.md | 2025-06-01 | Status report: Project Wren | Project: Project Wren\n5. files/2025/06/2025-06-11-email-wren-0443.md | 2025-06-11 | Update: Project Wren | Project Wren has a new target end date of Nov 10, 2025 (previously Aug 30, 2025).",
+    "tokens": 381
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/10/2025-10-26-email-wren-0512.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/10/2025-10-26-email-wren-0512.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Wren\nDate: 2025-10-26\nType: email\nFrom: Iris Svoboda\n\nHi all,\n\nProject Wren is now completed; it wrapped up on 2025-10-26.\n\nLet me know if you have any questions.\nHappy to walk anyone through the reasoning in more detail.\nPlease flag any concerns before the end of the week.\nThe decision log has been updated accordingly.\nA reminder that Nora Kuznetsov is collecting feedback on Project North Falcon.\nThanks to everyone who contributed to the review this week.\nI will share the updated plan in the usual channel.\nThe standard reporting templates still apply.\nApologies for the late notice on this one.\nFinance has been looped in and has the details.\nWe will revisit this at the next quarterly planning session.\nPlease update any dashboards or trackers that reference this.\nNo action is needed from most of you.\n",
+    "tokens": 194
+   },
+   {
+    "assistant": "The owner of Project Wren is Iris Svoboda.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The owner of Project Wren is Iris Svoboda.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The owner of Project Wren is Iris Svoboda."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   24,
+   43,
+   48,
+   13,
+   30
+  ]
+ },
+ {
+  "id": "company_a-eval-0170",
+  "question": "How many projects has the Infrastructure team completed?",
+  "gold": "1",
+  "qtype": "aggregate",
+  "answer": "The Infrastructure team has completed 1 project: Project Ibis.",
+  "correct": true,
+  "reward": 1.0416,
+  "ended": "answer",
+  "tokens_read": 1168,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Infrastructure team completed projects\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Infrastructure team completed projects",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Infrastructure team completed projects':\n1. notes/projects/ibis | Project Ibis | as_of 2025-09-30 | team: Infrastructure\n2. notes/offices/denver | Denver office | as_of 2025-09-30 | - Infrastructure\n3. notes/teams/data-platform | Data Platform team | as_of 2025-09-30 | projects (7):\n4. notes/teams/customer-success | Customer Success team | as_of 2025-09-30 | projects (3):\n5. notes/teams/payments | Payments team | as_of 2025-09-30 | projects (9):",
+    "tokens": 159
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/ibis\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/ibis"
+    },
+    "error": null,
+    "observation": "# Project Ibis\nnote_id: notes/projects/ibis\ntype: project\nas_of: 2025-09-30\nowner: Samuel Haddad\nteam: Infrastructure\nbudget: $4,180,000\nstatus: completed\nstart_date: 2023-06-13\nend_date: 2024-09-16\nclient: Pinehill Energy\nsources:\n- files/2024/08/2024-08-25-meeting-notes-denver-0597.md\n- files/2024/08/2024-08-29-status-report-ibis-0070.md\n- files/2024/09/2024-09-16-email-ibis-0343.md\n",
+    "tokens": 197
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/08/2024-08-25-meeting-notes-denver-0597.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/08/2024-08-25-meeting-notes-denver-0597.md"
+    },
+    "error": null,
+    "observation": "# Weekly portfolio sync: Denver office\nDate: 2024-08-25\nType: meeting notes\n\nAttendees: Tomas Gupta, Sofia Lund, Daniel Kim, Samuel Haddad\n\nDecisions:\n1. The owner of Project Vega changes from Nadia Pinto to Samuel Haddad.\n2. Project Ibis: budget changed from $3.36M to $4.18 million after the finance review.\n\nSeveral attendees joined remotely.\nA reminder was given to keep the tracker current.\nAsha Pereira and David Sato are pairing on documentation this week.\nThe group agreed to keep the agenda short going forward.\nRisks were discussed briefly; nothing new was escalated.\nThe retro format will be tried again next month.\nQuestions on tooling were taken offline.\nHiring updates were deferred to the staff meeting.\nNotes are shared with everyone on the invite.\nAction items from last week were reviewed and owners confirmed.\nThe next sync is scheduled for the same time next week.\nHoliday schedules may affect response times over the coming weeks.\nComments on the draft process document are still welcome.\nA short survey about tooling will go out later this month.\nA recording of the last review is available for anyone who missed it.\nThanks for keeping the trackers and tickets up to date.\n",
+    "tokens": 264
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/08/2024-08-29-status-report-ibis-0070.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/08/2024-08-29-status-report-ibis-0070.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Ibis\nDate: 2024-08-29\nType: status report\nFrom: Samuel Haddad\n\nProject: Project Ibis\nOwner: Samuel Haddad\nTeam: Infrastructure\nStatus: active\nBudget: $4,180,000\nStart date: Jun 13, 2023\nTarget end date: 18 Jul 2024\nClient: Pinehill Energy\n\nMetrics are reviewed weekly by the project leads.\nThe team held its regular demo for interested stakeholders.\nVendor coordination is proceeding as planned.\nOverall delivery remains on the agreed scope.\nTesting coverage improved slightly over the last cycle.\nOpen questions are listed in the project wiki.\nDependencies with other teams are tracked in the shared board.\nDocumentation was refreshed for the current milestone.\nStakeholder communication continues on the usual cadence.\nNo new security findings were raised this period.\nThe quarterly planning templates are available in the shared drive.\nAs always, the shared calendar has the latest meeting times.\nPlease keep customer details out of public channels.\nOffice hours for questions continue on Thursday afternoons.\nThis summary will also be linked from the weekly newsletter.\nComments on the draft process document are still welcome.\nHoliday schedules may affect response times over the coming weeks.\n",
+    "tokens": 268
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/09/2024-09-16-email-ibis-0343.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/09/2024-09-16-email-ibis-0343.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Ibis\nDate: 2024-09-16\nType: email\nFrom: Samuel Haddad\n\nHi all,\n\nProject Ibis is now completed; it wrapped up on September 16, 2024.\n\nHappy to walk anyone through the reasoning in more detail.\nFinance has been looped in and has the details.\nI will share the updated plan in the usual channel.\nApologies for the late notice on this one.\nPlease update any dashboards or trackers that reference this.\nThe standard reporting templates still apply.\nWe will revisit this at the next quarterly planning session.\nThanks to everyone who contributed to the review this week.\nThe decision log has been updated accordingly.\nLet me know if you have any questions.\nPlease flag any concerns before the end of the week.\nNo action is needed from most of you.\nThis summary will also be linked from the weekly newsletter.\nAny travel requests should go through the usual approval flow.\nWe are trying to keep these updates short and easy to scan.\nAs always, the shared calendar has the latest meeting times.\nThe internal wiki has background reading for new joiners.\nPlease keep customer details out of public channels.\nA recording of the last review is available for anyone who missed it.\nHoliday schedules may affect response times over the coming weeks.\nThe quarterly planning templates are available in the shared drive.\n",
+    "tokens": 280
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Infrastructure team has completed 1 project: Project Ibis.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Infrastructure team has completed 1 project: Project Ibis."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   29,
+   25,
+   50,
+   50,
+   49,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0159",
+  "question": "What is the current headcount of the Developer Tools team?",
+  "gold": "9",
+  "qtype": "aggregate",
+  "answer": "The current headcount of the Developer Tools team is 8.",
+  "correct": false,
+  "reward": 0.08535000000000001,
+  "ended": "answer",
+  "tokens_read": 293,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Developer Tools team headcount\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Developer Tools team headcount",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Developer Tools team headcount':\n1. notes/teams/developer-tools | Developer Tools team | as_of 2025-09-30 | office: Denver\n2. notes/people/maria-suzuki | Maria Suzuki | as_of 2025-09-30 | team: Developer Tools\n3. notes/index/teams | Index: teams | as_of 2025-09-30 | - Developer Tools team: notes/teams/developer-tools\n4. notes/people/hugo-chen | Hugo Chen | as_of 2025-09-30 | team: Developer Tools\n5. notes/people/david-gupta | David Gupta | as_of 2025-09-30 | team: Developer Tools",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/developer-tools\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/developer-tools"
+    },
+    "error": null,
+    "observation": "# Developer Tools team\nnote_id: notes/teams/developer-tools\ntype: team\nas_of: 2025-09-30\noffice: Denver\nlead: Hugo Chen\nmembers (8):\n- Hugo Chen\n- Grace Murphy\n- Yuki Hughes\n- Maria Suzuki\n- Diego Romero\n- Daniel Osei\n- David Gupta\n- James Nowak\nprojects (0):\nsources:\n- files/2024/01/2024-01-02-directory-denver-0005.md\n",
+    "tokens": 119
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current headcount of the Developer Tools team is 8.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current headcount of the Developer Tools team is 8."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   30,
+   26,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0203",
+  "question": "Who is the client for Project Atlas?",
+  "gold": "Riverbend Pharma",
+  "qtype": "gap",
+  "answer": "The client for Project Atlas is Riverbend Pharma.",
+  "correct": true,
+  "reward": 1.0681,
+  "ended": "answer",
+  "tokens_read": 638,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Atlas\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Atlas"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Atlas':\n1. notes/contracts/c-7540 | C-7540 | as_of 2025-09-30 | project: Project Atlas\n2. notes/clients/riverbend-pharma | Riverbend Pharma | as_of 2025-09-30 | - Project Atlas (planning)\n3. notes/teams/logistics | Logistics team | as_of 2025-09-30 | - Project Atlas (planning)\n4. notes/offices/madrid | Madrid office | as_of 2025-09-30 | - Project Atlas (planning)\n5. notes/index/projects | Index: projects | as_of 2025-09-30 | - Project Aspen: notes/projects/aspen",
+    "tokens": 182
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-7540\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-7540"
+    },
+    "error": null,
+    "observation": "# C-7540\nnote_id: notes/contracts/c-7540\ntype: contract\nas_of: 2025-09-30\nclient: Riverbend Pharma\nvalue: $1,860,000\nproject: Project Atlas\nsources:\n- files/2025/02/2025-02-17-contract-summary-c-7540-0398.md\n- files/2025/04/2025-04-02-contract-summary-c-7540-0415.md\n",
+    "tokens": 141
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Atlas\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Atlas",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Project Atlas':\n1. files/2025/05/2025-05-02-email-atlas-0427.md | 2025-05-02 | Update: Project Atlas | The target end date for Project Atlas has moved from July 17, 2025 to 2025-09-15.",
+    "tokens": 91
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/05/2025-05-02-email-atlas-0427.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/05/2025-05-02-email-atlas-0427.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Atlas\nDate: 2025-05-02\nType: email\nFrom: Noah Yamada\n\nHi all,\n\nThe target end date for Project Atlas has moved from July 17, 2025 to 2025-09-15.\n\nPlease update any dashboards or trackers that reference this.\nThe decision log has been updated accordingly.\nLet me know if you have any questions.\nThanks to everyone who contributed to the review this week.\nThanks to Laura Patel for help with the Project Aspen review.\nWe will revisit this at the next quarterly planning session.\nFinance has been looped in and has the details.\nHappy to walk anyone through the reasoning in more detail.\nThe standard reporting templates still apply.\nApologies for the late notice on this one.\nPlease flag any concerns before the end of the week.\nI will share the updated plan in the usual channel.\n",
+    "tokens": 189
+   },
+   {
+    "assistant": "The client for Project Atlas is Riverbend Pharma.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The client for Project Atlas is Riverbend Pharma.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The client for Project Atlas is Riverbend Pharma."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   21,
+   29,
+   27,
+   48,
+   12,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0207",
+  "question": "What is the current status of Project Lark?",
+  "gold": "planning",
+  "qtype": "gap",
+  "answer": null,
+  "correct": false,
+  "reward": -0.0442,
+  "ended": "turn_limit",
+  "tokens_read": 884,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Lark\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Lark"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Lark':\n1. notes/index/projects | Index: projects | as_of 2025-09-30 | - Project Aspen: notes/projects/aspen\n2. notes/offices/seoul | Seoul office | as_of 2025-09-30 | - Project Wren (active)\n3. notes/teams/payments | Payments team | as_of 2025-09-30 | - Project Wren (active)\n4. notes/teams/data-platform | Data Platform team | as_of 2025-09-30 | - Project Quasar (completed)\n5. notes/offices/madrid | Madrid office | as_of 2025-09-30 | - Project Falcon (completed)",
+    "tokens": 172
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/index/projects\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/index/projects"
+    },
+    "error": null,
+    "observation": "# Index: projects\nnote_id: notes/index/projects\nas_of: 2025-09-30\n\n- Project Aspen: notes/projects/aspen\n- Project Basalt: notes/projects/basalt\n- Project Beryl: notes/projects/beryl\n- Project Blue Topaz: notes/projects/blue-topaz\n- Project Cedar: notes/projects/cedar\n- Project Cobalt: notes/projects/cobalt\n- Project Condor: notes/projects/condor\n- Project Crane: notes/projects/crane\n- Project Egret: notes/projects/egret\n- Project Falcon: notes/projects/falcon\n- Project Fjord: notes/projects/fjord\n- Project Flint: notes/projects/flint\n- Project Garnet: notes/projects/garnet\n- Project Grey Quasar: notes/projects/grey-quasar\n- Project Harbor: notes/projects/harbor\n- Project Hazel: notes/projects/hazel\n- Project Heron: notes/projects/heron\n- Project Ibis: notes/projects/ibis\n- Project Jasper: notes/projects/jasper\n- Project Juniper: notes/projects/juniper\n- Project Kestrel: notes/projects/kestrel\n- Project Laurel: notes/projects/laurel\n- Project Little Lyra: notes/projects/little-lyra\n- Project Little Quartz: notes/projects/little-quartz\n- Project Lyra: notes/projects/lyra\n- Project Meridian: notes/projects/meridian\n- Project Mesa: notes/projects/mesa\n- Project Nebula: notes/projects/nebula\n- Project Night Flint: notes/projects/night-flint\n- Project North Swift: notes/projects/north-swift\n- Project Nova: notes/projects/nova\n- Project Orion: notes/projects/orion\n- Project Plover: notes/projects/plover\n- Project Pulsar: notes/projects/pulsar\n- Project Quartz\n[... truncated]",
+    "tokens": 400
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/aspen\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/aspen"
+    },
+    "error": null,
+    "observation": "# Project Aspen\nnote_id: notes/projects/aspen\ntype: project\nas_of: 2025-09-30\nowner: Lucas Yamada\nteam: Billing\nbudget: $1,190,000\nstatus: active\nstart_date: 2024-09-21\nend_date: 2026-02-01\nclient: Westgate Insurance\nsources:\n- files/2025/08/2025-08-25-meeting-notes-seoul-0631.md\n- files/2025/09/2025-09-04-status-report-aspen-0236.md\n- files/2025/09/2025-09-13-email-aspen-0478.md\n",
+    "tokens": 192
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"files/2025/08/2025-08-25-meeting-notes-seoul-0631.md\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "files/2025/08/2025-08-25-meeting-notes-seoul-0631.md"
+    },
+    "error": "not_found",
+    "observation": "Error: no note with id 'files/2025/08/2025-08-25-meeting-notes-seoul-0631.md'. Use search_notes to find note ids.",
+    "tokens": 47
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"meeting-notes-seoul\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "meeting-notes-seoul",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'meeting-notes-seoul':\n1. files/2024/01/2024-01-20-meeting-notes-seoul-0575.md | 2024-01-20 | Weekly portfolio sync: Seoul office | Notes are shared with everyone on the invite.",
+    "tokens": 73
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-20-meeting-notes-seoul-0575.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-20-meeting-notes-seoul-0575.md"
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   23,
+   24,
+   51,
+   29,
+   50
+  ]
+ },
+ {
+  "id": "company_a-eval-0280",
+  "question": "What is the current value of contract C-3038?",
+  "gold": "$350,000",
+  "qtype": "stale",
+  "answer": "The current value of contract C-3038 is $350,000.",
+  "correct": true,
+  "reward": 1.06955,
+  "ended": "answer",
+  "tokens_read": 609,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-3038\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-3038"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-3038':\n1. notes/contracts/c-3038 | C-3038 | as_of 2025-09-30 | client: Pinehill Energy\n2. notes/index/contracts | Index: contracts | as_of 2025-09-30 | - C-3038: notes/contracts/c-3038\n3. notes/clients/pinehill-energy | Pinehill Energy | as_of 2025-09-30 | - C-3038\n4. notes/contracts/c-5467 | C-5467 | as_of 2025-09-30 | client: Riverbend Media\n5. notes/contracts/c-8036 | C-8036 | as_of 2025-09-30 | client: Riverbend Media",
+    "tokens": 211
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-3038\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-3038"
+    },
+    "error": null,
+    "observation": "# C-3038\nnote_id: notes/contracts/c-3038\ntype: contract\nas_of: 2025-09-30\nclient: Pinehill Energy\nvalue: $290,000\nsigned_date: 2022-08-12\nproject: Project Ibis\nsources:\n- files/2024/01/2024-01-04-client-accounts-pinehill-energy-0035.md\n",
+    "tokens": 115
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"project Ibis\", \"k\": 1, \"since\": \"2025-09-30\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "project Ibis",
+     "k": 1,
+     "since": "2025-09-30"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'project Ibis' since 2025-09-30:\n1. files/2025/11/2025-11-24-contract-summary-c-3038-0540.md | 2025-11-24 | Contract summary: C-3038 | Linked project: Project Ibis",
+    "tokens": 89
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/11/2025-11-24-contract-summary-c-3038-0540.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/11/2025-11-24-contract-summary-c-3038-0540.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-3038\nDate: 2025-11-24\nType: contract summary\nFrom: Diego Romero\n\nContract C-3038 with Pinehill Energy has been amended.\nThe contract value changes from $290,000 to $350K.\nLinked project: Project Ibis\n\nTesting coverage improved slightly over the last cycle.\nStakeholder communication continues on the usual cadence.\nThe team held its regular demo for interested stakeholders.\nDependencies with other teams are tracked in the shared board.\nNo new security findings were raised this period.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nVendor coordination is proceeding as planned.\nDocumentation was refreshed for the current milestone.\nOpen questions are listed in the project wiki.\nWe are trying to keep these updates short and easy to scan.\nWe will send a follow-up once the remaining questions are answered.\n",
+    "tokens": 194
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current value of contract C-3038 is $350,000.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current value of contract C-3038 is $350,000."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   29,
+   43,
+   54,
+   39
+  ]
+ },
+ {
+  "id": "company_a-eval-0260",
+  "question": "What team does Nora Ahmed currently belong to?",
+  "gold": "Security",
+  "qtype": "stale",
+  "answer": "Nora Ahmed currently belongs to the Mobile Apps team.",
+  "correct": false,
+  "reward": 0.08080000000000001,
+  "ended": "answer",
+  "tokens_read": 384,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Nora Ahmed\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Nora Ahmed"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Nora Ahmed':\n1. notes/people/nora-ahmed | Nora Ahmed | as_of 2025-09-30 | team: Mobile Apps\n2. notes/teams/mobile-apps | Mobile Apps team | as_of 2025-09-30 | - Nora Ahmed\n3. notes/people/nora-kuznetsov | Nora Kuznetsov | as_of 2025-09-30 | team: Security\n4. notes/offices/toronto | Toronto office | as_of 2025-09-30 | - Nora Ahmed\n5. notes/index/people | Index: people | as_of 2025-09-30 | - Nora Ahmed: notes/people/nora-ahmed",
+    "tokens": 173
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/nora-ahmed\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/nora-ahmed"
+    },
+    "error": null,
+    "observation": "# Nora Ahmed\nnote_id: notes/people/nora-ahmed\ntype: person\nas_of: 2025-09-30\nteam: Mobile Apps\nrole: Senior Engineering Manager\nmanager: Ana Sharma\nstart_date: 2017-03-29\noffice: Toronto\nsources:\n- files/2024/05/2024-05-07-hr-announcement-toronto-0300.md\n- files/2025/08/2025-08-19-hr-announcement-toronto-0465.md\n- files/2025/09/2025-09-15-hr-announcement-mobile-apps-0479.md\n",
+    "tokens": 176
+   },
+   {
+    "assistant": "The team that Nora Ahmed currently belongs to is Mobile Apps.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Nora Ahmed currently belongs to the Mobile Apps team.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Nora Ahmed currently belongs to the Mobile Apps team."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   27,
+   13,
+   29
+  ]
+ }
+]

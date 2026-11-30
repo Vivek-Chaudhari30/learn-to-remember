@@ -1,0 +1,657 @@
+[
+ {
+  "id": "company_a-eval-0058",
+  "question": "When did Project Red Hazel start?",
+  "gold": "2023-06-25",
+  "qtype": "lookup",
+  "answer": "Project Red Hazel started on 2023-06-25.",
+  "correct": true,
+  "reward": 1.0657,
+  "ended": "answer",
+  "tokens_read": 686,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Red Hazel\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Red Hazel"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Red Hazel':\n1. notes/projects/red-hazel | Project Red Hazel | as_of 2025-09-30 | owner: Tomas Gupta\n2. notes/index/projects | Index: projects | as_of 2025-09-30 | - Project Red Hazel: notes/projects/red-hazel\n3. notes/clients/riverbend-pharma | Riverbend Pharma | as_of 2025-09-30 | - Project Red Hazel (on hold)\n4. notes/projects/red-nebula | Project Red Nebula | as_of 2025-09-30 | owner: Ravi Dalton\n5. notes/teams/payments | Payments team | as_of 2025-09-30 | - Project Red Hazel (on hold)",
+    "tokens": 182
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/red-hazel\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/red-hazel"
+    },
+    "error": null,
+    "observation": "# Project Red Hazel\nnote_id: notes/projects/red-hazel\ntype: project\nas_of: 2025-09-30\nowner: Tomas Gupta\nteam: Payments\nbudget: $2,110,000\nstatus: on hold\nstart_date: 2023-06-25\nend_date: 2024-10-09\nclient: Riverbend Pharma\nsources:\n- files/2025/06/2025-06-15-meeting-notes-seoul-0626.md\n- files/2025/06/2025-06-20-email-red-hazel-0447.md\n- files/2025/07/2025-07-27-status-report-red-hazel-0157.md\n",
+    "tokens": 197
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"2023-06-25\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "2023-06-25",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for '2023-06-25':\n1. files/2024/01/2024-01-25-status-report-plover-0066.md | 2024-01-25 | Status report: Project Plover | Start date: 2023-06-25",
+    "tokens": 83
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-25-status-report-plover-0066.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-25-status-report-plover-0066.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Plover\nDate: 2024-01-25\nType: status report\nFrom: Diego Romero\n\nProject: Project Plover\nOwner: Diego Romero\nTeam: Payments\nStatus: active\nBudget: 3,580,000 USD\nStart date: 2023-06-25\nTarget end date: 20 Mar 2024\nClient: Crescent Capital\n\nNo new security findings were raised this period.\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nOpen questions are listed in the project wiki.\nThe team held its regular demo for interested stakeholders.\nDocumentation was refreshed for the current milestone.\nDependencies with other teams are tracked in the shared board.\nVendor coordination is proceeding as planned.\nTesting coverage improved slightly over the last cycle.\nOverall delivery remains on the agreed scope.\nAs always, the shared calendar has the latest meeting times.\nHoliday schedules may affect response times over the coming weeks.\nThis summary will also be linked from the weekly newsletter.\n",
+    "tokens": 224
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Red Hazel started on 2023-06-25.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Red Hazel started on 2023-06-25."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   25,
+   35,
+   49,
+   35
+  ]
+ },
+ {
+  "id": "company_a-eval-0049",
+  "question": "Who does Yuki Dubois currently report to?",
+  "gold": "Diego Weber",
+  "qtype": "lookup",
+  "answer": "Yuki Dubois currently reports to Diego Weber.",
+  "correct": false,
+  "reward": 0.082,
+  "ended": "answer",
+  "tokens_read": 360,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Yuki Dubois\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Yuki Dubois"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Yuki Dubois':\n1. notes/people/yuki-dubois | Yuki Dubois | as_of 2025-09-30 | team: Design Systems\n2. notes/teams/design-systems | Design Systems team | as_of 2025-09-30 | - Yuki Dubois\n3. notes/clients/stonebridge-retail | Stonebridge Retail | as_of 2025-09-30 | account_manager: Yuki Dubois\n4. notes/offices/toronto | Toronto office | as_of 2025-09-30 | - Yuki Dubois\n5. notes/people/yuki-popescu | Yuki Popescu | as_of 2025-09-30 | team: Design Systems",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/yuki-dubois\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/yuki-dubois"
+    },
+    "error": null,
+    "observation": "# Yuki Dubois\nnote_id: notes/people/yuki-dubois\ntype: person\nas_of: 2025-09-30\nteam: Design Systems\nrole: Engineering Manager\nmanager: Diego Weber\nstart_date: 2017-08-17\noffice: Toronto\nsources:\n- files/2024/12/2024-12-31-hr-announcement-yuki-dubois-0381.md\n- files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md\n- files/2025/02/2025-02-24-hr-announcement-design-systems-0402.md\n",
+    "tokens": 179
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Yuki Dubois currently reports to Diego Weber.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Yuki Dubois currently reports to Diego Weber."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   27,
+   28
+  ]
+ },
+ {
+  "id": "company_a-eval-0097",
+  "question": "What is the job title of Amara Mwangi's manager?",
+  "gold": "Engineering Manager",
+  "qtype": "multihop",
+  "answer": "The job title of Amara Mwangi's manager is Engineering Manager.",
+  "correct": true,
+  "reward": 1.0681500000000002,
+  "ended": "answer",
+  "tokens_read": 637,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Amara Mwangi's manager\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Amara Mwangi's manager"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Amara Mwangi's manager':\n1. notes/people/amara-mwangi | Amara Mwangi | as_of 2025-09-30 | manager: James Castillo\n2. notes/people/amara-kuznetsov | Amara Kuznetsov | as_of 2025-09-30 | manager: Mateo Sato\n3. notes/clients/highland-logistics | Highland Logistics | as_of 2025-09-30 | account_manager: Amara Mwangi\n4. notes/teams/security | Security team | as_of 2025-09-30 | - Amara Mwangi\n5. notes/people/aisha-mwangi | Aisha Mwangi | as_of 2025-09-30 | manager: Ethan Vidal",
+    "tokens": 190
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/amara-mwangi\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/amara-mwangi"
+    },
+    "error": null,
+    "observation": "# Amara Mwangi\nnote_id: notes/people/amara-mwangi\ntype: person\nas_of: 2025-09-30\nrole: Product Designer\nmanager: James Castillo\nstart_date: 2021-10-08\noffice: Seoul\nsources:\n- files/2024/01/2024-01-03-team-roster-security-0015.md\n",
+    "tokens": 100
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"manager\", \"k\": 1, \"since\": \"2025-09-30\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "manager",
+     "k": 1,
+     "since": "2025-09-30"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'manager' since 2025-09-30:\n1. files/2025/12/2025-12-18-team-roster-infrastructure-0680.md | 2025-12-18 | Year-end roster: Infrastructure | Members (name | role | manager):",
+    "tokens": 81
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-18-team-roster-infrastructure-0680.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-18-team-roster-infrastructure-0680.md"
+    },
+    "error": null,
+    "observation": "# Year-end roster: Infrastructure\nDate: 2025-12-18\nType: team roster\n\nTeam: Infrastructure (Denver office)\nLead: Aisha Rossi\n\nMembers (name | role | manager):\n- Aisha Rossi | Engineering Manager | Ethan Vidal\n- Samuel Haddad | Group Product Manager | Aisha Rossi\n- Omar Ortiz | Data Analyst | Aisha Rossi\n- Daniel Kim | Engineering Manager | Aisha Rossi\n- Nadia Pinto | Product Designer | Aisha Rossi\n- Mateo Ishikawa | Senior Data Analyst | Aisha Rossi\n- Victor Vargas | Group Product Manager | Aisha Rossi\n- Diego Ali | Senior Software Engineer | Aisha Rossi\n- Arjun Andersen | Software Engineer | Aisha Rossi\n\nProjects run by the team:\n- Project Ibis: completed\n- Project Pulsar: cancelled\n- Project North Swift: active\n- Project Vega: active\n\nAccess requests are being handled by IT.\nOnboarding materials are available on the intranet.\nManagers have been briefed on the change.\nThank you for your continued support during these changes.\nUpdated org charts will follow in the internal directory.\nThis announcement is shared with the whole company.\nPlease make them feel welcome.\nReach out to People Operations with any questions.\n",
+    "tokens": 266
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The job title of Amara Mwangi's manager is Engineering Manager.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The job title of Amara Mwangi's manager is Engineering Manager."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   27,
+   41,
+   50,
+   33
+  ]
+ },
+ {
+  "id": "company_a-eval-0062",
+  "question": "What is the job title of Marco Barros's manager?",
+  "gold": "Senior Engineering Manager",
+  "qtype": "multihop",
+  "answer": null,
+  "correct": false,
+  "reward": -0.03715,
+  "ended": "turn_limit",
+  "tokens_read": 743,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Marco Barros\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Marco Barros",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Marco Barros':\n1. notes/teams/customer-success | Customer Success team | as_of 2025-09-30 | - Marco Barros\n2. notes/offices/madrid | Madrid office | as_of 2025-09-30 | - Marco Barros\n3. notes/people/marco-abbasi | Marco Abbasi | as_of 2025-09-30 | team: Logistics\n4. notes/people/marco-gallo | Marco Gallo | as_of 2025-09-30 | team: Analytics\n5. notes/teams/analytics | Analytics team | as_of 2025-09-30 | - Marco Gallo",
+    "tokens": 166
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/customer-success\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/customer-success"
+    },
+    "error": null,
+    "observation": "# Customer Success team\nnote_id: notes/teams/customer-success\ntype: team\nas_of: 2025-09-30\noffice: Madrid\nlead: Mateo Sato\nmembers (4):\n- Mateo Sato\n- Marco Barros\n- Sofia Lund\n- Amara Kuznetsov\nprojects (3):\n- Project Falcon (completed)\n- Project Meridian (completed)\n- Project Zenith (active)\nsources:\n- files/2024/01/2024-01-02-directory-madrid-0006.md\n",
+    "tokens": 129
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/madrid\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/madrid"
+    },
+    "error": "not_found",
+    "observation": "Error: no note with id 'notes/teams/madrid'. Use search_notes to find note ids.",
+    "tokens": 22
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Madrid\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Madrid",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Madrid':\n1. notes/offices/madrid | Madrid office | as_of 2025-09-30 | head: Diego Ferreira\n2. notes/index/offices | Index: offices | as_of 2025-09-30 | - Madrid office: notes/offices/madrid\n3. notes/people/aisha-olsen | Aisha Olsen | as_of 2025-09-30 | office: Madrid\n4. notes/people/victor-iyer | Victor Iyer | as_of 2025-09-30 | office: Madrid\n5. notes/people/fatima-yilmaz | Fatima Yilmaz | as_of 2025-09-30 | office: Madrid",
+    "tokens": 176
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/madrid\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/madrid"
+    },
+    "error": null,
+    "observation": "# Madrid office\nnote_id: notes/offices/madrid\ntype: office\nas_of: 2025-09-30\nhead: Diego Ferreira\nteams (2):\n- Logistics\n- Customer Success\nprojects (8):\n- Project Falcon (completed)\n- Project Orion (planning)\n- Project Meridian (completed)\n- Project Flint (active)\n- Project North Falcon (on hold)\n- Project Zenith (active)\n- Project Atlas (planning)\n- Project Egret (planning)\npeople (12):\n- Victor Iyer\n- Mateo Sato\n- Fatima Yilmaz\n- Marco Barros\n- Chloe Usman\n- Mateo Pinto\n- Marco Abbasi\n- Sofia Lund\n- Amara Kuznetsov\n- Diego Ferreira\n- Noah Yamada\n- Aisha Olsen\nsources:\n- files/2024/01/2024-01-02-directory-madrid-0006.md\n- files/2025/02/2025-02-25-hr-announcement-madrid-0403.md\n",
+    "tokens": 250
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/logistics\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/logistics"
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   25,
+   26,
+   27,
+   26,
+   25
+  ]
+ },
+ {
+  "id": "company_a-eval-0136",
+  "question": "How many on-hold projects do teams in the Madrid office have?",
+  "gold": "1",
+  "qtype": "aggregate",
+  "answer": "Teams in the Madrid office have 1 on-hold project: Project Quartz.",
+  "correct": true,
+  "reward": 1.0645,
+  "ended": "answer",
+  "tokens_read": 710,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Madrid office on-hold projects\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Madrid office on-hold projects"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Madrid office on-hold projects':\n1. notes/offices/madrid | Madrid office | as_of 2025-09-30 | projects (8):\n2. notes/teams/logistics | Logistics team | as_of 2025-09-30 | office: Madrid\n3. notes/index/offices | Index: offices | as_of 2025-09-30 | - Madrid office: notes/offices/madrid\n4. notes/teams/customer-success | Customer Success team | as_of 2025-09-30 | office: Madrid\n5. notes/teams/mobile-apps | Mobile Apps team | as_of 2025-09-30 | office: Toronto",
+    "tokens": 169
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/madrid\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/madrid"
+    },
+    "error": null,
+    "observation": "# Madrid office\nnote_id: notes/offices/madrid\ntype: office\nas_of: 2025-09-30\nhead: Diego Ferreira\nteams (2):\n- Logistics\n- Customer Success\nprojects (8):\n- Project Falcon (completed)\n- Project Orion (planning)\n- Project Meridian (completed)\n- Project Flint (active)\n- Project North Falcon (on hold)\n- Project Zenith (active)\n- Project Atlas (planning)\n- Project Egret (planning)\npeople (12):\n- Victor Iyer\n- Mateo Sato\n- Fatima Yilmaz\n- Marco Barros\n- Chloe Usman\n- Mateo Pinto\n- Marco Abbasi\n- Sofia Lund\n- Amara Kuznetsov\n- Diego Ferreira\n- Noah Yamada\n- Aisha Olsen\nsources:\n- files/2024/01/2024-01-02-directory-madrid-0006.md\n- files/2025/02/2025-02-25-hr-announcement-madrid-0403.md\n",
+    "tokens": 250
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"on hold\", \"k\": 1, \"since\": \"2025-09-30\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "on hold",
+     "k": 1,
+     "since": "2025-09-30"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'on hold' since 2025-09-30:\n1. files/2025/12/2025-12-04-status-report-quartz-0087.md | 2025-12-04 | Status report: Project Quartz | Status: on hold",
+    "tokens": 77
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-04-status-report-quartz-0087.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-04-status-report-quartz-0087.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Quartz\nDate: 2025-12-04\nType: status report\nFrom: Zara Ferreira\n\nProject: Project Quartz\nOwner: Zara Ferreira\nTeam: Data Platform\nStatus: on hold\nBudget: $4.07 million\nStart date: Jun 28, 2023\nTarget end date: January 1, 2024\nClient: Stonebridge Retail\n\nNo new security findings were raised this period.\nVendor coordination is proceeding as planned.\nDocumentation was refreshed for the current milestone.\nStakeholder communication continues on the usual cadence.\nThe team held its regular demo for interested stakeholders.\nOpen questions are listed in the project wiki.\nDependencies with other teams are tracked in the shared board.\nTesting coverage improved slightly over the last cycle.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nThanks for keeping the trackers and tickets up to date.\nIf anything here looks wrong, reply directly and we will correct it.\n",
+    "tokens": 214
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Teams in the Madrid office have 1 on-hold project: Project Quartz.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Teams in the Madrid office have 1 on-hold project: Project Quartz."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   26,
+   42,
+   49,
+   34
+  ]
+ },
+ {
+  "id": "company_a-eval-0162",
+  "question": "How many contracts has Riverbend Pharma signed with us?",
+  "gold": "2",
+  "qtype": "aggregate",
+  "answer": "Riverbend Pharma has signed $1,860,000 in contracts with us.",
+  "correct": false,
+  "reward": 0.05995,
+  "ended": "answer",
+  "tokens_read": 801,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Riverbend Pharma\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Riverbend Pharma",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Riverbend Pharma':\n1. notes/clients/riverbend-pharma | Riverbend Pharma | as_of 2025-09-30 | industry: pharmaceuticals\n2. notes/index/clients | Index: clients | as_of 2025-09-30 | - Riverbend Pharma: notes/clients/riverbend-pharma\n3. notes/contracts/c-7540 | C-7540 | as_of 2025-09-30 | client: Riverbend Pharma\n4. notes/clients/riverbend-motors | Riverbend Motors | as_of 2025-09-30 | industry: automotive\n5. notes/clients/riverbend-media | Riverbend Media | as_of 2025-09-30 | industry: media",
+    "tokens": 197
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-7540\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-7540"
+    },
+    "error": null,
+    "observation": "# C-7540\nnote_id: notes/contracts/c-7540\ntype: contract\nas_of: 2025-09-30\nclient: Riverbend Pharma\nvalue: $1,860,000\nproject: Project Atlas\nsources:\n- files/2025/02/2025-02-17-contract-summary-c-7540-0398.md\n- files/2025/04/2025-04-02-contract-summary-c-7540-0415.md\n",
+    "tokens": 141
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/02/2025-02-17-contract-summary-c-7540-0398.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/02/2025-02-17-contract-summary-c-7540-0398.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-7540\nDate: 2025-02-17\nType: contract summary\nFrom: Yuki Hughes\n\nContract C-7540 with Riverbend Pharma has been signed.\nSigned on: Feb 17, 2025\nTotal value: $1.46M\nLinked project: Project Atlas\n\nVendor coordination is proceeding as planned.\nOverall delivery remains on the agreed scope.\nOpen questions are listed in the project wiki.\nStakeholder communication continues on the usual cadence.\nTesting coverage improved slightly over the last cycle.\nThe team held its regular demo for interested stakeholders.\nDependencies with other teams are tracked in the shared board.\nNo new security findings were raised this period.\nDocumentation was refreshed for the current milestone.\nMetrics are reviewed weekly by the project leads.\nAny travel requests should go through the usual approval flow.\nA short survey about tooling will go out later this month.\nComments on the draft process document are still welcome.\nPlease keep customer details out of public channels.\nWe will send a follow-up once the remaining questions are answered.\n",
+    "tokens": 229
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/04/2025-04-02-contract-summary-c-7540-0415.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/04/2025-04-02-contract-summary-c-7540-0415.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-7540\nDate: 2025-04-02\nType: contract summary\nFrom: Yuki Hughes\n\nContract C-7540 with Riverbend Pharma has been amended.\nThe contract value changes from $1.46M to $1,860,000.\nLinked project: Project Atlas\n\nDocumentation was refreshed for the current milestone.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nThe team held its regular demo for interested stakeholders.\nStakeholder communication continues on the usual cadence.\nNo new security findings were raised this period.\nTesting coverage improved slightly over the last cycle.\nOpen questions are listed in the project wiki.\nVendor coordination is proceeding as planned.\nDependencies with other teams are tracked in the shared board.\nA short survey about tooling will go out later this month.\nPlease keep customer details out of public channels.\nA recording of the last review is available for anyone who missed it.\nWe will send a follow-up once the remaining questions are answered.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 234
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Riverbend Pharma has signed $1,860,000 in contracts with us.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Riverbend Pharma has signed $1,860,000 in contracts with us."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   29,
+   29,
+   54,
+   54,
+   39
+  ]
+ },
+ {
+  "id": "company_a-eval-0211",
+  "question": "Which client is contract C-4513 with?",
+  "gold": "Crescent Capital",
+  "qtype": "gap",
+  "answer": "The client with contract C-4513 is Crescent Capital.",
+  "correct": true,
+  "reward": 1.0690000000000002,
+  "ended": "answer",
+  "tokens_read": 620,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-4513\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-4513"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-4513':\n1. notes/contracts/c-4513 | C-4513 | as_of 2025-09-30 | signed_date: 2023-05-01\n2. notes/clients/crescent-capital | Crescent Capital | as_of 2025-09-30 | - C-4513\n3. notes/index/contracts | Index: contracts | as_of 2025-09-30 | - C-4513: notes/contracts/c-4513\n4. notes/contracts/c-5467 | C-5467 | as_of 2025-09-30 | client: Riverbend Media\n5. notes/contracts/c-8036 | C-8036 | as_of 2025-09-30 | client: Riverbend Media",
+    "tokens": 219
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/clients/crescent-capital\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/clients/crescent-capital"
+    },
+    "error": null,
+    "observation": "# Crescent Capital\nnote_id: notes/clients/crescent-capital\ntype: client\nas_of: 2025-09-30\nindustry: financial services\nhq_city: Montreal\naccount_manager: Tomas Gupta\ncontracts (3):\n- C-4513\n- C-5098\n- C-2715\nprojects (2):\n- Project Plover (cancelled)\n- Project Nebula (completed)\nsources:\n- files/2024/01/2024-01-04-client-accounts-crescent-capital-0024.md\n",
+    "tokens": 133
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-04-client-accounts-crescent-capital-0024.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-04-client-accounts-crescent-capital-0024.md"
+    },
+    "error": null,
+    "observation": "# Client account: Crescent Capital\nDate: 2024-01-04\nType: client accounts\n\nClient: Crescent Capital\nIndustry: financial services\nHeadquarters: Montreal\nAccount manager: Tomas Gupta\n\nContracts on file:\n- C-4513: $1.08M, signed 1 May 2023, covering Project Plover\n- C-5098: $1,220,000, signed 2022-11-04, covering Project Nebula\nMetrics are reviewed weekly by the project leads.\nOpen questions are listed in the project wiki.\nOverall delivery remains on the agreed scope.\nNo new security findings were raised this period.\nVendor coordination is proceeding as planned.\nTesting coverage improved slightly over the last cycle.\nThe team held its regular demo for interested stakeholders.\nStakeholder communication continues on the usual cadence.\nDependencies with other teams are tracked in the shared board.\nDocumentation was refreshed for the current milestone.\nThe internal wiki has background reading for new joiners.\nThe quarterly planning templates are available in the shared drive.\nComments on the draft process document are still welcome.\nWe are trying to keep these updates short and easy to scan.\nIf anything here looks wrong, reply directly and we will correct it.\n",
+    "tokens": 268
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The client with contract C-4513 is Crescent Capital.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The client with contract C-4513 is Crescent Capital."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   27,
+   52,
+   32
+  ]
+ },
+ {
+  "id": "company_a-eval-0217",
+  "question": "What is Daniel Mahmoud's current job title?",
+  "gold": "Senior Software Engineer",
+  "qtype": "gap",
+  "answer": "Daniel Mahmoud's current job title is Engineering Manager.",
+  "correct": false,
+  "reward": 0.08305,
+  "ended": "answer",
+  "tokens_read": 339,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Daniel Mahmoud\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Daniel Mahmoud"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Daniel Mahmoud':\n1. notes/people/daniel-kim | Daniel Kim | as_of 2025-09-30 | team: Infrastructure\n2. notes/offices/denver | Denver office | as_of 2025-09-30 | - Daniel Kim\n3. notes/teams/developer-tools | Developer Tools team | as_of 2025-09-30 | - Daniel Osei\n4. notes/projects/hazel | Project Hazel | as_of 2025-09-30 | owner: Daniel Kim\n5. notes/index/people | Index: people | as_of 2025-09-30 | - Daniel Kim: notes/people/daniel-kim",
+    "tokens": 164
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/daniel-kim\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/daniel-kim"
+    },
+    "error": null,
+    "observation": "# Daniel Kim\nnote_id: notes/people/daniel-kim\ntype: person\nas_of: 2025-09-30\nteam: Infrastructure\nrole: Engineering Manager\nmanager: Aisha Rossi\nstart_date: 2014-12-11\noffice: Denver\nsources:\n- files/2024/11/2024-11-29-hr-announcement-marketing-tech-0367.md\n- files/2024/12/2024-12-19-hr-announcement-marketing-tech-0376.md\n- files/2025/03/2025-03-06-hr-announcement-daniel-kim-0407.md\n",
+    "tokens": 175
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Daniel Mahmoud's current job title is Engineering Manager.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Daniel Mahmoud's current job title is Engineering Manager."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   21,
+   26,
+   28
+  ]
+ },
+ {
+  "id": "company_a-eval-0262",
+  "question": "By what date is Project Red Hazel scheduled to be done?",
+  "gold": "2025-12-04",
+  "qtype": "stale",
+  "answer": "The Project Red Hazel is scheduled to be completed by 2025-12-04.",
+  "correct": true,
+  "reward": 1.05,
+  "ended": "answer",
+  "tokens_read": 1000,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Red Hazel\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Red Hazel",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Red Hazel':\n1. notes/projects/red-hazel | Project Red Hazel | as_of 2025-09-30 | owner: Tomas Gupta\n2. notes/index/projects | Index: projects | as_of 2025-09-30 | - Project Red Hazel: notes/projects/red-hazel\n3. notes/clients/riverbend-pharma | Riverbend Pharma | as_of 2025-09-30 | - Project Red Hazel (on hold)\n4. notes/projects/red-nebula | Project Red Nebula | as_of 2025-09-30 | owner: Ravi Dalton\n5. notes/teams/payments | Payments team | as_of 2025-09-30 | - Project Red Hazel (on hold)",
+    "tokens": 182
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/red-hazel\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/red-hazel"
+    },
+    "error": null,
+    "observation": "# Project Red Hazel\nnote_id: notes/projects/red-hazel\ntype: project\nas_of: 2025-09-30\nowner: Tomas Gupta\nteam: Payments\nbudget: $2,110,000\nstatus: on hold\nstart_date: 2023-06-25\nend_date: 2024-10-09\nclient: Riverbend Pharma\nsources:\n- files/2025/06/2025-06-15-meeting-notes-seoul-0626.md\n- files/2025/06/2025-06-20-email-red-hazel-0447.md\n- files/2025/07/2025-07-27-status-report-red-hazel-0157.md\n",
+    "tokens": 197
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Red Hazel\", \"k\": 5, \"since\": \"2025-06-25\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Red Hazel",
+     "k": 5,
+     "since": "2025-06-25"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Red Hazel' since 2025-06-25:\n1. files/2025/07/2025-07-27-status-report-red-hazel-0157.md | 2025-07-27 | Status report: Project Red Hazel | Project: Project Red Hazel\n2. files/2025/12/2025-12-04-email-red-hazel-0557.md | 2025-12-04 | Update: Project Red Hazel | Project Red Hazel is now completed; it wrapped up on 4 Dec 2025.\n3. files/2025/12/2025-12-16-year-end-review-seoul-0663.md | 2025-12-16 | Year-end portfolio review: Seoul office | - Project Red Hazel (Payments): completed\n4. files/2025/10/2025-10-13-email-egret-0495.md | 2025-10-13 | Update: Project Egret | Thanks to Ravi Juarez for help with the Project Red Hazel review.\n5. files/2025/12/2025-12-19-year-end-review-riverbend-pharma-0705.md | 2025-12-19 | Year-end account review: Riverbend Pharma | - Project Red Hazel: completed",
+    "tokens": 348
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-04-email-red-hazel-0557.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-04-email-red-hazel-0557.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Red Hazel\nDate: 2025-12-04\nType: email\nFrom: Tomas Gupta\n\nHi all,\n\nProject Red Hazel is now completed; it wrapped up on 4 Dec 2025.\n\nNo action is needed from most of you.\nThanks to everyone who contributed to the review this week.\nFinance has been looped in and has the details.\nPlease update any dashboards or trackers that reference this.\nPlease flag any concerns before the end of the week.\nHappy to walk anyone through the reasoning in more detail.\nThe standard reporting templates still apply.\nLet me know if you have any questions.\nApologies for the late notice on this one.\nWe will revisit this at the next quarterly planning session.\nI will share the updated plan in the usual channel.\nThe decision log has been updated accordingly.\nPlease keep customer details out of public channels.\nWe will send a follow-up once the remaining questions are answered.\nThis summary will also be linked from the weekly newsletter.\nComments on the draft process document are still welcome.\nAny travel requests should go through the usual approval flow.\nThe internal wiki has background reading for new joiners.\n",
+    "tokens": 238
+   },
+   {
+    "assistant": "The Project Red Hazel is scheduled to be completed by 2025-12-04.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Project Red Hazel is scheduled to be completed by 2025-12-04.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Project Red Hazel is scheduled to be completed by 2025-12-04."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   25,
+   43,
+   49,
+   23,
+   40
+  ]
+ },
+ {
+  "id": "company_a-eval-0269",
+  "question": "What is the current budget of Project Zenith?",
+  "gold": "$5,150,000",
+  "qtype": "stale",
+  "answer": "The current budget of Project Zenith is $4,120,000.",
+  "correct": false,
+  "reward": 0.08115,
+  "ended": "answer",
+  "tokens_read": 377,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Zenith\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Zenith",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Zenith':\n1. notes/projects/zenith | Project Zenith | as_of 2025-09-30 | owner: Amara Kuznetsov\n2. notes/teams/customer-success | Customer Success team | as_of 2025-09-30 | - Project Zenith (active)\n3. notes/offices/madrid | Madrid office | as_of 2025-09-30 | - Project Zenith (active)\n4. notes/index/projects | Index: projects | as_of 2025-09-30 | - Project Zenith: notes/projects/zenith\n5. notes/offices/seoul | Seoul office | as_of 2025-09-30 | - Project Wren (active)",
+    "tokens": 178
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/zenith\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/zenith"
+    },
+    "error": null,
+    "observation": "# Project Zenith\nnote_id: notes/projects/zenith\ntype: project\nas_of: 2025-09-30\nowner: Amara Kuznetsov\nteam: Customer Success\nbudget: $4,120,000\nstatus: active\nstart_date: 2024-06-26\nend_date: 2025-07-01\nclient: none (internal)\nsources:\n- files/2025/07/2025-07-04-email-zenith-0450.md\n- files/2025/07/2025-07-20-status-report-zenith-0221.md\n- files/2025/07/2025-07-25-email-zenith-0456.md\n",
+    "tokens": 199
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current budget of Project Zenith is $4,120,000.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current budget of Project Zenith is $4,120,000."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   25,
+   37
+  ]
+ }
+]

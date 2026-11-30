@@ -1,0 +1,666 @@
+[
+ {
+  "id": "company_a-eval-0176",
+  "question": "Which project does contract C-8036 cover?",
+  "gold": "Kestrel",
+  "qtype": "lookup",
+  "answer": "Contract C-8036 covers Project Kestrel.",
+  "correct": true,
+  "reward": 1.0725500000000001,
+  "ended": "answer",
+  "tokens_read": 549,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-8036\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-8036"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-8036':\n1. notes/contracts/c-8036 | C-8036 | as_of 2025-02-28 | client: Riverbend Media\n2. notes/index/contracts | Index: contracts | as_of 2025-02-28 | - C-8036: notes/contracts/c-8036\n3. notes/contracts/c-5467 | C-5467 | as_of 2025-02-28 | client: Riverbend Media\n4. notes/contracts/c-2510 | C-2510 | as_of 2025-02-28 | client: Ironwood Pharma\n5. notes/contracts/c-7540 | C-7540 | as_of 2025-02-28 | client: Riverbend Pharma",
+    "tokens": 215
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-8036\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-8036"
+    },
+    "error": null,
+    "observation": "# C-8036\nnote_id: notes/contracts/c-8036\ntype: contract\nas_of: 2025-02-28\nclient: Riverbend Media\nvalue: $690,000\nproject: Project Kestrel\nsources:\n- files/2024/09/2024-09-10-contract-summary-c-8036-0339.md\n",
+    "tokens": 104
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/09/2024-09-10-contract-summary-c-8036-0339.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/09/2024-09-10-contract-summary-c-8036-0339.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-8036\nDate: 2024-09-10\nType: contract summary\nFrom: Yuki Hughes\n\nContract C-8036 with Riverbend Media has been signed.\nSigned on: Sep 10, 2024\nTotal value: $690 thousand\nLinked project: Project Kestrel\n\nThe team held its regular demo for interested stakeholders.\nStakeholder communication continues on the usual cadence.\nOverall delivery remains on the agreed scope.\nDependencies with other teams are tracked in the shared board.\nTesting coverage improved slightly over the last cycle.\nNo new security findings were raised this period.\nOpen questions are listed in the project wiki.\nVendor coordination is proceeding as planned.\nMetrics are reviewed weekly by the project leads.\nDocumentation was refreshed for the current milestone.\nHoliday schedules may affect response times over the coming weeks.\nThis summary will also be linked from the weekly newsletter.\nPlease keep customer details out of public channels.\nAs always, the shared calendar has the latest meeting times.\nA short survey about tooling will go out later this month.\n",
+    "tokens": 230
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Contract C-8036 covers Project Kestrel.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Contract C-8036 covers Project Kestrel."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   29,
+   54,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0050",
+  "question": "Which office is Victor Iyer based in?",
+  "gold": "Madrid",
+  "qtype": "lookup",
+  "answer": "The office where Victor Iyer is based is the Toronto office.",
+  "correct": false,
+  "reward": 0.068,
+  "ended": "answer",
+  "tokens_read": 640,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Victor Iyer\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Victor Iyer"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Victor Iyer':\n1. notes/people/victor-iyer | Victor Iyer | as_of 2025-02-28 | team: Logistics\n2. notes/index/people | Index: people | as_of 2025-02-28 | - Victor Iyer: notes/people/victor-iyer\n3. notes/people/mateo-iyer | Mateo Iyer | as_of 2025-02-28 | team: Finance Systems\n4. notes/people/samuel-iyer | Samuel Iyer | as_of 2025-02-28 | team: Marketing Tech\n5. notes/teams/logistics | Logistics team | as_of 2025-02-28 | - Victor Iyer",
+    "tokens": 180
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/victor-iyer\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/victor-iyer"
+    },
+    "error": null,
+    "observation": "# Victor Iyer\nnote_id: notes/people/victor-iyer\ntype: person\nas_of: 2025-02-28\nteam: Logistics\nrole: Engineering Manager\nmanager: Diego Ferreira\nstart_date: 2017-04-03\noffice: Madrid\nsources:\n- files/2024/01/2024-01-03-team-roster-logistics-0012.md\n- files/2024/09/2024-09-21-hr-announcement-logistics-0345.md\n",
+    "tokens": 139
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"office\", \"k\": 1, \"since\": \"2025-02-28\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "office",
+     "k": 1,
+     "since": "2025-02-28"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'office' since 2025-02-28:\n1. files/2025/12/2025-12-23-year-end-review-toronto-0668.md | 2025-12-23 | Year-end headcount: Toronto office | Office head: Diego Weber",
+    "tokens": 81
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-23-year-end-review-toronto-0668.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-23-year-end-review-toronto-0668.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Toronto office\nDate: 2025-12-23\nType: year end review\n\nOffice head: Diego Weber\nEveryone based in the Toronto office at year end:\n- Diego Weber (Design Systems)\n- Fatima Young (Mobile Apps)\n- Priya Weber (Design Systems)\n- Ana Toivonen (Mobile Apps)\n- Tomas Larsen (Design Systems)\n- Yuki Dubois (Design Systems)\n- Ana Keller (Design Systems)\n- Chloe Vidal (Mobile Apps)\n- Asha Ortiz (Design Systems)\n- Yuki Popescu (Design Systems)\n- Aisha Svoboda (Mobile Apps)\n- Laura Fischer (Design Systems)\n- Maria Mensah (Mobile Apps)\n- Ana Sharma (Mobile Apps)\n- Fatima Adeyemi (Mobile Apps)\n\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nVendor coordination is proceeding as planned.\nNo new security findings were raised this period.\n",
+    "tokens": 205
+   },
+   {
+    "assistant": "The office where Victor Iyer is based is the Toronto office.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The office where Victor Iyer is based is the Toronto office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The office where Victor Iyer is based is the Toronto office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   28,
+   41,
+   51,
+   14,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0094",
+  "question": "In which office is the team that runs Project Garnet located?",
+  "gold": "Seoul",
+  "qtype": "multihop",
+  "answer": "The team that runs Project Garnet is located in the Seoul office.",
+  "correct": true,
+  "reward": 1.06955,
+  "ended": "answer",
+  "tokens_read": 609,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Garnet\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Garnet"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Garnet':\n1. notes/clients/granite-insurance | Granite Insurance | as_of 2025-02-28 | - Project Garnet (active)\n2. notes/offices/seoul | Seoul office | as_of 2025-02-28 | - Project Garnet (active)\n3. notes/index/projects | Index: projects | as_of 2025-02-28 | - Project Aspen: notes/projects/aspen\n4. notes/offices/madrid | Madrid office | as_of 2025-02-28 | - Project Falcon (active)\n5. notes/offices/toronto | Toronto office | as_of 2025-02-28 | - Project Nova (active)",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/seoul\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/seoul"
+    },
+    "error": null,
+    "observation": "# Seoul office\nnote_id: notes/offices/seoul\ntype: office\nas_of: 2025-02-28\nhead: James Castillo\nteams (4):\n- Data Platform\n- Billing\n- Security\n- Payments\nprojects (21):\n- Project Wren (active)\n- Project Quasar (active)\n- Project Grey Quasar (on hold)\n- Project Plover (cancelled)\n- Project Lyra (completed)\n- Project Topaz (active)\n- Project Quartz (active)\n- Project Garnet (active)\n- Project Little Quartz (cancelled)\n- Project Beryl (cancelled)\n- Project Red Nebula (completed)\n- Project Swift (completed)\n- Project Crane (planning)\n- Project Cedar (completed)\n- Project Red Hazel (on hold)\n- Project Night Flint (active)\n- Project Blue Topaz (completed)\n- Project Kestrel (planning)\n- Project Comet (planning)\n- Project Laurel (planning)\n- Project Aspen (planning)\npeople (28):\n- Grace Akhtar\n- Victor Ivanova\n- James Castillo\n- James Abbasi\n- Elena Moreau\n- Yuki Yilmaz\n- Noah Ivanova\n- Maria Popescu\n- Ravi Dalton\n- Omar Ortiz\n- Nora Kuznetsov\n- Iris Svoboda\n- Zara Ferreira\n- Lucas Yamada\n- Lucas Silva\n- Priya Farouk\n- Ravi Murphy\n- Hana Esposito\n- Amara Mwangi\n- Lina Nolan\n- James Lucero\n- Arjun Esposito\n- Asha Fontaine\n- Chloe Nilsen\n- Asha Pereira\n- Hana Osei\n- Arjun Walsh\n- Leila Walsh\nsources:\n- files/2024/01/2024-01-02-directory\n[... truncated]",
+    "tokens": 400
+   },
+   {
+    "assistant": "The team that runs Project Garnet is located in the Seoul office.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The team that runs Project Garnet is located in the Seoul office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The team that runs Project Garnet is located in the Seoul office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   25,
+   15,
+   32
+  ]
+ },
+ {
+  "id": "company_a-eval-0062",
+  "question": "What is the job title of Marco Barros's manager?",
+  "gold": "Senior Engineering Manager",
+  "qtype": "multihop",
+  "answer": "Marco Barros's manager is Diego Ferreira.",
+  "correct": false,
+  "reward": 0.06855,
+  "ended": "answer",
+  "tokens_read": 629,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Marco Barros\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Marco Barros",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Marco Barros':\n1. notes/teams/customer-success | Customer Success team | as_of 2025-02-28 | - Marco Barros\n2. notes/offices/madrid | Madrid office | as_of 2025-02-28 | - Marco Barros\n3. notes/people/marco-gallo | Marco Gallo | as_of 2025-02-28 | team: Logistics\n4. notes/teams/logistics | Logistics team | as_of 2025-02-28 | - Marco Abbasi\n5. notes/projects/orion | Project Orion | as_of 2025-02-28 | owner: Marco Abbasi",
+    "tokens": 163
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/customer-success\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/customer-success"
+    },
+    "error": null,
+    "observation": "# Customer Success team\nnote_id: notes/teams/customer-success\ntype: team\nas_of: 2025-02-28\noffice: Madrid\nlead: Mateo Sato\nmembers (4):\n- Mateo Sato\n- Marco Barros\n- Sofia Lund\n- Amara Kuznetsov\nsources:\n- files/2024/01/2024-01-02-directory-madrid-0006.md\n",
+    "tokens": 105
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/logistics\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/logistics"
+    },
+    "error": null,
+    "observation": "# Logistics team\nnote_id: notes/teams/logistics\ntype: team\nas_of: 2025-02-28\nlead: Diego Ferreira\nmembers (8):\n- Victor Iyer\n- Fatima Yilmaz\n- Chloe Usman\n- Mateo Pinto\n- Marco Abbasi\n- Marco Gallo\n- Diego Ferreira\n- Noah Yamada\nprojects (4):\n- Project Orion (planning)\n- Project Flint (active)\n- Project North Falcon (on hold)\n- Project Atlas (planning)\nsources:\n- files/2024/01/2024-01-02-directory-madrid-0006.md\n- files/2024/09/2024-09-21-hr-announcement-logistics-0345.md\n",
+    "tokens": 185
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/marco-gallo\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/marco-gallo"
+    },
+    "error": null,
+    "observation": "# Marco Gallo\nnote_id: notes/people/marco-gallo\ntype: person\nas_of: 2025-02-28\nteam: Logistics\nrole: Senior Software Engineer\nmanager: Diego Ferreira\nstart_date: 2021-03-16\noffice: Madrid\nsources:\n- files/2024/01/2024-01-03-team-roster-customer-success-0018.md\n- files/2024/05/2024-05-26-hr-announcement-marco-gallo-0306.md\n- files/2024/09/2024-09-21-hr-announcement-logistics-0345.md\n",
+    "tokens": 176
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Marco Barros's manager is Diego Ferreira.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Marco Barros's manager is Diego Ferreira."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   25,
+   25,
+   27,
+   28
+  ]
+ },
+ {
+  "id": "company_a-eval-0132",
+  "question": "For how many of our projects is Skyline Motors the client?",
+  "gold": "1",
+  "qtype": "aggregate",
+  "answer": "Skyline Motors is the client for 1 project.",
+  "correct": true,
+  "reward": 1.0557,
+  "ended": "answer",
+  "tokens_read": 886,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Skyline Motors\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Skyline Motors",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Skyline Motors':\n1. notes/clients/skyline-motors | Skyline Motors | as_of 2025-02-28 | industry: automotive\n2. notes/contracts/c-5713 | C-5713 | as_of 2025-02-28 | client: Skyline Motors\n3. notes/index/clients | Index: clients | as_of 2025-02-28 | - Skyline Motors: notes/clients/skyline-motors\n4. notes/clients/riverbend-motors | Riverbend Motors | as_of 2025-02-28 | industry: automotive\n5. notes/contracts/c-8235 | C-8235 | as_of 2025-02-28 | client: Brightwater Motors",
+    "tokens": 197
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/clients/skyline-motors\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/clients/skyline-motors"
+    },
+    "error": null,
+    "observation": "# Skyline Motors\nnote_id: notes/clients/skyline-motors\ntype: client\nas_of: 2025-02-28\nindustry: automotive\nhq_city: Oslo\naccount_manager: James Lucero\ncontracts (1):\n- C-5713\nprojects (1):\n- Project Condor (on hold)\nsources:\n- files/2024/01/2024-01-04-client-accounts-skyline-motors-0029.md\n",
+    "tokens": 116
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Condor\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Condor",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Condor':\n1. files/2025/01/2025-01-19-status-report-condor-0174.md | 2025-01-19 | Status report: Project Condor | Project: Project Condor\n2. files/2024/08/2024-08-25-email-condor-0336.md | 2024-08-25 | Update: Project Condor | Project Condor status changed to on hold.\n3. files/2024/01/2024-01-05-status-report-condor-0171.md | 2024-01-05 | Status report: Project Condor | Project: Project Condor\n4. files/2024/05/2024-05-07-status-report-condor-0172.md | 2024-05-07 | Status report: Project Condor | Project: Project Condor\n5. files/2024/10/2024-10-03-email-condor-0350.md | 2024-10-03 | Update: Project Condor | The owner of Project Condor changes from Nadia Xu to Mei Ortiz.",
+    "tokens": 308
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/01/2025-01-19-status-report-condor-0174.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/01/2025-01-19-status-report-condor-0174.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Condor\nDate: 2025-01-19\nType: status report\nFrom: Mei Ortiz\n\nProject: Project Condor\nOwner: Mei Ortiz\nTeam: Marketing Tech\nStatus: on hold\nBudget: $2.48 million\nStart date: Feb 2, 2024\nTarget end date: September 11, 2024\nClient: Skyline Motors\n\nOpen questions are listed in the project wiki.\nThe team held its regular demo for interested stakeholders.\nTesting coverage improved slightly over the last cycle.\nArjun Kuznetsov mentioned that Project Condor will present at the next all-hands.\nNo new security findings were raised this period.\nStakeholder communication continues on the usual cadence.\nVendor coordination is proceeding as planned.\nDocumentation was refreshed for the current milestone.\nMetrics are reviewed weekly by the project leads.\nOverall delivery remains on the agreed scope.\nDependencies with other teams are tracked in the shared board.\nIf anything here looks wrong, reply directly and we will correct it.\nThe internal wiki has background reading for new joiners.\nWe are trying to keep these updates short and easy to scan.\nPlease keep customer details out of public channels.\nThanks for keeping the trackers and tickets up to date.\n",
+    "tokens": 265
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Skyline Motors is the client for 1 project.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Skyline Motors is the client for 1 project."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   29,
+   28,
+   49,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0157",
+  "question": "How many projects in the Madrid office are still in planning?",
+  "gold": "1",
+  "qtype": "aggregate",
+  "answer": null,
+  "correct": false,
+  "reward": -0.06570000000000001,
+  "ended": "turn_limit",
+  "tokens_read": 1314,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Madrid office planning projects\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Madrid office planning projects",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Madrid office planning projects':\n1. notes/offices/madrid | Madrid office | as_of 2025-02-28 | projects (7):\n2. notes/index/offices | Index: offices | as_of 2025-02-28 | - Madrid office: notes/offices/madrid\n3. notes/offices/dublin | Dublin office | as_of 2025-02-28 | projects (4):\n4. notes/teams/security | Security team | as_of 2025-02-28 | office: Seoul\n5. notes/offices/toronto | Toronto office | as_of 2025-02-28 | projects (6):",
+    "tokens": 166
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/madrid\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/madrid"
+    },
+    "error": null,
+    "observation": "# Madrid office\nnote_id: notes/offices/madrid\ntype: office\nas_of: 2025-02-28\nhead: Diego Ferreira\nteams (2):\n- Logistics\n- Customer Success\nprojects (7):\n- Project Falcon (active)\n- Project Orion (planning)\n- Project Meridian (completed)\n- Project Flint (active)\n- Project North Falcon (on hold)\n- Project Zenith (planning)\n- Project Atlas (planning)\npeople (12):\n- Victor Iyer\n- Mateo Sato\n- Fatima Yilmaz\n- Marco Barros\n- Chloe Usman\n- Mateo Pinto\n- Marco Abbasi\n- Sofia Lund\n- Amara Kuznetsov\n- Marco Gallo\n- Diego Ferreira\n- Noah Yamada\nsources:\n- files/2024/01/2024-01-02-directory-madrid-0006.md\n- files/2025/02/2025-02-25-hr-announcement-madrid-0403.md\n",
+    "tokens": 243
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Madrid office planning projects\", \"k\": 5, \"since\": \"2025-02-28\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Madrid office planning projects",
+     "k": 5,
+     "since": "2025-02-28"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Madrid office planning projects' since 2025-02-28:\n1. files/2025/12/2025-12-15-year-end-review-madrid-0671.md | 2025-12-15 | Year-end portfolio review: Madrid office | Projects run by teams in the Madrid office, with current status:\n2. files/2025/12/2025-12-23-team-roster-logistics-0678.md | 2025-12-23 | Year-end roster: Logistics | Team: Logistics (Madrid office)\n3. files/2025/12/2025-12-22-team-roster-customer-success-0684.md | 2025-12-22 | Year-end roster: Customer Success | Team: Customer Success (Madrid office)\n4. files/2025/12/2025-12-12-hr-announcement-madrid-0573.md | 2025-12-12 | New office head: Madrid | Effective today, Mateo Sato takes over as head of the Madrid office.\n5. files/2025/12/2025-12-20-year-end-review-madrid-0672.md | 2025-12-20 | Year-end headcount: Madrid office | Everyone based in the Madrid office at year end:",
+    "tokens": 351
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-15-year-end-review-madrid-0671.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-15-year-end-review-madrid-0671.md"
+    },
+    "error": null,
+    "observation": "# Year-end portfolio review: Madrid office\nDate: 2025-12-15\nType: year end review\n\nProjects run by teams in the Madrid office, with current status:\n- Project Falcon (Customer Success): completed\n- Project Orion (Logistics): active\n- Project Meridian (Customer Success): completed\n- Project Flint (Logistics): active\n- Project North Falcon (Logistics): on hold\n- Project Zenith (Customer Success): active\n- Project Atlas (Logistics): planning\n- Project Egret (Logistics): completed\n\nNo new security findings were raised this period.\nSara Wright and Yuki Dubois are pairing on documentation this week.\nTesting coverage improved slightly over the last cycle.\nOverall delivery remains on the agreed scope.\nThe team held its regular demo for interested stakeholders.\nVendor coordination is proceeding as planned.\nStakeholder communication continues on the usual cadence.\nDependencies with other teams are tracked in the shared board.\nDocumentation was refreshed for the current milestone.\nOpen questions are listed in the project wiki.\nMetrics are reviewed weekly by the project leads.\nWe are trying to keep these updates short and easy to scan.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 252
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-23-team-roster-logistics-0678.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-23-team-roster-logistics-0678.md"
+    },
+    "error": null,
+    "observation": "# Year-end roster: Logistics\nDate: 2025-12-23\nType: team roster\n\nTeam: Logistics (Madrid office)\nLead: Diego Ferreira\n\nMembers (name | role | manager):\n- Victor Iyer | Engineering Manager | Diego Ferreira\n- Fatima Yilmaz | Design Lead | Diego Ferreira\n- Chloe Usman | Data Analyst | Diego Ferreira\n- Mateo Pinto | Software Engineer | Diego Ferreira\n- Marco Abbasi | Lead Data Analyst | Diego Ferreira\n- Diego Ferreira | Senior Engineering Manager | Mateo Sato\n- Noah Yamada | Senior Software Engineer | Diego Ferreira\n- Aisha Olsen | Product Designer | Diego Ferreira\n- Daniel Mahmoud | Senior Software Engineer | Diego Ferreira\n\nProjects run by the team:\n- Project Orion: active\n- Project Flint: active\n- Project North Falcon: on hold\n- Project Atlas: planning\n- Project Egret: completed\n\nAccess requests are being handled by IT.\nPlease make them feel welcome.\nChloe Vidal mentioned that Project Night Flint will present at the next all-hands.\nUpdated org charts will follow in the internal directory.\nManagers have been briefed on the change.\nThis announcement is shared with the whole company.\nThank you for your continued support during these changes.\nReach out to People Operations with any questions.\nOnboarding materials are available on the intranet.\nComments on the draft process document are still welcome.\n",
+    "tokens": 302
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-22-team-roster-customer-success-0684.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-22-team-roster-customer-success-0684.md"
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   30,
+   26,
+   45,
+   51,
+   50,
+   51
+  ]
+ },
+ {
+  "id": "company_a-eval-0283",
+  "question": "How much budget does Project Jasper have right now?",
+  "gold": "$3,110,000",
+  "qtype": "gap",
+  "answer": "Project Jasper has a budget of $3.11 million.",
+  "correct": true,
+  "reward": 1.06345,
+  "ended": "answer",
+  "tokens_read": 731,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Jasper\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Jasper",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Jasper':\n1. notes/index/projects | Index: projects | as_of 2025-02-28 | - Project Aspen: notes/projects/aspen\n2. notes/offices/seoul | Seoul office | as_of 2025-02-28 | - Project Wren (active)\n3. notes/offices/madrid | Madrid office | as_of 2025-02-28 | - Project Falcon (active)\n4. notes/offices/toronto | Toronto office | as_of 2025-02-28 | - Project Nova (active)\n5. notes/clients/ironwood-pharma | Ironwood Pharma | as_of 2025-02-28 | - Project Heron (active)",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Jasper\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Jasper",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Jasper':\n1. files/2025/09/2025-09-01-status-report-jasper-0253.md | 2025-09-01 | Status report: Project Jasper | Project: Project Jasper\n2. files/2025/08/2025-08-24-kickoff-memo-jasper-0467.md | 2025-08-24 | Kickoff: Project Jasper | We are starting a new project, Project Jasper.\n3. files/2025/11/2025-11-28-contract-summary-c-3030-0544.md | 2025-11-28 | Contract summary: C-3030 | Linked project: Project Jasper\n4. files/2025/12/2025-12-21-team-roster-finance-systems-0683.md | 2025-12-21 | Year-end roster: Finance Systems | - Project Jasper: planning\n5. files/2025/12/2025-12-06-meeting-notes-dublin-0655.md | 2025-12-06 | Weekly portfolio sync: Dublin office | 1. Project Jasper: budget changed from 4,140,000 USD to $3.11 million after the finance review.",
+    "tokens": 342
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-06-meeting-notes-dublin-0655.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-06-meeting-notes-dublin-0655.md"
+    },
+    "error": null,
+    "observation": "# Weekly portfolio sync: Dublin office\nDate: 2025-12-06\nType: meeting notes\n\nAttendees: Laura Patel, Zara Costa, Ana Garcia, Arjun Kuznetsov\n\nDecisions:\n1. Project Jasper: budget changed from 4,140,000 USD to $3.11 million after the finance review.\n\nSeveral attendees joined remotely.\nNotes are shared with everyone on the invite.\nHiring updates were deferred to the staff meeting.\nRisks were discussed briefly; nothing new was escalated.\nThe group agreed to keep the agenda short going forward.\nQuestions on tooling were taken offline.\nAction items from last week were reviewed and owners confirmed.\nThe retro format will be tried again next month.\nThe next sync is scheduled for the same time next week.\nA reminder was given to keep the tracker current.\nAs always, the shared calendar has the latest meeting times.\nA recording of the last review is available for anyone who missed it.\nThe quarterly planning templates are available in the shared drive.\n",
+    "tokens": 215
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Jasper has a budget of $3.11 million.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Jasper has a budget of $3.11 million."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   27,
+   27,
+   51,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0233",
+  "question": "Who manages the Highland Logistics account?",
+  "gold": "Marco Barros",
+  "qtype": "gap",
+  "answer": "The account manager for the Highland Logistics account is Priya Weber.",
+  "correct": false,
+  "reward": 0.0774,
+  "ended": "answer",
+  "tokens_read": 452,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Highland Logistics account\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Highland Logistics account"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Highland Logistics account':\n1. notes/clients/highland-analytics | Highland Analytics | as_of 2025-02-28 | account_manager: Priya Weber\n2. notes/contracts/c-7766 | C-7766 | as_of 2025-02-28 | client: Highland Logistics\n3. notes/contracts/c-1589 | C-1589 | as_of 2025-02-28 | client: Highland Logistics\n4. notes/contracts/c-4003 | C-4003 | as_of 2025-02-28 | client: Highland Logistics\n5. notes/teams/logistics | Logistics team | as_of 2025-02-28 | lead: Diego Ferreira",
+    "tokens": 188
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/clients/highland-analytics\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/clients/highland-analytics"
+    },
+    "error": null,
+    "observation": "# Highland Analytics\nnote_id: notes/clients/highland-analytics\ntype: client\nas_of: 2025-02-28\nindustry: software\nhq_city: Oslo\naccount_manager: Priya Weber\ncontracts (0):\nprojects (0):\nsources:\n- files/2024/01/2024-01-04-client-accounts-highland-analytics-0041.md\n",
+    "tokens": 93
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-04-client-accounts-highland-analytics-0041.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-04-client-accounts-highland-analytics-0041.md"
+    },
+    "error": null,
+    "observation": "# Client account: Highland Analytics\nDate: 2024-01-04\nType: client accounts\n\nClient: Highland Analytics\nIndustry: software\nHeadquarters: Oslo\nAccount manager: Priya Weber\n\nContracts on file:\n- none yet\nOverall delivery remains on the agreed scope.\nTesting coverage improved slightly over the last cycle.\nThe team held its regular demo for interested stakeholders.\nMetrics are reviewed weekly by the project leads.\nDocumentation was refreshed for the current milestone.\nDependencies with other teams are tracked in the shared board.\nStakeholder communication continues on the usual cadence.\nOpen questions are listed in the project wiki.\nNo new security findings were raised this period.\nVendor coordination is proceeding as planned.\nIf anything here looks wrong, reply directly and we will correct it.\nThis summary will also be linked from the weekly newsletter.\n",
+    "tokens": 171
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The account manager for the Highland Logistics account is Priya Weber.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The account manager for the Highland Logistics account is Priya Weber."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   26,
+   51,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0255",
+  "question": "Who manages the Riverbend Motors account?",
+  "gold": "Kofi Gallo",
+  "qtype": "stale",
+  "answer": "Kofi Gallo is taking over as the account manager for the Riverbend Motors account.",
+  "correct": true,
+  "reward": 1.06915,
+  "ended": "answer",
+  "tokens_read": 617,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Riverbend Motors account manager\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Riverbend Motors account manager"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Riverbend Motors account manager':\n1. notes/clients/riverbend-motors | Riverbend Motors | as_of 2025-02-28 | account_manager: James Lucero\n2. notes/clients/skyline-motors | Skyline Motors | as_of 2025-02-28 | account_manager: James Lucero\n3. notes/index/clients | Index: clients | as_of 2025-02-28 | - Riverbend Motors: notes/clients/riverbend-motors\n4. notes/clients/riverbend-pharma | Riverbend Pharma | as_of 2025-02-28 | account_manager: Yuki Hughes\n5. notes/contracts/c-7178 | C-7178 | as_of 2025-02-28 | client: Riverbend Pharma",
+    "tokens": 208
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/clients/riverbend-motors\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/clients/riverbend-motors"
+    },
+    "error": null,
+    "observation": "# Riverbend Motors\nnote_id: notes/clients/riverbend-motors\ntype: client\nas_of: 2025-02-28\nindustry: automotive\nhq_city: Chicago\naccount_manager: James Lucero\ncontracts (0):\nprojects (0):\nsources:\n- files/2024/01/2024-01-04-client-accounts-riverbend-motors-0033.md\n",
+    "tokens": 103
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Riverbend Motors\", \"k\": 1, \"since\": \"2025-02-28\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Riverbend Motors",
+     "k": 1,
+     "since": "2025-02-28"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Riverbend Motors' since 2025-02-28:\n1. files/2025/10/2025-10-02-email-riverbend-motors-0483.md | 2025-10-02 | Account handover: Riverbend Motors | Kofi Gallo is taking over as account manager for Riverbend Motors from James Lucero.",
+    "tokens": 102
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/10/2025-10-02-email-riverbend-motors-0483.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/10/2025-10-02-email-riverbend-motors-0483.md"
+    },
+    "error": null,
+    "observation": "# Account handover: Riverbend Motors\nDate: 2025-10-02\nType: email\n\nHi all,\n\nKofi Gallo is taking over as account manager for Riverbend Motors from James Lucero.\nPlease route client requests accordingly.\n\nLet me know if you have any questions.\nWe will revisit this at the next quarterly planning session.\nHappy to walk anyone through the reasoning in more detail.\nThe standard reporting templates still apply.\nFinance has been looped in and has the details.\nThe decision log has been updated accordingly.\nI will share the updated plan in the usual channel.\nApologies for the late notice on this one.\nNo action is needed from most of you.\nThanks to everyone who contributed to the review this week.\nPlease flag any concerns before the end of the week.\nPlease update any dashboards or trackers that reference this.\nA short survey about tooling will go out later this month.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 204
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Kofi Gallo is taking over as the account manager for the Riverbend Motors account.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Kofi Gallo is taking over as the account manager for the Riverbend Motors account."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   25,
+   30,
+   44,
+   53,
+   37
+  ]
+ },
+ {
+  "id": "company_a-eval-0275",
+  "question": "What is Maria Popescu's current job title?",
+  "gold": "Engineering Manager",
+  "qtype": "stale",
+  "answer": "Maria Popescu's current job title is Senior Data Analyst.",
+  "correct": false,
+  "reward": 0.0838,
+  "ended": "answer",
+  "tokens_read": 324,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Maria Popescu\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Maria Popescu"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Maria Popescu':\n1. notes/people/maria-popescu | Maria Popescu | as_of 2025-02-28 | team: Payments\n2. notes/people/yuki-popescu | Yuki Popescu | as_of 2025-02-28 | team: Design Systems\n3. notes/index/people | Index: people | as_of 2025-02-28 | - Maria Popescu: notes/people/maria-popescu\n4. notes/offices/seoul | Seoul office | as_of 2025-02-28 | - Maria Popescu\n5. notes/projects/rowan | Project Rowan | as_of 2025-02-28 | owner: Yuki Popescu",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/maria-popescu\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/maria-popescu"
+    },
+    "error": null,
+    "observation": "# Maria Popescu\nnote_id: notes/people/maria-popescu\ntype: person\nas_of: 2025-02-28\nteam: Payments\nrole: Senior Data Analyst\nmanager: James Abbasi\nstart_date: 2023-07-22\noffice: Seoul\nsources:\n- files/2024/01/2024-01-03-team-roster-payments-0020.md\n- files/2024/05/2024-05-07-hr-announcement-maria-popescu-0301.md\n",
+    "tokens": 143
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Maria Popescu's current job title is Senior Data Analyst.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Maria Popescu's current job title is Senior Data Analyst."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   27,
+   31
+  ]
+ }
+]

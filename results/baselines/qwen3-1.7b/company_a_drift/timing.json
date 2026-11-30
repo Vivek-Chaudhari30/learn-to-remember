@@ -1,0 +1,32 @@
+[
+ {
+  "company": "company_a",
+  "condition": "v0",
+  "n_questions": 293,
+  "wall_seconds": 394.67719637800474,
+  "seconds_per_question": 1.3470211480477978,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "company": "company_a",
+  "condition": "v1",
+  "n_questions": 293,
+  "wall_seconds": 336.2190085949842,
+  "seconds_per_question": 1.1475051487883419,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "company": "company_a",
+  "condition": "v2",
+  "n_questions": 293,
+  "wall_seconds": 209.33247864898294,
+  "seconds_per_question": 0.7144453196211021,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ }
+]

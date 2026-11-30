@@ -1,0 +1,721 @@
+[
+ {
+  "id": "company_a-eval-0033",
+  "question": "What is the current budget of Project Quasar?",
+  "gold": "$690,000",
+  "qtype": "lookup",
+  "answer": "The current budget of Project Quasar is $690,000.",
+  "correct": true,
+  "reward": 1.0440500000000001,
+  "ended": "answer",
+  "tokens_read": 1119,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Quasar budget\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Quasar budget",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Quasar budget':\n1. notes/projects/quasar | Project Quasar | as_of 2025-06-30 | budget: $690,000\n2. notes/projects/grey-quasar | Project Grey Quasar | as_of 2025-06-30 | budget: $380,000\n3. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Grey Quasar: notes/projects/grey-quasar\n4. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Quasar (completed)\n5. notes/projects/fjord | Project Fjord | as_of 2025-06-30 | budget: $3,300,000",
+    "tokens": 194
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/quasar\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/quasar"
+    },
+    "error": null,
+    "observation": "# Project Quasar\nnote_id: notes/projects/quasar\ntype: project\nas_of: 2025-06-30\nowner: Grace Akhtar\nteam: Data Platform\nbudget: $690,000\nstatus: completed\nstart_date: 2023-09-05\nclient: Pinehill Energy\nsources:\n- files/2025/01/2025-01-05-status-report-quasar-0052.md\n- files/2025/04/2025-04-13-status-report-quasar-0053.md\n- files/2025/06/2025-06-15-meeting-notes-seoul-0626.md\n",
+    "tokens": 178
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/01/2025-01-05-status-report-quasar-0052.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/01/2025-01-05-status-report-quasar-0052.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Quasar\nDate: 2025-01-05\nType: status report\nFrom: Grace Akhtar\n\nProject: Project Quasar\nOwner: Grace Akhtar\nTeam: Data Platform\nStatus: active\nBudget: $690,000\nStart date: 5 Sep 2023\nTarget end date: 21 Dec 2024\nClient: Pinehill Energy\n\nThe team held its regular demo for interested stakeholders.\nTomas Larsen mentioned that Project Little Quartz will present at the next all-hands.\nMetrics are reviewed weekly by the project leads.\nTesting coverage improved slightly over the last cycle.\nDependencies with other teams are tracked in the shared board.\nStakeholder communication continues on the usual cadence.\nVendor coordination is proceeding as planned.\nNo new security findings were raised this period.\nOverall delivery remains on the agreed scope.\nDocumentation was refreshed for the current milestone.\nOpen questions are listed in the project wiki.\nOffice hours for questions continue on Thursday afternoons.\nA recording of the last review is available for anyone who missed it.\nWe will send a follow-up once the remaining questions are answered.\n",
+    "tokens": 244
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/04/2025-04-13-status-report-quasar-0053.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/04/2025-04-13-status-report-quasar-0053.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Quasar\nDate: 2025-04-13\nType: status report\nFrom: Grace Akhtar\n\nProject: Project Quasar\nOwner: Grace Akhtar\nTeam: Data Platform\nStatus: active\nBudget: $690 thousand\nStart date: 5 Sep 2023\nTarget end date: 21 Dec 2024\nClient: Pinehill Energy\n\nVendor coordination is proceeding as planned.\nOverall delivery remains on the agreed scope.\nThanks to Tomas Larsen for help with the Project Quartz review.\nTesting coverage improved slightly over the last cycle.\nDocumentation was refreshed for the current milestone.\nMetrics are reviewed weekly by the project leads.\nDependencies with other teams are tracked in the shared board.\nThe team held its regular demo for interested stakeholders.\nStakeholder communication continues on the usual cadence.\nNo new security findings were raised this period.\nOpen questions are listed in the project wiki.\nPlease keep customer details out of public channels.\nHoliday schedules may affect response times over the coming weeks.\nIf anything here looks wrong, reply directly and we will correct it.\nOffice hours for questions continue on Thursday afternoons.\nA recording of the last review is available for anyone who missed it.\nThanks for keeping the trackers and tickets up to date.\nThe internal wiki has background reading for new joiners.\nA short survey about tooling will go out later this month.\nAny travel requests should go through the usual approval flow.\n",
+    "tokens": 303
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/06/2025-06-15-meeting-notes-seoul-0626.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/06/2025-06-15-meeting-notes-seoul-0626.md"
+    },
+    "error": null,
+    "observation": "# Weekly portfolio sync: Seoul office\nDate: 2025-06-15\nType: meeting notes\n\nAttendees: Ravi Dalton, Asha Fontaine, Leila Walsh, Iris Svoboda\n\nDecisions:\n1. Project Quasar is now completed; it wrapped up on June 9, 2025.\n2. The budget for Project Red Hazel has been revised from $2.67M to $2.11 million.\n\nAction items from last week were reviewed and owners confirmed.\nQuestions on tooling were taken offline.\nThe next sync is scheduled for the same time next week.\nHana Osei and Sofia Lund are pairing on documentation this week.\nHiring updates were deferred to the staff meeting.\nSeveral attendees joined remotely.\nA reminder was given to keep the tracker current.\nRisks were discussed briefly; nothing new was escalated.\nNotes are shared with everyone on the invite.\nThe retro format will be tried again next month.\n",
+    "tokens": 200
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current budget of Project Quasar is $690,000.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current budget of Project Quasar is $690,000."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   29,
+   24,
+   49,
+   49,
+   50,
+   35
+  ]
+ },
+ {
+  "id": "company_a-eval-0050",
+  "question": "Which office is Victor Iyer based in?",
+  "gold": "Madrid",
+  "qtype": "lookup",
+  "answer": "The office where Victor Iyer is based is the Toronto office.",
+  "correct": false,
+  "reward": 0.0678,
+  "ended": "answer",
+  "tokens_read": 644,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Victor Iyer\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Victor Iyer"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Victor Iyer':\n1. notes/people/victor-iyer | Victor Iyer | as_of 2025-06-30 | team: Logistics\n2. notes/teams/finance-systems | Finance Systems team | as_of 2025-06-30 | - Mateo Iyer\n3. notes/people/mateo-iyer | Mateo Iyer | as_of 2025-06-30 | team: Finance Systems\n4. notes/index/people | Index: people | as_of 2025-06-30 | - Victor Iyer: notes/people/victor-iyer\n5. notes/people/samuel-iyer | Samuel Iyer | as_of 2025-06-30 | team: Marketing Tech",
+    "tokens": 184
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/victor-iyer\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/victor-iyer"
+    },
+    "error": null,
+    "observation": "# Victor Iyer\nnote_id: notes/people/victor-iyer\ntype: person\nas_of: 2025-06-30\nteam: Logistics\nrole: Engineering Manager\nmanager: Diego Ferreira\nstart_date: 2017-04-03\noffice: Madrid\nsources:\n- files/2024/01/2024-01-03-team-roster-logistics-0012.md\n- files/2024/09/2024-09-21-hr-announcement-logistics-0345.md\n",
+    "tokens": 139
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"office\", \"k\": 1, \"since\": \"2025-06-30\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "office",
+     "k": 1,
+     "since": "2025-06-30"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'office' since 2025-06-30:\n1. files/2025/12/2025-12-23-year-end-review-toronto-0668.md | 2025-12-23 | Year-end headcount: Toronto office | Office head: Diego Weber",
+    "tokens": 81
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-23-year-end-review-toronto-0668.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-23-year-end-review-toronto-0668.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Toronto office\nDate: 2025-12-23\nType: year end review\n\nOffice head: Diego Weber\nEveryone based in the Toronto office at year end:\n- Diego Weber (Design Systems)\n- Fatima Young (Mobile Apps)\n- Priya Weber (Design Systems)\n- Ana Toivonen (Mobile Apps)\n- Tomas Larsen (Design Systems)\n- Yuki Dubois (Design Systems)\n- Ana Keller (Design Systems)\n- Chloe Vidal (Mobile Apps)\n- Asha Ortiz (Design Systems)\n- Yuki Popescu (Design Systems)\n- Aisha Svoboda (Mobile Apps)\n- Laura Fischer (Design Systems)\n- Maria Mensah (Mobile Apps)\n- Ana Sharma (Mobile Apps)\n- Fatima Adeyemi (Mobile Apps)\n\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nVendor coordination is proceeding as planned.\nNo new security findings were raised this period.\n",
+    "tokens": 205
+   },
+   {
+    "assistant": "The office where Victor Iyer is based is the Toronto office.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The office where Victor Iyer is based is the Toronto office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The office where Victor Iyer is based is the Toronto office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   28,
+   41,
+   51,
+   14,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0080",
+  "question": "Which office is the team behind Project Little Lyra based in?",
+  "gold": "Dublin",
+  "qtype": "multihop",
+  "answer": "The team behind Project Little Lyra is based in the Dublin office.",
+  "correct": true,
+  "reward": 1.0788,
+  "ended": "answer",
+  "tokens_read": 424,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Little Lyra\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Little Lyra"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Little Lyra':\n1. notes/projects/little-lyra | Project Little Lyra | as_of 2025-06-30 | owner: Hana Fischer\n2. notes/clients/highland-logistics | Highland Logistics | as_of 2025-06-30 | - Project Little Lyra (completed)\n3. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Little Lyra: notes/projects/little-lyra\n4. notes/projects/lyra | Project Lyra | as_of 2025-06-30 | owner: Elena Moreau\n5. notes/offices/dublin | Dublin office | as_of 2025-06-30 | - Project Little Lyra (completed)",
+    "tokens": 185
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/dublin\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/dublin"
+    },
+    "error": null,
+    "observation": "# Dublin office\nnote_id: notes/offices/dublin\ntype: office\nas_of: 2025-06-30\nhead: Grace Adeyemi\nteams (2):\n- Analytics\n- Finance Systems\nprojects (4):\n- Project Little Lyra (completed)\n- Project Juniper (planning)\n- Project Harbor (active)\n- Project Mesa (active)\npeople (15):\n- Zara Haddad\n- Ravi Juarez\n- Grace Adeyemi\n- Iris Zeller\n- Mateo Iyer\n- Ana Garcia\n- Arjun Kuznetsov\n- Hana Fischer\n- James Jovanovic\n- Laura Patel\n- Marco Gallo\n- Noah Hale\n- Zara Costa\n- Victor Ueda\n- Asha Ferreira\nsources:\n- files/2024/01/2024-01-02-directory-dublin-0003.md\n",
+    "tokens": 204
+   },
+   {
+    "assistant": "The team behind Project Little Lyra is based in the Dublin office.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The team behind Project Little Lyra is based in the Dublin office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The team behind Project Little Lyra is based in the Dublin office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   26,
+   15,
+   32
+  ]
+ },
+ {
+  "id": "company_a-eval-0076",
+  "question": "What is the job title of Sara Wright's manager?",
+  "gold": "Director of Engineering",
+  "qtype": "multihop",
+  "answer": "Sara Wright's manager is Aisha Mwangi.",
+  "correct": false,
+  "reward": 0.0713,
+  "ended": "answer",
+  "tokens_read": 574,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Sara Wright's manager\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Sara Wright's manager"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Sara Wright's manager':\n1. notes/teams/partnerships | Partnerships team | as_of 2025-06-30 | - Sara Wright\n2. notes/offices/oslo | Oslo office | as_of 2025-06-30 | - Sara Wright\n3. notes/people/james-jovanovic | James Jovanovic | as_of 2025-06-30 | role: Senior Product Manager\n4. notes/people/fatima-young | Fatima Young | as_of 2025-06-30 | role: Senior Product Manager\n5. notes/people/grace-adeyemi | Grace Adeyemi | as_of 2025-06-30 | role: Senior Engineering Manager",
+    "tokens": 176
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/partnerships\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/partnerships"
+    },
+    "error": null,
+    "observation": "# Partnerships team\nnote_id: notes/teams/partnerships\ntype: team\nas_of: 2025-06-30\noffice: Oslo\nlead: Aisha Mwangi\nmembers (7):\n- Aisha Mwangi\n- Grace Marsh\n- Sara Wright\n- Kofi Gallo\n- Omar Lambert\n- David Sato\n- Victor Vargas\nprojects (0):\nsources:\n- files/2024/01/2024-01-02-directory-oslo-0001.md\n",
+    "tokens": 122
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-02-directory-oslo-0001.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-02-directory-oslo-0001.md"
+    },
+    "error": null,
+    "observation": "# Office directory: Oslo\nDate: 2024-01-02\nType: directory\n\nOffice: Oslo\nOffice head: Aisha Mwangi\n\nTeams based in Oslo:\n- Partnerships (lead: Aisha Mwangi)\nThis announcement is shared with the whole company.\nPlease make them feel welcome.\nOnboarding materials are available on the intranet.\nManagers have been briefed on the change.\nUpdated org charts will follow in the internal directory.\nReach out to People Operations with any questions.\nThank you for your continued support during these changes.\nAccess requests are being handled by IT.\nA short survey about tooling will go out later this month.\nPlease keep customer details out of public channels.\nComments on the draft process document are still welcome.\nHoliday schedules may affect response times over the coming weeks.\nThe quarterly planning templates are available in the shared drive.\nThanks for keeping the trackers and tickets up to date.\nThe support rotation for next month has been posted.\nWe are trying to keep these updates short and easy to scan.\nThis summary will also be linked from the weekly newsletter.\nThe internal wiki has background reading for new joiners.\nAs always, the shared calendar has the latest meeting times.\nA recording of the last review is available for anyone who missed it.\nIf anything here looks wrong, reply directly and we will correct it.\n",
+    "tokens": 276
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Sara Wright's manager is Aisha Mwangi.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Sara Wright's manager is Aisha Mwangi."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   24,
+   26,
+   48,
+   30
+  ]
+ },
+ {
+  "id": "company_a-eval-0154",
+  "question": "For how many of our projects is Goldcrest Energy the client?",
+  "gold": "1",
+  "qtype": "aggregate",
+  "answer": "Goldcrest Energy is the client for 1 project.",
+  "correct": true,
+  "reward": 1.0579,
+  "ended": "answer",
+  "tokens_read": 842,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Goldcrest Energy\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Goldcrest Energy",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Goldcrest Energy':\n1. notes/clients/goldcrest-energy | Goldcrest Energy | as_of 2025-06-30 | industry: energy\n2. notes/index/clients | Index: clients | as_of 2025-06-30 | - Goldcrest Energy: notes/clients/goldcrest-energy\n3. notes/projects/fjord | Project Fjord | as_of 2025-06-30 | client: Goldcrest Energy\n4. notes/clients/pinehill-energy | Pinehill Energy | as_of 2025-06-30 | industry: energy\n5. notes/contracts/c-3038 | C-3038 | as_of 2025-06-30 | client: Pinehill Energy",
+    "tokens": 183
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Goldcrest Energy\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Goldcrest Energy",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Goldcrest Energy':\n1. files/2024/01/2024-01-04-client-accounts-goldcrest-energy-0026.md | 2024-01-04 | Client account: Goldcrest Energy | Client: Goldcrest Energy\n2. files/2025/12/2025-12-24-year-end-review-goldcrest-energy-0692.md | 2025-12-24 | Year-end account review: Goldcrest Energy | Client: Goldcrest Energy\n3. files/2025/05/2025-05-17-status-report-fjord-0251.md | 2025-05-17 | Status report: Project Fjord | Client: Goldcrest Energy\n4. files/2025/09/2025-09-16-status-report-fjord-0252.md | 2025-09-16 | Status report: Project Fjord | Client: Goldcrest Energy\n5. files/2025/05/2025-05-13-kickoff-memo-fjord-0432.md | 2025-05-13 | Kickoff: Project Fjord | The client is Goldcrest Energy.",
+    "tokens": 318
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/clients/goldcrest-energy\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/clients/goldcrest-energy"
+    },
+    "error": null,
+    "observation": "# Goldcrest Energy\nnote_id: notes/clients/goldcrest-energy\ntype: client\nas_of: 2025-06-30\nindustry: energy\nhq_city: Prague\naccount_manager: Noah Ivanova\ncontracts (0):\nprojects (1):\n- Project Fjord (planning)\nsources:\n- files/2024/01/2024-01-04-client-accounts-goldcrest-energy-0026.md\n",
+    "tokens": 105
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-04-client-accounts-goldcrest-energy-0026.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-04-client-accounts-goldcrest-energy-0026.md"
+    },
+    "error": null,
+    "observation": "# Client account: Goldcrest Energy\nDate: 2024-01-04\nType: client accounts\n\nClient: Goldcrest Energy\nIndustry: energy\nHeadquarters: Prague\nAccount manager: Noah Ivanova\n\nContracts on file:\n- none yet\nNo new security findings were raised this period.\nTesting coverage improved slightly over the last cycle.\nOverall delivery remains on the agreed scope.\nVendor coordination is proceeding as planned.\nOpen questions are listed in the project wiki.\nThe team held its regular demo for interested stakeholders.\nStakeholder communication continues on the usual cadence.\nDependencies with other teams are tracked in the shared board.\nDocumentation was refreshed for the current milestone.\nMetrics are reviewed weekly by the project leads.\nA recording of the last review is available for anyone who missed it.\nWe are trying to keep these updates short and easy to scan.\nA short survey about tooling will go out later this month.\nIf anything here looks wrong, reply directly and we will correct it.\nThe quarterly planning templates are available in the shared drive.\nWe will send a follow-up once the remaining questions are answered.\nComments on the draft process document are still welcome.\n",
+    "tokens": 236
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Goldcrest Energy is the client for 1 project.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Goldcrest Energy is the client for 1 project."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   28,
+   27,
+   52,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0161",
+  "question": "How many projects has the Marketing Tech team completed?",
+  "gold": "3",
+  "qtype": "aggregate",
+  "answer": null,
+  "correct": false,
+  "reward": -0.057350000000000005,
+  "ended": "turn_limit",
+  "tokens_read": 1147,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Marketing Tech team\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Marketing Tech team",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Marketing Tech team':\n1. notes/people/nadia-xu | Nadia Xu | as_of 2025-06-30 | team: Marketing Tech\n2. notes/people/samuel-iyer | Samuel Iyer | as_of 2025-06-30 | team: Marketing Tech\n3. notes/people/mei-ortiz | Mei Ortiz | as_of 2025-06-30 | team: Marketing Tech\n4. notes/people/nadia-romero | Nadia Romero | as_of 2025-06-30 | team: Marketing Tech\n5. notes/people/priya-tran | Priya Tran | as_of 2025-06-30 | team: Marketing Tech",
+    "tokens": 173
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Marketing Tech team\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Marketing Tech team",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Marketing Tech team':\n1. files/2025/12/2025-12-24-year-end-review-denver-0670.md | 2025-12-24 | Year-end headcount: Denver office | - Nadia Xu (Marketing Tech)\n2. files/2025/12/2025-12-19-year-end-review-denver-0669.md | 2025-12-19 | Year-end portfolio review: Denver office | - Project Basalt (Marketing Tech): completed\n3. files/2024/01/2024-01-17-hr-announcement-marketing-tech-0257.md | 2024-01-17 | New team lead: Marketing Tech | Effective today, Daniel Kim takes over as lead of the Marketing Tech team.\n4. files/2025/12/2025-12-22-team-roster-marketing-tech-0677.md | 2025-12-22 | Year-end roster: Marketing Tech | Team: Marketing Tech (Denver office)\n5. files/2024/12/2024-12-19-hr-announcement-marketing-tech-0376.md | 2024-12-19 | New team lead: Marketing Tech | Effective today, Nadia Romero takes over as lead of the Marketing Tech team.",
+    "tokens": 339
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-24-year-end-review-denver-0670.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-24-year-end-review-denver-0670.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Denver office\nDate: 2025-12-24\nType: year end review\n\nOffice head: Aisha Rossi\nEveryone based in the Denver office at year end:\n- Aisha Rossi (Infrastructure)\n- Hugo Chen (Developer Tools)\n- Nadia Xu (Marketing Tech)\n- Samuel Haddad (Infrastructure)\n- Grace Murphy (Developer Tools)\n- Priya Tran (Marketing Tech)\n- Omar Ortiz (Infrastructure)\n- Yuki Hughes (Developer Tools)\n- Daniel Kim (Infrastructure)\n- Maria Suzuki (Developer Tools)\n- Diego Romero (Developer Tools)\n- Lina Nolan (Developer Tools)\n- Daniel Osei (Developer Tools)\n- David Gupta (Developer Tools)\n- Nadia Pinto (Infrastructure)\n- James Nowak (Developer Tools)\n- Samuel Iyer (Marketing Tech)\n- Mei Ortiz (Marketing Tech)\n- Mateo Ishikawa (Infrastructure)\n- Victor Vargas (Infrastructure)\n- Nadia Romero (Marketing Tech)\n- Diego Ali (Infrastructure)\n- Arjun Andersen (Infrastructure)\n\n",
+    "tokens": 216
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-19-year-end-review-denver-0669.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-19-year-end-review-denver-0669.md"
+    },
+    "error": null,
+    "observation": "# Year-end portfolio review: Denver office\nDate: 2025-12-19\nType: year end review\n\nProjects run by teams in the Denver office, with current status:\n- Project Basalt (Marketing Tech): completed\n- Project Ibis (Infrastructure): completed\n- Project Heron (Marketing Tech): completed\n- Project Pulsar (Infrastructure): cancelled\n- Project Hazel (Marketing Tech): completed\n- Project North Swift (Infrastructure): active\n- Project Condor (Marketing Tech): cancelled\n- Project Vega (Infrastructure): active\n- Project Summit (Developer Tools): planning\n\nNo new security findings were raised this period.\nStakeholder communication continues on the usual cadence.\nOpen questions are listed in the project wiki.\nOverall delivery remains on the agreed scope.\nThe team held its regular demo for interested stakeholders.\nDependencies with other teams are tracked in the shared board.\nMetrics are reviewed weekly by the project leads.\nTesting coverage improved slightly over the last cycle.\n",
+    "tokens": 202
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-22-team-roster-marketing-tech-0677.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-22-team-roster-marketing-tech-0677.md"
+    },
+    "error": null,
+    "observation": "# Year-end roster: Marketing Tech\nDate: 2025-12-22\nType: team roster\n\nTeam: Marketing Tech (Denver office)\nLead: Nadia Romero\n\nMembers (name | role | manager):\n- Nadia Xu | Senior Data Analyst | Nadia Romero\n- Priya Tran | Senior Software Engineer | Nadia Romero\n- Samuel Iyer | Senior Engineering Manager | Nadia Romero\n- Mei Ortiz | Senior Product Designer | Nadia Romero\n- Nadia Romero | Engineering Manager | Aisha Rossi\n\nProjects run by the team:\n- Project Basalt: completed\n- Project Heron: completed\n- Project Hazel: completed\n- Project Condor: cancelled\n\nPlease make them feel welcome.\nThis announcement is shared with the whole company.\nOnboarding materials are available on the intranet.\nReach out to People Operations with any questions.\nManagers have been briefed on the change.\nAccess requests are being handled by IT.\nUpdated org charts will follow in the internal directory.\nThank you for your continued support during these changes.\n",
+    "tokens": 217
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/12/2024-12-19-hr-announcement-marketing-tech-0376.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/12/2024-12-19-hr-announcement-marketing-tech-0376.md"
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   28,
+   50,
+   50,
+   51,
+   52
+  ]
+ },
+ {
+  "id": "company_a-eval-0210",
+  "question": "Where is the Infrastructure team located?",
+  "gold": "Denver",
+  "qtype": "gap",
+  "answer": "The Infrastructure team is located in the Denver office.",
+  "correct": true,
+  "reward": 1.0718500000000002,
+  "ended": "answer",
+  "tokens_read": 563,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Infrastructure team location\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Infrastructure team location"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Infrastructure team location':\n1. notes/people/nadia-pinto | Nadia Pinto | as_of 2025-06-30 | team: Infrastructure\n2. notes/people/diego-ali | Diego Ali | as_of 2025-06-30 | team: Infrastructure\n3. notes/people/aisha-rossi | Aisha Rossi | as_of 2025-06-30 | team: Infrastructure\n4. notes/people/mateo-ishikawa | Mateo Ishikawa | as_of 2025-06-30 | team: Infrastructure\n5. notes/people/samuel-haddad | Samuel Haddad | as_of 2025-06-30 | team: Infrastructure",
+    "tokens": 172
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/nadia-pinto\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/nadia-pinto"
+    },
+    "error": null,
+    "observation": "# Nadia Pinto\nnote_id: notes/people/nadia-pinto\ntype: person\nas_of: 2025-06-30\nteam: Infrastructure\nrole: Product Designer\nmanager: Aisha Rossi\nstart_date: 2015-11-21\noffice: Denver\nsources:\n- files/2024/01/2024-01-03-team-roster-infrastructure-0014.md\n",
+    "tokens": 104
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Infrastructure team location\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Infrastructure team location",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Infrastructure team location':\n1. files/2025/12/2025-12-24-year-end-review-denver-0670.md | 2025-12-24 | Year-end headcount: Denver office | - Aisha Rossi (Infrastructure)",
+    "tokens": 71
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-24-year-end-review-denver-0670.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-24-year-end-review-denver-0670.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Denver office\nDate: 2025-12-24\nType: year end review\n\nOffice head: Aisha Rossi\nEveryone based in the Denver office at year end:\n- Aisha Rossi (Infrastructure)\n- Hugo Chen (Developer Tools)\n- Nadia Xu (Marketing Tech)\n- Samuel Haddad (Infrastructure)\n- Grace Murphy (Developer Tools)\n- Priya Tran (Marketing Tech)\n- Omar Ortiz (Infrastructure)\n- Yuki Hughes (Developer Tools)\n- Daniel Kim (Infrastructure)\n- Maria Suzuki (Developer Tools)\n- Diego Romero (Developer Tools)\n- Lina Nolan (Developer Tools)\n- Daniel Osei (Developer Tools)\n- David Gupta (Developer Tools)\n- Nadia Pinto (Infrastructure)\n- James Nowak (Developer Tools)\n- Samuel Iyer (Marketing Tech)\n- Mei Ortiz (Marketing Tech)\n- Mateo Ishikawa (Infrastructure)\n- Victor Vargas (Infrastructure)\n- Nadia Romero (Marketing Tech)\n- Diego Ali (Infrastructure)\n- Arjun Andersen (Infrastructure)\n\n",
+    "tokens": 216
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Infrastructure team is located in the Denver office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Infrastructure team is located in the Denver office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   26,
+   28,
+   50,
+   28
+  ]
+ },
+ {
+  "id": "company_a-eval-0212",
+  "question": "Which project does contract C-2715 cover?",
+  "gold": "Nebula",
+  "qtype": "gap",
+  "answer": "Contract C-2715 covers Project Sequoia.",
+  "correct": false,
+  "reward": 0.044250000000000005,
+  "ended": "answer",
+  "tokens_read": 1115,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-2715\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-2715"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-2715':\n1. notes/contracts/c-5467 | C-5467 | as_of 2025-06-30 | client: Riverbend Media\n2. notes/contracts/c-3007 | C-3007 | as_of 2025-06-30 | client: Stonebridge Retail\n3. notes/contracts/c-7540 | C-7540 | as_of 2025-06-30 | client: Riverbend Pharma\n4. notes/contracts/c-8597 | C-8597 | as_of 2025-06-30 | client: Stonebridge Retail\n5. notes/contracts/c-7720 | C-7720 | as_of 2025-06-30 | client: Stonebridge Retail",
+    "tokens": 210
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-5467\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-5467"
+    },
+    "error": null,
+    "observation": "# C-5467\nnote_id: notes/contracts/c-5467\ntype: contract\nas_of: 2025-06-30\nclient: Riverbend Media\nvalue: $910,000\nsigned_date: 2023-06-30\nproject: Project Sequoia\nsources:\n- files/2024/07/2024-07-12-contract-summary-c-5467-0320.md\n- files/2024/11/2024-11-02-contract-summary-c-5467-0358.md\n- files/2025/01/2025-01-09-contract-summary-c-5467-0384.md\n",
+    "tokens": 193
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/07/2024-07-12-contract-summary-c-5467-0320.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/07/2024-07-12-contract-summary-c-5467-0320.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-5467\nDate: 2024-07-12\nType: contract summary\nFrom: Yuki Hughes\n\nContract C-5467 with Riverbend Media has been amended.\nThe contract value changes from 810,000 USD to $1,010,000.\nLinked project: Project Sequoia\n\nNo new security findings were raised this period.\nDependencies with other teams are tracked in the shared board.\nOpen questions are listed in the project wiki.\nTesting coverage improved slightly over the last cycle.\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nDocumentation was refreshed for the current milestone.\nVendor coordination is proceeding as planned.\nOverall delivery remains on the agreed scope.\nThe team held its regular demo for interested stakeholders.\nThe quarterly planning templates are available in the shared drive.\nIf anything here looks wrong, reply directly and we will correct it.\n",
+    "tokens": 202
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/11/2024-11-02-contract-summary-c-5467-0358.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/11/2024-11-02-contract-summary-c-5467-0358.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-5467\nDate: 2024-11-02\nType: contract summary\nFrom: Yuki Hughes\n\nContract C-5467 with Riverbend Media has been amended.\nThe contract value changes from $1.01 million to $1.29M.\nLinked project: Project Sequoia\n\nStakeholder communication continues on the usual cadence.\nDependencies with other teams are tracked in the shared board.\nTesting coverage improved slightly over the last cycle.\nNo new security findings were raised this period.\nThanks to Zara Ferreira for help with the Project Comet review.\nThe team held its regular demo for interested stakeholders.\nMetrics are reviewed weekly by the project leads.\nOpen questions are listed in the project wiki.\nDocumentation was refreshed for the current milestone.\nVendor coordination is proceeding as planned.\nOverall delivery remains on the agreed scope.\nThe internal wiki has background reading for new joiners.\nComments on the draft process document are still welcome.\nA recording of the last review is available for anyone who missed it.\nThe quarterly planning templates are available in the shared drive.\nThe support rotation for next month has been posted.\nAny travel requests should go through the usual approval flow.\nThis summary will also be linked from the weekly newsletter.\nHoliday schedules may affect response times over the coming weeks.\n",
+    "tokens": 273
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/01/2025-01-09-contract-summary-c-5467-0384.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/01/2025-01-09-contract-summary-c-5467-0384.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-5467\nDate: 2025-01-09\nType: contract summary\nFrom: Yuki Hughes\n\nContract C-5467 with Riverbend Media has been amended.\nThe contract value changes from 1,290,000 USD to $910,000.\nLinked project: Project Sequoia\n\nOpen questions are listed in the project wiki.\nStakeholder communication continues on the usual cadence.\nVendor coordination is proceeding as planned.\nDependencies with other teams are tracked in the shared board.\nThe team held its regular demo for interested stakeholders.\nOverall delivery remains on the agreed scope.\nNo new security findings were raised this period.\nMetrics are reviewed weekly by the project leads.\nDocumentation was refreshed for the current milestone.\nTesting coverage improved slightly over the last cycle.\nHoliday schedules may affect response times over the coming weeks.\nThe internal wiki has background reading for new joiners.\nA recording of the last review is available for anyone who missed it.\nAny travel requests should go through the usual approval flow.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 237
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Contract C-2715 covers Project Sequoia.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Contract C-2715 covers Project Sequoia."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   29,
+   54,
+   54,
+   54,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0270",
+  "question": "What is the current target end date of Project Vega?",
+  "gold": "2025-09-04",
+  "qtype": "stale",
+  "answer": "The current target end date of Project Vega is 4 September 2025.",
+  "correct": true,
+  "reward": 1.0631000000000002,
+  "ended": "answer",
+  "tokens_read": 738,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Vega\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Vega",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Vega':\n1. notes/projects/vega | Project Vega | as_of 2025-06-30 | owner: Samuel Haddad\n2. notes/clients/ironwood-pharma | Ironwood Pharma | as_of 2025-06-30 | - Project Vega (active)\n3. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Vega: notes/projects/vega\n4. notes/offices/denver | Denver office | as_of 2025-06-30 | - Project Vega (active)\n5. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Wren (active)",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/vega\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/vega"
+    },
+    "error": null,
+    "observation": "# Project Vega\nnote_id: notes/projects/vega\ntype: project\nas_of: 2025-06-30\nowner: Samuel Haddad\nteam: Infrastructure\nbudget: $3,130,000\nstatus: active\nstart_date: 2024-06-27\nend_date: 2025-04-14\nclient: Ironwood Pharma\nsources:\n- files/2024/10/2024-10-23-status-report-vega-0224.md\n- files/2025/01/2025-01-28-email-vega-0390.md\n- files/2025/03/2025-03-13-status-report-vega-0225.md\n",
+    "tokens": 196
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Vega\", \"k\": 5, \"since\": \"2025-04-14\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Vega",
+     "k": 5,
+     "since": "2025-04-14"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Vega' since 2025-04-14:\n1. files/2025/10/2025-10-26-status-report-vega-0227.md | 2025-10-26 | Status report: Project Vega | Project: Project Vega\n2. files/2025/11/2025-11-10-email-vega-0523.md | 2025-11-10 | Update: Project Vega | Nadia Pinto is taking over as owner of Project Vega, replacing Samuel Haddad.\n3. files/2025/10/2025-10-24-email-vega-0510.md | 2025-10-24 | Update: Project Vega | Project Vega has a new target end date of 16 Jul 2025 (previously Apr 14, 2025).\n4. files/2025/12/2025-12-02-email-vega-0549.md | 2025-12-02 | Update: Project Vega | Project Vega has a new target end date of 4 Sep 2025 (previously 2025-07-16).\n5. files/2025/07/2025-07-13-status-report-vega-0226.md | 2025-07-13 | Status report: Project Vega | Project: Project Vega",
+    "tokens": 368
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current target end date of Project Vega is 4 September 2025.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current target end date of Project Vega is 4 September 2025."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   27,
+   25,
+   42,
+   36
+  ]
+ },
+ {
+  "id": "company_a-eval-0256",
+  "question": "How much is contract C-2510 worth now?",
+  "gold": "$1,360,000",
+  "qtype": "stale",
+  "answer": "Contract C-2510 is worth $1,660,000 now.",
+  "correct": false,
+  "reward": 0.06295,
+  "ended": "answer",
+  "tokens_read": 741,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-2510\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-2510"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-2510':\n1. notes/contracts/c-2510 | C-2510 | as_of 2025-06-30 | client: Ironwood Pharma\n2. notes/index/contracts | Index: contracts | as_of 2025-06-30 | - C-2510: notes/contracts/c-2510\n3. notes/clients/ironwood-pharma | Ironwood Pharma | as_of 2025-06-30 | - C-2510\n4. notes/contracts/c-5467 | C-5467 | as_of 2025-06-30 | client: Riverbend Media\n5. notes/contracts/c-3007 | C-3007 | as_of 2025-06-30 | client: Stonebridge Retail",
+    "tokens": 211
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-2510\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-2510"
+    },
+    "error": null,
+    "observation": "# C-2510\nnote_id: notes/contracts/c-2510\ntype: contract\nas_of: 2025-06-30\nclient: Ironwood Pharma\nvalue: $1,660,000\nsigned_date: 2024-12-28\nproject: Project Night Flint\nsources:\n- files/2024/12/2024-12-28-contract-summary-c-2510-0378.md\n",
+    "tokens": 119
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"2024-12-28-contract-summary-c-2510-0378.md\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "2024-12-28-contract-summary-c-2510-0378.md",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for '2024-12-28-contract-summary-c-2510-0378.md':\n1. files/2024/12/2024-12-28-contract-summary-c-2510-0378.md | 2024-12-28 | Contract summary: C-2510 | Contract C-2510 with Ironwood Pharma has been signed.",
+    "tokens": 107
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/12/2024-12-28-contract-summary-c-2510-0378.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/12/2024-12-28-contract-summary-c-2510-0378.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-2510\nDate: 2024-12-28\nType: contract summary\nFrom: Arjun Esposito\n\nContract C-2510 with Ironwood Pharma has been signed.\nSigned on: December 28, 2024\nTotal value: $1.66M\nLinked project: Project Night Flint\n\nStakeholder communication continues on the usual cadence.\nTesting coverage improved slightly over the last cycle.\nVendor coordination is proceeding as planned.\nOverall delivery remains on the agreed scope.\nOpen questions are listed in the project wiki.\nNo new security findings were raised this period.\nMetrics are reviewed weekly by the project leads.\nDependencies with other teams are tracked in the shared board.\nThe team held its regular demo for interested stakeholders.\nDocumentation was refreshed for the current milestone.\nComments on the draft process document are still welcome.\nThis summary will also be linked from the weekly newsletter.\nHoliday schedules may affect response times over the coming weeks.\nThe internal wiki has background reading for new joiners.\nIf anything here looks wrong, reply directly and we will correct it.\nThe support rotation for next month has been posted.\nWe will send a follow-up once the remaining questions are answered.\nA recording of the last review is available for anyone who missed it.\nAny travel requests should go through the usual approval flow.\nThanks for keeping the trackers and tickets up to date.\nA short survey about tooling will go out later this month.\n",
+    "tokens": 304
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Contract C-2510 is worth $1,660,000 now.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Contract C-2510 is worth $1,660,000 now."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   29,
+   50,
+   54,
+   39
+  ]
+ }
+]

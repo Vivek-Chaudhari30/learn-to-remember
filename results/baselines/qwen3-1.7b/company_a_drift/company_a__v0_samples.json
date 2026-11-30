@@ -1,0 +1,661 @@
+[
+ {
+  "id": "company_a-eval-0055",
+  "question": "Who is the client for Project Meridian?",
+  "gold": "Sunpeak Motors",
+  "qtype": "lookup",
+  "answer": "The client for Project Meridian is Sunpeak Motors.",
+  "correct": true,
+  "reward": 1.07935,
+  "ended": "answer",
+  "tokens_read": 413,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Meridian\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Meridian"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Meridian':\n1. notes/projects/meridian | Project Meridian | as_of 2024-09-30 | owner: Nora Kuznetsov\n2. notes/index/projects | Index: projects | as_of 2024-09-30 | - Project Meridian: notes/projects/meridian\n3. notes/teams/customer-success | Customer Success team | as_of 2024-09-30 | - Project Meridian (completed)\n4. notes/offices/madrid | Madrid office | as_of 2024-09-30 | - Project Meridian (completed)\n5. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Project Wren (active)",
+    "tokens": 177
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/meridian\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/meridian"
+    },
+    "error": null,
+    "observation": "# Project Meridian\nnote_id: notes/projects/meridian\ntype: project\nas_of: 2024-09-30\nowner: Nora Kuznetsov\nteam: Customer Success\nbudget: $3,980,000\nstatus: completed\nstart_date: 2023-03-12\nend_date: 2024-05-30\nclient: Sunpeak Motors\nsources:\n- files/2024/01/2024-01-18-status-report-meridian-0143.md\n- files/2024/04/2024-04-22-status-report-meridian-0144.md\n- files/2024/05/2024-05-30-meeting-notes-madrid-0591.md\n",
+    "tokens": 201
+   },
+   {
+    "assistant": "The client for Project Meridian is Sunpeak Motors.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The client for Project Meridian is Sunpeak Motors.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The client for Project Meridian is Sunpeak Motors."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   25,
+   12,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0247",
+  "question": "Who is Diego Ferreira's manager?",
+  "gold": "Mateo Sato",
+  "qtype": "lookup",
+  "answer": "Diego Ferreira's manager is Noah Yamada.",
+  "correct": false,
+  "reward": 0.084,
+  "ended": "answer",
+  "tokens_read": 320,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Diego Ferreira\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Diego Ferreira",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Diego Ferreira':\n1. notes/people/diego-ferreira | Diego Ferreira | as_of 2024-09-30 | team: Logistics\n2. notes/people/noah-yamada | Noah Yamada | as_of 2024-09-30 | manager: Diego Ferreira\n3. notes/people/marco-gallo | Marco Gallo | as_of 2024-09-30 | manager: Diego Ferreira\n4. notes/offices/madrid | Madrid office | as_of 2024-09-30 | - Diego Ferreira\n5. notes/index/people | Index: people | as_of 2024-09-30 | - Diego Ferreira: notes/people/diego-ferreira",
+    "tokens": 178
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/noah-yamada\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/noah-yamada"
+    },
+    "error": null,
+    "observation": "# Noah Yamada\nnote_id: notes/people/noah-yamada\ntype: person\nas_of: 2024-09-30\nteam: Logistics\nrole: Software Engineer\nmanager: Diego Ferreira\nstart_date: 2024-04-20\noffice: Madrid\nsources:\n- files/2024/04/2024-04-06-hr-announcement-noah-yamada-0292.md\n- files/2024/09/2024-09-21-hr-announcement-logistics-0345.md\n",
+    "tokens": 142
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Diego Ferreira's manager is Noah Yamada.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Diego Ferreira's manager is Noah Yamada."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   29,
+   27,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0073",
+  "question": "Which office is the team behind Project Beryl based in?",
+  "gold": "Seoul",
+  "qtype": "multihop",
+  "answer": "The team behind Project Beryl is based in the Seoul office.",
+  "correct": true,
+  "reward": 1.0588000000000002,
+  "ended": "answer",
+  "tokens_read": 824,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Beryl\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Beryl"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Beryl':\n1. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Project Beryl (on hold)\n2. notes/index/projects | Index: projects | as_of 2024-09-30 | - Project Aspen: notes/projects/aspen\n3. notes/offices/madrid | Madrid office | as_of 2024-09-30 | - Project Falcon (active)\n4. notes/clients/ironwood-pharma | Ironwood Pharma | as_of 2024-09-30 | - Project Heron (active)\n5. notes/projects/aspen | Project Aspen | as_of 2024-09-30 | owner: Lucas Yamada",
+    "tokens": 173
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/seoul\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/seoul"
+    },
+    "error": null,
+    "observation": "# Seoul office\nnote_id: notes/offices/seoul\ntype: office\nas_of: 2024-09-30\nhead: James Castillo\nteams (4):\n- Data Platform\n- Billing\n- Security\n- Payments\nprojects (21):\n- Project Wren (active)\n- Project Quasar (active)\n- Project Grey Quasar (on hold)\n- Project Plover (cancelled)\n- Project Lyra (active)\n- Project Topaz (active)\n- Project Quartz (active)\n- Project Garnet (active)\n- Project Little Quartz (active)\n- Project Beryl (on hold)\n- Project Red Nebula (completed)\n- Project Swift (completed)\n- Project Crane (planning)\n- Project Cedar (completed)\n- Project Red Hazel (on hold)\n- Project Night Flint (active)\n- Project Blue Topaz (active)\n- Project Kestrel (planning)\n- Project Comet (planning)\n- Project Laurel (planning)\n- Project Aspen (planning)\npeople (26):\n- Grace Akhtar\n- Victor Ivanova\n- James Castillo\n- James Abbasi\n- Elena Moreau\n- Yuki Yilmaz\n- Noah Ivanova\n- Maria Popescu\n- Ravi Dalton\n- Omar Ortiz\n- Nora Kuznetsov\n- Iris Svoboda\n- Zara Ferreira\n- Lucas Yamada\n- Lucas Silva\n- Priya Farouk\n- Diego Romero\n- Ravi Murphy\n- Hana Esposito\n- Amara Mwangi\n- Yuki Dubois\n- James Lucero\n- Arjun Esposito\n- Asha Fontaine\n- Chloe Nilsen\n- Asha Pereira\nsources:\n- files/2024/01/2024-01-02-directory-seoul-0002.md\n-\n[... truncated]",
+    "tokens": 399
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-02-directory-seoul-0002.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-02-directory-seoul-0002.md"
+    },
+    "error": null,
+    "observation": "# Office directory: Seoul\nDate: 2024-01-02\nType: directory\n\nOffice: Seoul\nOffice head: Victor Ivanova\n\nTeams based in Seoul:\n- Data Platform (lead: Grace Akhtar)\n- Billing (lead: Victor Ivanova)\n- Security (lead: James Castillo)\n- Payments (lead: James Abbasi)\nReach out to People Operations with any questions.\nPlease make them feel welcome.\nUpdated org charts will follow in the internal directory.\nThank you for your continued support during these changes.\nAccess requests are being handled by IT.\nOnboarding materials are available on the intranet.\nManagers have been briefed on the change.\nThis announcement is shared with the whole company.\nThanks for keeping the trackers and tickets up to date.\nThis summary will also be linked from the weekly newsletter.\nThe support rotation for next month has been posted.\nComments on the draft process document are still welcome.\nThe internal wiki has background reading for new joiners.\nHoliday schedules may affect response times over the coming weeks.\nAs always, the shared calendar has the latest meeting times.\nIf anything here looks wrong, reply directly and we will correct it.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 252
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The team behind Project Beryl is based in the Seoul office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The team behind Project Beryl is based in the Seoul office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   25,
+   48,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0079",
+  "question": "Who is the lead of the team that runs Project Ibis?",
+  "gold": "Aisha Rossi",
+  "qtype": "multihop",
+  "answer": null,
+  "correct": false,
+  "reward": -0.051800000000000006,
+  "ended": "turn_limit",
+  "tokens_read": 1036,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Ibis\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Ibis",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Ibis':\n1. notes/projects/ibis | Project Ibis | as_of 2024-09-30 | owner: Samuel Haddad\n2. notes/index/projects | Index: projects | as_of 2024-09-30 | - Project Ibis: notes/projects/ibis\n3. notes/contracts/c-8749 | C-8749 | as_of 2024-09-30 | project: Project Ibis\n4. notes/clients/pinehill-energy | Pinehill Energy | as_of 2024-09-30 | - Project Ibis (completed)\n5. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Project Wren (active)",
+    "tokens": 184
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/ibis\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/ibis"
+    },
+    "error": null,
+    "observation": "# Project Ibis\nnote_id: notes/projects/ibis\ntype: project\nas_of: 2024-09-30\nowner: Samuel Haddad\nbudget: $4,180,000\nstatus: completed\nstart_date: 2023-06-13\nend_date: 2024-09-16\nclient: Pinehill Energy\nsources:\n- files/2024/08/2024-08-25-meeting-notes-denver-0597.md\n- files/2024/08/2024-08-29-status-report-ibis-0070.md\n- files/2024/09/2024-09-16-email-ibis-0343.md\n",
+    "tokens": 193
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Ibis\", \"k\": 3}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Ibis",
+     "k": 3
+    },
+    "error": null,
+    "observation": "Top 3 files for 'Project Ibis':\n1. files/2024/01/2024-01-27-email-ibis-0263.md | 2024-01-27 | Update: Project Ibis | The budget for Project Ibis has been revised from $3.77 million to $3,040,000.\n2. files/2024/01/2024-01-05-status-report-ibis-0068.md | 2024-01-05 | Status report: Project Ibis | Project: Project Ibis\n3. files/2024/01/2024-01-04-client-accounts-pinehill-energy-0035.md | 2024-01-04 | Client account: Pinehill Energy | - C-3038: $290K, signed 12 Aug 2022, covering Project Ibis",
+    "tokens": 232
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-27-email-ibis-0263.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-27-email-ibis-0263.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Ibis\nDate: 2024-01-27\nType: email\nFrom: Samuel Haddad\n\nHi all,\n\nThe budget for Project Ibis has been revised from $3.77 million to $3,040,000.\n\nPlease flag any concerns before the end of the week.\nWe will revisit this at the next quarterly planning session.\nNo action is needed from most of you.\nThe standard reporting templates still apply.\nHappy to walk anyone through the reasoning in more detail.\nI will share the updated plan in the usual channel.\nApologies for the late notice on this one.\nPlease update any dashboards or trackers that reference this.\nThe decision log has been updated accordingly.\nThanks to everyone who contributed to the review this week.\nLet me know if you have any questions.\nFinance has been looped in and has the details.\nAs always, the shared calendar has the latest meeting times.\n",
+    "tokens": 195
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Ibis\", \"k\": 3}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Ibis",
+     "k": 3
+    },
+    "error": null,
+    "observation": "Top 3 files for 'Project Ibis':\n1. files/2024/01/2024-01-27-email-ibis-0263.md | 2024-01-27 | Update: Project Ibis | The budget for Project Ibis has been revised from $3.77 million to $3,040,000.\n2. files/2024/01/2024-01-05-status-report-ibis-0068.md | 2024-01-05 | Status report: Project Ibis | Project: Project Ibis\n3. files/2024/01/2024-01-04-client-accounts-pinehill-energy-0035.md | 2024-01-04 | Client account: Pinehill Energy | - C-3038: $290K, signed 12 Aug 2022, covering Project Ibis",
+    "tokens": 232
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-05-status-report-ibis-0068.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-05-status-report-ibis-0068.md"
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   25,
+   28,
+   49,
+   28,
+   50
+  ]
+ },
+ {
+  "id": "company_a-eval-0160",
+  "question": "How many of the Security team's projects are currently active?",
+  "gold": "1",
+  "qtype": "aggregate",
+  "answer": "There are 1 active Security team project.",
+  "correct": true,
+  "reward": 1.0433000000000001,
+  "ended": "answer",
+  "tokens_read": 1134,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Security team\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Security team",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Security team':\n1. notes/people/amara-mwangi | Amara Mwangi | as_of 2024-09-30 | team: Security\n2. notes/people/omar-ortiz | Omar Ortiz | as_of 2024-09-30 | team: Security\n3. notes/people/nora-kuznetsov | Nora Kuznetsov | as_of 2024-09-30 | team: Security\n4. notes/projects/laurel | Project Laurel | as_of 2024-09-30 | team: Security\n5. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Security",
+    "tokens": 167
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Security team\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Security team",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Security team':\n1. files/2025/12/2025-12-21-year-end-review-seoul-0664.md | 2025-12-21 | Year-end headcount: Seoul office | - James Castillo (Security)\n2. files/2024/01/2024-01-10-status-report-crane-0137.md | 2024-01-10 | Status report: Project Crane | Team: Security\n3. files/2024/05/2024-05-24-status-report-beryl-0124.md | 2024-05-24 | Status report: Project Beryl | Team: Security\n4. files/2024/07/2024-07-11-kickoff-memo-laurel-0319.md | 2024-07-11 | Kickoff: Project Laurel | It will be run by the Security team, with Omar Ortiz as owner.\n5. files/2024/09/2024-09-15-status-report-crane-0139.md | 2024-09-15 | Status report: Project Crane | Team: Security",
+    "tokens": 305
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/laurel\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/laurel"
+    },
+    "error": null,
+    "observation": "# Project Laurel\nnote_id: notes/projects/laurel\ntype: project\nas_of: 2024-09-30\nowner: Omar Ortiz\nteam: Security\nbudget: $3,020,000\nstatus: planning\nstart_date: 2024-08-26\nend_date: 2026-02-01\nclient: Harborview Insurance\nsources:\n- files/2024/07/2024-07-11-kickoff-memo-laurel-0319.md\n- files/2024/07/2024-07-15-status-report-laurel-0228.md\n",
+    "tokens": 166
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/07/2024-07-11-kickoff-memo-laurel-0319.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/07/2024-07-11-kickoff-memo-laurel-0319.md"
+    },
+    "error": null,
+    "observation": "# Kickoff: Project Laurel\nDate: 2024-07-11\nType: kickoff memo\nFrom: Omar Ortiz\n\nWe are starting a new project, Project Laurel.\nIt will be run by the Security team, with Omar Ortiz as owner.\nApproved budget: $3,020,000.\nCurrent status: planning.\nPlanned start: 2024-08-26; target end: 1 Feb 2026.\nThe client is Harborview Insurance.\n\nMetrics are reviewed weekly by the project leads.\nVendor coordination is proceeding as planned.\nOverall delivery remains on the agreed scope.\nDocumentation was refreshed for the current milestone.\nOpen questions are listed in the project wiki.\nNo new security findings were raised this period.\nThe team held its regular demo for interested stakeholders.\nStakeholder communication continues on the usual cadence.\nDependencies with other teams are tracked in the shared board.\nTesting coverage improved slightly over the last cycle.\nOffice hours for questions continue on Thursday afternoons.\nThe quarterly planning templates are available in the shared drive.\nThe internal wiki has background reading for new joiners.\n",
+    "tokens": 234
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/07/2024-07-15-status-report-laurel-0228.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/07/2024-07-15-status-report-laurel-0228.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Laurel\nDate: 2024-07-15\nType: status report\nFrom: Omar Ortiz\n\nProject: Project Laurel\nOwner: Omar Ortiz\nTeam: Security\nStatus: planning\nBudget: $3,020,000\nStart date: August 26, 2024\nTarget end date: 2026-02-01\nClient: Harborview Insurance\n\nNo new security findings were raised this period.\nVendor coordination is proceeding as planned.\nStakeholder communication continues on the usual cadence.\nOverall delivery remains on the agreed scope.\nThe team held its regular demo for interested stakeholders.\nDocumentation was refreshed for the current milestone.\nDependencies with other teams are tracked in the shared board.\nMetrics are reviewed weekly by the project leads.\nOpen questions are listed in the project wiki.\nTesting coverage improved slightly over the last cycle.\nWe will send a follow-up once the remaining questions are answered.\nA short survey about tooling will go out later this month.\nIf anything here looks wrong, reply directly and we will correct it.\nHoliday schedules may affect response times over the coming weeks.\nThis summary will also be linked from the weekly newsletter.\nOffice hours for questions continue on Thursday afternoons.\n",
+    "tokens": 262
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"There are 1 active Security team project.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "There are 1 active Security team project."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   27,
+   27,
+   26,
+   53,
+   50,
+   27
+  ]
+ },
+ {
+  "id": "company_a-eval-0159",
+  "question": "What is the current headcount of the Developer Tools team?",
+  "gold": "9",
+  "qtype": "aggregate",
+  "answer": "The current headcount of the Developer Tools team is 6.",
+  "correct": false,
+  "reward": 0.07455,
+  "ended": "answer",
+  "tokens_read": 509,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Developer Tools team headcount\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Developer Tools team headcount",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Developer Tools team headcount':\n1. notes/people/david-gupta | David Gupta | as_of 2024-09-30 | team: Developer Tools\n2. notes/people/hugo-chen | Hugo Chen | as_of 2024-09-30 | team: Developer Tools\n3. notes/index/teams | Index: teams | as_of 2024-09-30 | - Customer Success team: notes/teams/customer-success\n4. notes/teams/finance-systems | Finance Systems team | as_of 2024-09-30 | office: Dublin\n5. notes/teams/partnerships | Partnerships team | as_of 2024-09-30 | office: Oslo",
+    "tokens": 173
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/david-gupta\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/david-gupta"
+    },
+    "error": null,
+    "observation": "# David Gupta\nnote_id: notes/people/david-gupta\ntype: person\nas_of: 2024-09-30\nteam: Developer Tools\nrole: Staff Software Engineer\nmanager: Hugo Chen\nstart_date: 2023-03-09\noffice: Denver\nsources:\n- files/2024/01/2024-01-03-team-roster-developer-tools-0016.md\n",
+    "tokens": 105
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-03-team-roster-developer-tools-0016.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-03-team-roster-developer-tools-0016.md"
+    },
+    "error": null,
+    "observation": "# Team roster: Developer Tools\nDate: 2024-01-03\nType: team roster\n\nTeam: Developer Tools\nLead: Hugo Chen\n\nMembers (name | role | office | start date | manager):\n- Hugo Chen | Engineering Manager | Denver | January 20, 2016 | Ethan Vidal\n- Grace Murphy | Product Designer | Denver | Dec 5, 2022 | Hugo Chen\n- Yuki Hughes | Senior Data Analyst | Denver | 23 Nov 2022 | Hugo Chen\n- Maria Suzuki | Senior Software Engineer | Denver | 2018-10-26 | Hugo Chen\n- David Gupta | Staff Software Engineer | Denver | March 9, 2023 | Hugo Chen\n- James Nowak | Senior Software Engineer | Denver | Jan 26, 2019 | Hugo Chen\nAccess requests are being handled by IT.\nUpdated org charts will follow in the internal directory.\nThank you for your continued support during these changes.\nOnboarding materials are available on the intranet.\n",
+    "tokens": 231
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current headcount of the Developer Tools team is 6.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current headcount of the Developer Tools team is 6."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   30,
+   27,
+   51,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0225",
+  "question": "What state is Project Comet in right now?",
+  "gold": "planning",
+  "qtype": "gap",
+  "answer": "Project Comet is currently in planning status at the Seoul office.",
+  "correct": true,
+  "reward": 1.0589000000000002,
+  "ended": "answer",
+  "tokens_read": 822,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Comet\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Comet"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Comet':\n1. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Project Comet (planning)\n2. notes/index/projects | Index: projects | as_of 2024-09-30 | - Project Aspen: notes/projects/aspen\n3. notes/offices/madrid | Madrid office | as_of 2024-09-30 | - Project Falcon (active)\n4. notes/clients/ironwood-pharma | Ironwood Pharma | as_of 2024-09-30 | - Project Heron (active)\n5. notes/projects/aspen | Project Aspen | as_of 2024-09-30 | owner: Lucas Yamada",
+    "tokens": 171
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/seoul\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/seoul"
+    },
+    "error": null,
+    "observation": "# Seoul office\nnote_id: notes/offices/seoul\ntype: office\nas_of: 2024-09-30\nhead: James Castillo\nteams (4):\n- Data Platform\n- Billing\n- Security\n- Payments\nprojects (21):\n- Project Wren (active)\n- Project Quasar (active)\n- Project Grey Quasar (on hold)\n- Project Plover (cancelled)\n- Project Lyra (active)\n- Project Topaz (active)\n- Project Quartz (active)\n- Project Garnet (active)\n- Project Little Quartz (active)\n- Project Beryl (on hold)\n- Project Red Nebula (completed)\n- Project Swift (completed)\n- Project Crane (planning)\n- Project Cedar (completed)\n- Project Red Hazel (on hold)\n- Project Night Flint (active)\n- Project Blue Topaz (active)\n- Project Kestrel (planning)\n- Project Comet (planning)\n- Project Laurel (planning)\n- Project Aspen (planning)\npeople (26):\n- Grace Akhtar\n- Victor Ivanova\n- James Castillo\n- James Abbasi\n- Elena Moreau\n- Yuki Yilmaz\n- Noah Ivanova\n- Maria Popescu\n- Ravi Dalton\n- Omar Ortiz\n- Nora Kuznetsov\n- Iris Svoboda\n- Zara Ferreira\n- Lucas Yamada\n- Lucas Silva\n- Priya Farouk\n- Diego Romero\n- Ravi Murphy\n- Hana Esposito\n- Amara Mwangi\n- Yuki Dubois\n- James Lucero\n- Arjun Esposito\n- Asha Fontaine\n- Chloe Nilsen\n- Asha Pereira\nsources:\n- files/2024/01/2024-01-02-directory-seoul-0002.md\n-\n[... truncated]",
+    "tokens": 399
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-02-directory-seoul-0002.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-02-directory-seoul-0002.md"
+    },
+    "error": null,
+    "observation": "# Office directory: Seoul\nDate: 2024-01-02\nType: directory\n\nOffice: Seoul\nOffice head: Victor Ivanova\n\nTeams based in Seoul:\n- Data Platform (lead: Grace Akhtar)\n- Billing (lead: Victor Ivanova)\n- Security (lead: James Castillo)\n- Payments (lead: James Abbasi)\nReach out to People Operations with any questions.\nPlease make them feel welcome.\nUpdated org charts will follow in the internal directory.\nThank you for your continued support during these changes.\nAccess requests are being handled by IT.\nOnboarding materials are available on the intranet.\nManagers have been briefed on the change.\nThis announcement is shared with the whole company.\nThanks for keeping the trackers and tickets up to date.\nThis summary will also be linked from the weekly newsletter.\nThe support rotation for next month has been posted.\nComments on the draft process document are still welcome.\nThe internal wiki has background reading for new joiners.\nHoliday schedules may affect response times over the coming weeks.\nAs always, the shared calendar has the latest meeting times.\nIf anything here looks wrong, reply directly and we will correct it.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 252
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Comet is currently in planning status at the Seoul office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Comet is currently in planning status at the Seoul office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   21,
+   25,
+   48,
+   30
+  ]
+ },
+ {
+  "id": "company_a-eval-0192",
+  "question": "Which office is the Data Platform team based in?",
+  "gold": "Seoul",
+  "qtype": "gap",
+  "answer": "The Data Platform team is based in Denver.",
+  "correct": false,
+  "reward": 0.06945000000000001,
+  "ended": "answer",
+  "tokens_read": 611,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Data Platform team\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Data Platform team"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Data Platform team':\n1. notes/people/ravi-dalton | Ravi Dalton | as_of 2024-09-30 | team: Data Platform\n2. notes/people/chloe-nilsen | Chloe Nilsen | as_of 2024-09-30 | team: Data Platform\n3. notes/projects/swift | Project Swift | as_of 2024-09-30 | team: Data Platform\n4. notes/projects/topaz | Project Topaz | as_of 2024-09-30 | team: Data Platform\n5. notes/projects/red-nebula | Project Red Nebula | as_of 2024-09-30 | team: Data Platform",
+    "tokens": 168
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/ravi-dalton\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/ravi-dalton"
+    },
+    "error": null,
+    "observation": "# Ravi Dalton\nnote_id: notes/people/ravi-dalton\ntype: person\nas_of: 2024-09-30\nteam: Data Platform\nrole: Software Engineer\nmanager: Zara Ferreira\nstart_date: 2021-01-15\noffice: Seoul\nsources:\n- files/2024/01/2024-01-03-team-roster-data-platform-0008.md\n- files/2024/03/2024-03-23-hr-announcement-data-platform-0287.md\n",
+    "tokens": 140
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"office\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "office",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'office':\n1. files/2024/01/2024-01-02-directory-denver-0005.md | 2024-01-02 | Office directory: Denver | Office: Denver",
+    "tokens": 60
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-02-directory-denver-0005.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-02-directory-denver-0005.md"
+    },
+    "error": null,
+    "observation": "# Office directory: Denver\nDate: 2024-01-02\nType: directory\n\nOffice: Denver\nOffice head: Hugo Chen\n\nTeams based in Denver:\n- Marketing Tech (lead: Ravi Juarez)\n- Infrastructure (lead: Aisha Rossi)\n- Developer Tools (lead: Hugo Chen)\nAccess requests are being handled by IT.\nPlease make them feel welcome.\nManagers have been briefed on the change.\nReach out to People Operations with any questions.\nThis announcement is shared with the whole company.\nUpdated org charts will follow in the internal directory.\nOnboarding materials are available on the intranet.\nThank you for your continued support during these changes.\nPlease keep customer details out of public channels.\nA short survey about tooling will go out later this month.\nOffice hours for questions continue on Thursday afternoons.\nA recording of the last review is available for anyone who missed it.\nComments on the draft process document are still welcome.\nAny travel requests should go through the usual approval flow.\n",
+    "tokens": 208
+   },
+   {
+    "assistant": "The Data Platform team is based in Denver.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Data Platform team is based in Denver.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Data Platform team is based in Denver."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   27,
+   26,
+   48,
+   10,
+   27
+  ]
+ },
+ {
+  "id": "company_a-eval-0275",
+  "question": "What is Maria Popescu's current job title?",
+  "gold": "Engineering Manager",
+  "qtype": "stale",
+  "answer": "The current job title of Maria Popescu is Engineering Manager.",
+  "correct": true,
+  "reward": 1.0687,
+  "ended": "answer",
+  "tokens_read": 626,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Maria Popescu\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Maria Popescu"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Maria Popescu':\n1. notes/people/maria-popescu | Maria Popescu | as_of 2024-09-30 | team: Payments\n2. notes/index/people | Index: people | as_of 2024-09-30 | - Maria Popescu: notes/people/maria-popescu\n3. notes/people/yuki-popescu | Yuki Popescu | as_of 2024-09-30 | team: Design Systems\n4. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Maria Popescu\n5. notes/teams/design-systems | Design Systems team | as_of 2024-09-30 | - Yuki Popescu",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/maria-popescu\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/maria-popescu"
+    },
+    "error": null,
+    "observation": "# Maria Popescu\nnote_id: notes/people/maria-popescu\ntype: person\nas_of: 2024-09-30\nteam: Payments\nrole: Senior Data Analyst\nmanager: James Abbasi\nstart_date: 2023-07-22\noffice: Seoul\nsources:\n- files/2024/01/2024-01-03-team-roster-payments-0020.md\n- files/2024/05/2024-05-07-hr-announcement-maria-popescu-0301.md\n",
+    "tokens": 143
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Maria Popescu\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Maria Popescu",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Maria Popescu':\n1. files/2025/12/2025-12-17-team-roster-billing-0679.md | 2025-12-17 | Year-end roster: Billing | Lead: Maria Popescu",
+    "tokens": 69
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-17-team-roster-billing-0679.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-17-team-roster-billing-0679.md"
+    },
+    "error": null,
+    "observation": "# Year-end roster: Billing\nDate: 2025-12-17\nType: team roster\n\nTeam: Billing (Seoul office)\nLead: Maria Popescu\n\nMembers (name | role | manager):\n- Victor Ivanova | Senior Engineering Manager | Maria Popescu\n- Maria Popescu | Engineering Manager | James Castillo\n- Ravi Dalton | Software Engineer | Maria Popescu\n- Lucas Yamada | Lead Data Analyst | Maria Popescu\n- Arjun Esposito | Senior Product Designer | Maria Popescu\n- Hana Osei | Lead Data Analyst | Maria Popescu\n- Nadia Toivonen | Senior Data Analyst | Maria Popescu\n- Mateo Eriksen | Senior Product Designer | Maria Popescu\n\nProjects run by the team:\n- Project Cedar: completed\n- Project Comet: planning\n- Project Aspen: completed\n\nThis announcement is shared with the whole company.\n",
+    "tokens": 198
+   },
+   {
+    "assistant": "The current job title of Maria Popescu is Engineering Manager.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current job title of Maria Popescu is Engineering Manager.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current job title of Maria Popescu is Engineering Manager."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   27,
+   29,
+   50,
+   14,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0238",
+  "question": "What is Ana Toivonen's current job title?",
+  "gold": "Engineering Manager",
+  "qtype": "stale",
+  "answer": "Ana Toivonen's current job title is Staff Software Engineer.",
+  "correct": false,
+  "reward": 0.0839,
+  "ended": "answer",
+  "tokens_read": 322,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Ana Toivonen\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Ana Toivonen"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Ana Toivonen':\n1. notes/people/ana-toivonen | Ana Toivonen | as_of 2024-09-30 | team: Mobile Apps\n2. notes/index/people | Index: people | as_of 2024-09-30 | - Ana Toivonen: notes/people/ana-toivonen\n3. notes/teams/mobile-apps | Mobile Apps team | as_of 2024-09-30 | - Ana Toivonen\n4. notes/offices/toronto | Toronto office | as_of 2024-09-30 | - Ana Toivonen\n5. notes/people/ana-garcia | Ana Garcia | as_of 2024-09-30 | team: Analytics",
+    "tokens": 178
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/ana-toivonen\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/ana-toivonen"
+    },
+    "error": null,
+    "observation": "# Ana Toivonen\nnote_id: notes/people/ana-toivonen\ntype: person\nas_of: 2024-09-30\nteam: Mobile Apps\nrole: Staff Software Engineer\nmanager: Nora Ahmed\nstart_date: 2022-02-14\noffice: Toronto\nsources:\n- files/2024/01/2024-01-03-team-roster-mobile-apps-0019.md\n- files/2024/01/2024-01-31-hr-announcement-ana-toivonen-0267.md\n",
+    "tokens": 144
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Ana Toivonen's current job title is Staff Software Engineer.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Ana Toivonen's current job title is Staff Software Engineer."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   27,
+   31
+  ]
+ }
+]

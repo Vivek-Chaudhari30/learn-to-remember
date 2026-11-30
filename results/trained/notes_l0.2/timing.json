@@ -1,0 +1,52 @@
+[
+ {
+  "company": "company_a",
+  "condition": "v3",
+  "n_questions": 293,
+  "wall_seconds": 326.36050907499157,
+  "seconds_per_question": 1.1138583927474115,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "company": "company_b",
+  "condition": "v3",
+  "n_questions": 300,
+  "wall_seconds": 334.3611013130285,
+  "seconds_per_question": 1.1145370043767615,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "company": "company_a",
+  "condition": "v0",
+  "n_questions": 293,
+  "wall_seconds": 348.52439677203074,
+  "seconds_per_question": 1.1895030606553951,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "company": "company_a",
+  "condition": "v1",
+  "n_questions": 293,
+  "wall_seconds": 345.3851967189694,
+  "seconds_per_question": 1.1787890673002368,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "company": "company_a",
+  "condition": "v2",
+  "n_questions": 293,
+  "wall_seconds": 334.04967487906106,
+  "seconds_per_question": 1.1401012794507204,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ }
+]

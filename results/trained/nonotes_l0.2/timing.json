@@ -1,0 +1,12 @@
+[
+ {
+  "company": "company_a",
+  "condition": "no_notes",
+  "n_questions": 293,
+  "wall_seconds": 254.95580948807765,
+  "seconds_per_question": 0.8701563463756916,
+  "gen_batch": 16,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A6000"
+ }
+]

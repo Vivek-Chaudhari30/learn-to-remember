@@ -1,0 +1,80 @@
+[
+ {
+  "length": 2048,
+  "mode": "masked",
+  "status": "ok",
+  "seconds": 1.699,
+  "peak_gb": 5.64,
+  "peak_over_weights_gb": 2.696,
+  "batch": 2,
+  "gen_tokens": 600,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dtype": "bf16",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "length": 2048,
+  "mode": "chunked",
+  "status": "ok",
+  "seconds": 1.17,
+  "peak_gb": 5.658,
+  "peak_over_weights_gb": 2.696,
+  "batch": 2,
+  "gen_tokens": 600,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dtype": "bf16",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "length": 2048,
+  "mode": "full",
+  "status": "ok",
+  "seconds": 1.132,
+  "peak_gb": 12.585,
+  "peak_over_weights_gb": 9.623,
+  "batch": 2,
+  "gen_tokens": 600,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dtype": "bf16",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "length": 4096,
+  "mode": "masked",
+  "status": "ok",
+  "seconds": 2.092,
+  "peak_gb": 5.995,
+  "peak_over_weights_gb": 3.032,
+  "batch": 2,
+  "gen_tokens": 600,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dtype": "bf16",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "length": 4096,
+  "mode": "chunked",
+  "status": "ok",
+  "seconds": 2.336,
+  "peak_gb": 6.035,
+  "peak_over_weights_gb": 3.073,
+  "batch": 2,
+  "gen_tokens": 600,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dtype": "bf16",
+  "gpu": "NVIDIA RTX A6000"
+ },
+ {
+  "length": 4096,
+  "mode": "full",
+  "status": "ok",
+  "seconds": 2.261,
+  "peak_gb": 22.212,
+  "peak_over_weights_gb": 19.25,
+  "batch": 2,
+  "gen_tokens": 600,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "dtype": "bf16",
+  "gpu": "NVIDIA RTX A6000"
+ }
+]

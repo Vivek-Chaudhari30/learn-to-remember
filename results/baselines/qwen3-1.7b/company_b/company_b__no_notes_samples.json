@@ -1,0 +1,555 @@
+[
+ {
+  "id": "company_b-eval-0040",
+  "question": "Who is the current lead of the Design Systems team?",
+  "gold": "Ana Weber",
+  "qtype": "lookup",
+  "answer": "The current lead of the Design Systems team is Ana Weber.",
+  "correct": true,
+  "reward": 1.0719,
+  "ended": "answer",
+  "tokens_read": 562,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Design Systems team lead\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Design Systems team lead"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Design Systems team lead':\n1. files/2024/07/2024-07-24-hr-announcement-design-systems-0310.md | 2024-07-24 | New team lead: Design Systems | Effective today, Ana Weber takes over as lead of the Design Systems team.\n2. files/2024/01/2024-01-03-team-roster-design-systems-0020.md | 2024-01-03 | Team roster: Design Systems | Team: Design Systems\n3. files/2025/12/2025-12-17-team-roster-design-systems-0677.md | 2025-12-17 | Year-end roster: Design Systems | Team: Design Systems (Austin office)\n4. files/2025/12/2025-12-22-year-end-review-austin-0657.md | 2025-12-22 | Year-end headcount: Austin office | - Laura Yusuf (Design Systems)\n5. files/2025/12/2025-12-17-year-end-review-austin-0656.md | 2025-12-17 | Year-end portfolio review: Austin office | - Project Tundra (Design Systems): completed",
+    "tokens": 326
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/07/2024-07-24-hr-announcement-design-systems-0310.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/07/2024-07-24-hr-announcement-design-systems-0310.md"
+    },
+    "error": null,
+    "observation": "# New team lead: Design Systems\nDate: 2024-07-24\nType: hr announcement\n\nEffective today, Ana Weber takes over as lead of the Design Systems team.\nAna Weber moves into the role of Engineering Manager.\nAna Weber will report to Laura Eriksen.\nThe following people now report to Ana Weber:\n- Laura Yusuf\n- Victor Kruger\n- Leo Lopez\n- Samuel Kaur\n\nReach out to People Operations with any questions.\nThis announcement is shared with the whole company.\nThank you for your continued support during these changes.\nPlease make them feel welcome.\nUpdated org charts will follow in the internal directory.\nAccess requests are being handled by IT.\nManagers have been briefed on the change.\nOnboarding materials are available on the intranet.\nIf anything here looks wrong, reply directly and we will correct it.\nThis summary will also be linked from the weekly newsletter.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 201
+   },
+   {
+    "assistant": "The current lead of the Design Systems team is Ana Weber.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current lead of the Design Systems team is Ana Weber.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current lead of the Design Systems team is Ana Weber."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   52,
+   13,
+   30
+  ]
+ },
+ {
+  "id": "company_b-eval-0058",
+  "question": "When did Project North Puffin start?",
+  "gold": "2024-02-05",
+  "qtype": "lookup",
+  "answer": "The Project North Puffin started on 29 July 2025.",
+  "correct": false,
+  "reward": 0.07120000000000001,
+  "ended": "answer",
+  "tokens_read": 576,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project North Puffin\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project North Puffin"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project North Puffin':\n1. files/2025/07/2025-07-29-email-north-puffin-0450.md | 2025-07-29 | Update: Project North Puffin | Project North Puffin is now completed; it wrapped up on 29 Jul 2025.\n2. files/2024/12/2024-12-16-status-report-north-puffin-0165.md | 2024-12-16 | Status report: Project North Puffin | Project: Project North Puffin\n3. files/2024/11/2024-11-23-email-north-puffin-0355.md | 2024-11-23 | Update: Project North Puffin | Kofi Farouk is taking over as owner of Project North Puffin, replacing Mei Ramos.\n4. files/2025/03/2025-03-22-status-report-north-puffin-0166.md | 2025-03-22 | Status report: Project North Puffin | Project: Project North Puffin\n5. files/2024/01/2024-01-08-status-report-north-puffin-0162.md | 2024-01-08 | Status report: Project North Puffin | Project: Project North Puffin",
+    "tokens": 360
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/07/2025-07-29-email-north-puffin-0450.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/07/2025-07-29-email-north-puffin-0450.md"
+    },
+    "error": null,
+    "observation": "# Update: Project North Puffin\nDate: 2025-07-29\nType: email\nFrom: Kofi Farouk\n\nHi all,\n\nProject North Puffin is now completed; it wrapped up on 29 Jul 2025.\n\nApologies for the late notice on this one.\nPlease update any dashboards or trackers that reference this.\nFinance has been looped in and has the details.\nThe decision log has been updated accordingly.\nLet me know if you have any questions.\nI will share the updated plan in the usual channel.\nHappy to walk anyone through the reasoning in more detail.\nNo action is needed from most of you.\nThe standard reporting templates still apply.\nThanks to everyone who contributed to the review this week.\nPlease flag any concerns before the end of the week.\nWe will revisit this at the next quarterly planning session.\n",
+    "tokens": 181
+   },
+   {
+    "assistant": "The Project North Puffin started on 29 July 2025.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Project North Puffin started on 29 July 2025.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Project North Puffin started on 29 July 2025."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   24,
+   51,
+   19,
+   36
+  ]
+ },
+ {
+  "id": "company_b-eval-0104",
+  "question": "What is the job title of Mei Olsen's manager?",
+  "gold": "Engineering Manager",
+  "qtype": "multihop",
+  "answer": "The job title of Mei Olsen's manager is Engineering Manager.",
+  "correct": true,
+  "reward": 1.0717,
+  "ended": "answer",
+  "tokens_read": 566,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Mei Olsen's manager\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Mei Olsen's manager"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Mei Olsen's manager':\n1. files/2025/12/2025-12-19-team-roster-partnerships-0672.md | 2025-12-19 | Year-end roster: Partnerships | - Mei Olsen | Lead Data Analyst | Mei Costa\n2. files/2024/01/2024-01-03-team-roster-billing-0011.md | 2024-01-03 | Team roster: Billing | Mei Olsen mentioned that Project Condor will present at the next all-hands.\n3. files/2025/11/2025-11-19-hr-announcement-partnerships-0524.md | 2025-11-19 | New team lead: Partnerships | Mei Costa moves into the role of Engineering Manager.\n4. files/2024/01/2024-01-03-team-roster-growth-0009.md | 2024-01-03 | Team roster: Growth | - Mei Olsen | Lead Data Analyst | Austin | Mar 30, 2022 | Laura Eriksen\n5. files/2024/01/2024-01-23-status-report-nebula-0101.md | 2024-01-23 | Status report: Project Nebula | From: Mei Olsen",
+    "tokens": 343
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-19-team-roster-partnerships-0672.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-19-team-roster-partnerships-0672.md"
+    },
+    "error": null,
+    "observation": "# Year-end roster: Partnerships\nDate: 2025-12-19\nType: team roster\n\nTeam: Partnerships (Austin office)\nLead: Mei Costa\n\nMembers (name | role | manager):\n- Carlos Zeller | Director of Engineering | Mei Costa\n- Chloe Nolan | Senior Data Analyst | Mei Costa\n- Mei Olsen | Lead Data Analyst | Mei Costa\n- Mei Costa | Engineering Manager | Laura Eriksen\n- Lina Young | Senior Product Designer | Mei Costa\n\nProjects run by the team:\n- Project North Puffin: completed\n- Project Hazel: active\n\nAccess requests are being handled by IT.\nThank you for your continued support during these changes.\nReach out to People Operations with any questions.\nManagers have been briefed on the change.\nPlease make them feel welcome.\nThis announcement is shared with the whole company.\nUpdated org charts will follow in the internal directory.\n",
+    "tokens": 188
+   },
+   {
+    "assistant": "The job title of Mei Olsen's manager is Engineering Manager.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The job title of Mei Olsen's manager is Engineering Manager.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The job title of Mei Olsen's manager is Engineering Manager."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   24,
+   51,
+   13,
+   30
+  ]
+ },
+ {
+  "id": "company_b-eval-0062",
+  "question": "What role does the person Nora Ali reports to hold?",
+  "gold": "Engineering Manager",
+  "qtype": "multihop",
+  "answer": "Nora Ali holds the role of Data Platform.",
+  "correct": false,
+  "reward": 0.0688,
+  "ended": "answer",
+  "tokens_read": 624,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Nora Ali reports to\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Nora Ali reports to"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Nora Ali reports to':\n1. files/2024/06/2024-06-21-hr-announcement-nora-ali-0302.md | 2024-06-21 | Promotion: Nora Ali | Please join us in congratulating Nora Ali, who has been promoted to Principal Engineer.\n2. files/2025/12/2025-12-20-year-end-review-boston-0653.md | 2025-12-20 | Year-end headcount: Boston office | - Nora Ali (Data Platform)\n3. files/2025/10/2025-10-28-email-oakmont-media-0502.md | 2025-10-28 | Account handover: Oakmont Media | Ana Yusuf is taking over as account manager for Oakmont Media from Nora Ali.\n4. files/2024/12/2024-12-04-meeting-notes-boston-0598.md | 2024-12-04 | Weekly portfolio sync: Boston office | Attendees: Nora Ali, Diego Ueda, Asha Marsh, Samuel Xu\n5. files/2025/12/2025-12-23-team-roster-data-platform-0676.md | 2025-12-23 | Year-end roster: Data Platform | - Nora Ali | Principal Engineer | Grace Usman",
+    "tokens": 348
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-20-year-end-review-boston-0653.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-20-year-end-review-boston-0653.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Boston office\nDate: 2025-12-20\nType: year end review\n\nOffice head: Mateo Valdez\nEveryone based in the Boston office at year end:\n- Mateo Valdez (Platform Reliability)\n- Samuel Xu (Identity)\n- Grace Usman (Data Platform)\n- James Carvalho (Data Platform)\n- Jonas Rahman (Data Platform)\n- Aisha Moreau (Data Platform)\n- Nora Andersen (Platform Reliability)\n- Mateo Petrov (Data Platform)\n- Zara Suzuki (Identity)\n- Mei Yusuf (Data Platform)\n- Samuel Wright (Platform Reliability)\n- Leo Molina (Identity)\n- Nora Ali (Data Platform)\n- Diego Juarez (Platform Reliability)\n- Felix Vidal (Data Platform)\n- Diego Ueda (Identity)\n- Laura Torres (Identity)\n- Maria Larsen (Platform Reliability)\n- Lina Brennan (Data Platform)\n- Leo Novak (Data Platform)\n- Carlos Park (Identity)\n- Lucas Pereira (Data Platform)\n- James Svoboda (Platform Reliability)\n\nThe team held its regular demo for interested stakeholders.\nDependencies with other teams are tracked in the shared board.\nOpen questions are listed in the project wiki.\nMetrics are reviewed weekly by the project leads.\nOverall delivery remains on the agreed scope.\n",
+    "tokens": 276
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Nora Ali holds the role of Data Platform.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Nora Ali holds the role of Data Platform."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   24,
+   50,
+   28
+  ]
+ },
+ {
+  "id": "company_b-eval-0149",
+  "question": "What is the current headcount of the Analytics team?",
+  "gold": "11",
+  "qtype": "aggregate",
+  "answer": "The current headcount of the Analytics team is 11.",
+  "correct": true,
+  "reward": 1.0699500000000002,
+  "ended": "answer",
+  "tokens_read": 601,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Analytics team headcount\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Analytics team headcount"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Analytics team headcount':\n1. files/2025/12/2025-12-21-year-end-review-osaka-0655.md | 2025-12-21 | Year-end headcount: Osaka office | - Felix Mwangi (Analytics)\n2. files/2025/12/2025-12-16-year-end-review-osaka-0654.md | 2025-12-16 | Year-end portfolio review: Osaka office | - Project Night Tundra (Analytics): planning\n3. files/2024/01/2024-01-03-team-roster-analytics-0008.md | 2024-01-03 | Team roster: Analytics | Team: Analytics\n4. files/2025/12/2025-12-23-year-end-review-berlin-0659.md | 2025-12-23 | Year-end headcount: Berlin office | The team held its regular demo for interested stakeholders.\n5. files/2025/12/2025-12-19-team-roster-analytics-0665.md | 2025-12-19 | Year-end roster: Analytics | Team: Analytics (Osaka office)",
+    "tokens": 315
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-21-year-end-review-osaka-0655.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-21-year-end-review-osaka-0655.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Osaka office\nDate: 2025-12-21\nType: year end review\n\nOffice head: Felix Mwangi\nEveryone based in the Osaka office at year end:\n- Felix Mwangi (Analytics)\n- Carlos Kuznetsov (Analytics)\n- Mei Novak (Analytics)\n- Laura Popescu (Analytics)\n- Grace Suzuki (Analytics)\n- Carlos Murphy (Analytics)\n- Omar Lambert (Analytics)\n- Hugo Ahmed (Analytics)\n- Leila Fontaine (Analytics)\n- Fatima Jensen (Analytics)\n- Tomas Nowak (Analytics)\n\nThe team held its regular demo for interested stakeholders.\nTesting coverage improved slightly over the last cycle.\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nVendor coordination is proceeding as planned.\nOpen questions are listed in the project wiki.\nDocumentation was refreshed for the current milestone.\nDependencies with other teams are tracked in the shared board.\nOverall delivery remains on the agreed scope.\nNo new security findings were raised this period.\nA recording of the last review is available for anyone who missed it.\nThe support rotation for next month has been posted.\nWe will send a follow-up once the remaining questions are answered.\nHoliday schedules may affect response times over the coming weeks.\nThanks for keeping the trackers and tickets up to date.\nThis summary will also be linked from the weekly newsletter.\n",
+    "tokens": 286
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current headcount of the Analytics team is 11.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current headcount of the Analytics team is 11."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   50,
+   31
+  ]
+ },
+ {
+  "id": "company_b-eval-0159",
+  "question": "What is the current headcount of the Search team?",
+  "gold": "10",
+  "qtype": "aggregate",
+  "answer": "The current headcount of the Search team is 25.",
+  "correct": false,
+  "reward": 0.06855,
+  "ended": "answer",
+  "tokens_read": 629,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Search team headcount\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Search team headcount"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Search team headcount':\n1. files/2025/12/2025-12-24-year-end-review-prague-0661.md | 2025-12-24 | Year-end headcount: Prague office | - Aisha Nguyen (Search)\n2. files/2025/12/2025-12-19-year-end-review-prague-0660.md | 2025-12-19 | Year-end portfolio review: Prague office | - Project Vega (Search): completed\n3. files/2025/12/2025-12-23-year-end-review-berlin-0659.md | 2025-12-23 | Year-end headcount: Berlin office | The team held its regular demo for interested stakeholders.\n4. files/2025/12/2025-12-18-team-roster-search-0671.md | 2025-12-18 | Year-end roster: Search | Team: Search (Prague office)\n5. files/2024/01/2024-01-03-team-roster-search-0014.md | 2024-01-03 | Team roster: Search | Team: Search",
+    "tokens": 311
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-24-year-end-review-prague-0661.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-24-year-end-review-prague-0661.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Prague office\nDate: 2025-12-24\nType: year end review\n\nOffice head: Elena Schmidt\nEveryone based in the Prague office at year end:\n- Elena Schmidt (Billing)\n- Aisha Nguyen (Search)\n- Tomas Moreau (Billing)\n- Tomas Iyer (Search)\n- Carlos Steiner (Billing)\n- Carlos Wright (Search)\n- David Brennan (Billing)\n- Leo Lopez (Billing)\n- Wei Vidal (Search)\n- Mei Carvalho (Billing)\n- James Ueda (Search)\n- Samuel Kowalski (Billing)\n- Wei Carvalho (Billing)\n- Aisha Akhtar (Search)\n- Ravi Larsen (Search)\n- Lina Ibrahim (Search)\n- Iris Kaur (Search)\n- Iris Moreau (Search)\n- Asha Rossi (Billing)\n- Nora Ramos (Billing)\n\nNo new security findings were raised this period.\nOpen questions are listed in the project wiki.\nMetrics are reviewed weekly by the project leads.\nDependencies with other teams are tracked in the shared board.\nJames Cohen and Ana Tanaka are pairing on documentation this week.\nStakeholder communication continues on the usual cadence.\nDocumentation was refreshed for the current milestone.\nOverall delivery remains on the agreed scope.\nTesting coverage improved slightly over the last cycle.\nThe team held its regular demo for interested stakeholders.\n",
+    "tokens": 283
+   },
+   {
+    "assistant": "The current headcount of the Search team is 25.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current headcount of the Search team is 25.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current headcount of the Search team is 25."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   50,
+   14,
+   31
+  ]
+ },
+ {
+  "id": "company_b-eval-0231",
+  "question": "What is James Svoboda's start date?",
+  "gold": "2025-11-03",
+  "qtype": "gap",
+  "answer": "The start date of James Svoboda is 3 November 2025.",
+  "correct": true,
+  "reward": 1.068,
+  "ended": "answer",
+  "tokens_read": 640,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"James Svoboda\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "James Svoboda"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'James Svoboda':\n1. files/2025/10/2025-10-20-hr-announcement-james-svoboda-0492.md | 2025-10-20 | Welcome: James Svoboda | Please welcome James Svoboda, who joins the Platform Reliability team in Boston as Software Engineer.\n2. files/2025/12/2025-12-20-year-end-review-boston-0653.md | 2025-12-20 | Year-end headcount: Boston office | - James Svoboda (Platform Reliability)\n3. files/2025/12/2025-12-18-team-roster-platform-reliability-0664.md | 2025-12-18 | Year-end roster: Platform Reliability | - James Svoboda | Software Engineer | Mateo Valdez\n4. files/2025/11/2025-11-22-meeting-notes-boston-0641.md | 2025-11-22 | Weekly portfolio sync: Boston office | Attendees: Leo Novak, Zara Suzuki, James Svoboda, Aisha Moreau\n5. files/2025/12/2025-12-20-team-roster-mobile-apps-0673.md | 2025-12-20 | Year-end roster: Mobile Apps | Lead: James Cohen",
+    "tokens": 355
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/10/2025-10-20-hr-announcement-james-svoboda-0492.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/10/2025-10-20-hr-announcement-james-svoboda-0492.md"
+    },
+    "error": null,
+    "observation": "# Welcome: James Svoboda\nDate: 2025-10-20\nType: hr announcement\n\nPlease welcome James Svoboda, who joins the Platform Reliability team in Boston as Software Engineer.\nTheir first day is 3 Nov 2025, and they will report to Mateo Valdez.\n\nThanks to Ana Yusuf for help with the Project Mesa review.\nPlease make them feel welcome.\nUpdated org charts will follow in the internal directory.\nAccess requests are being handled by IT.\nOnboarding materials are available on the intranet.\nReach out to People Operations with any questions.\nThank you for your continued support during these changes.\nThis announcement is shared with the whole company.\nManagers have been briefed on the change.\nWe are trying to keep these updates short and easy to scan.\nThe support rotation for next month has been posted.\nA recording of the last review is available for anyone who missed it.\nA short survey about tooling will go out later this month.\nAny travel requests should go through the usual approval flow.\nThis summary will also be linked from the weekly newsletter.\nAs always, the shared calendar has the latest meeting times.\nThanks for keeping the trackers and tickets up to date.\n",
+    "tokens": 250
+   },
+   {
+    "assistant": "The start date of James Svoboda is 3 November 2025.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The start date of James Svoboda is 3 November 2025.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The start date of James Svoboda is 3 November 2025."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   55,
+   19,
+   36
+  ]
+ },
+ {
+  "id": "company_b-eval-0209",
+  "question": "In which office does Mateo Kowalski work?",
+  "gold": "Singapore",
+  "qtype": "gap",
+  "answer": "Mateo Kowalski works in the Berlin office.",
+  "correct": false,
+  "reward": 0.0683,
+  "ended": "answer",
+  "tokens_read": 634,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Mateo Kowalski\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Mateo Kowalski"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Mateo Kowalski':\n1. files/2025/12/2025-12-21-team-roster-developer-tools-0667.md | 2025-12-21 | Year-end roster: Developer Tools | - Mateo Bauer | Senior Software Engineer | Aisha Kowalski\n2. files/2025/12/2025-12-02-hr-announcement-mateo-kowalski-0540.md | 2025-12-02 | Welcome: Mateo Kowalski | Please welcome Mateo Kowalski, who joins the Mobile Apps team in Singapore as Group Product Manager.\n3. files/2025/12/2025-12-20-team-roster-mobile-apps-0673.md | 2025-12-20 | Year-end roster: Mobile Apps | - Mateo Kowalski | Group Product Manager | James Cohen\n4. files/2025/10/2025-10-26-hr-announcement-mateo-bauer-0499.md | 2025-10-26 | Team change: Mateo Bauer | Mateo Bauer is moving from the Mobile Apps team to the Developer Tools team, based in the Berlin office, and will report to Aisha Kowalski.\n5. files/2025/12/2025-12-23-year-end-review-berlin-0659.md | 2025-12-23 | Year-end headcount: Berlin office | Office head: Aisha Kowalski",
+    "tokens": 389
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-23-year-end-review-berlin-0659.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-23-year-end-review-berlin-0659.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Berlin office\nDate: 2025-12-23\nType: year end review\n\nOffice head: Aisha Kowalski\nEveryone based in the Berlin office at year end:\n- Aisha Kowalski (Developer Tools)\n- Leo Yusuf (Developer Tools)\n- Tomas Young (Developer Tools)\n- Yuki Moreau (Developer Tools)\n- Victor Fontaine (Developer Tools)\n- Kofi Farouk (Developer Tools)\n- Grace Pinto (Developer Tools)\n- Mateo Bauer (Developer Tools)\n- Victor Ishikawa (Developer Tools)\n- Iris Lucero (Developer Tools)\n\nStakeholder communication continues on the usual cadence.\nDocumentation was refreshed for the current milestone.\nMetrics are reviewed weekly by the project leads.\nThe team held its regular demo for interested stakeholders.\nOverall delivery remains on the agreed scope.\nNo new security findings were raised this period.\nTesting coverage improved slightly over the last cycle.\nDependencies with other teams are tracked in the shared board.\n",
+    "tokens": 210
+   },
+   {
+    "assistant": "The answer is: Mateo Kowalski works in the Berlin office.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Mateo Kowalski works in the Berlin office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Mateo Kowalski works in the Berlin office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   25,
+   51,
+   17,
+   30
+  ]
+ },
+ {
+  "id": "company_b-eval-0298",
+  "question": "What state is Project Swift in right now?",
+  "gold": "completed",
+  "qtype": "stale",
+  "answer": "Project Swift is now completed.",
+  "correct": true,
+  "reward": 1.0727,
+  "ended": "answer",
+  "tokens_read": 546,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Swift\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Swift"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Swift':\n1. files/2025/11/2025-11-21-email-swift-0525.md | 2025-11-21 | Update: Project Swift | Project Swift is now completed; it wrapped up on Nov 21, 2025.\n2. files/2025/01/2025-01-16-email-swift-0377.md | 2025-01-16 | Update: Project Swift | The owner of Project Swift changes from Tomas Young to Victor Fontaine.\n3. files/2024/08/2024-08-23-status-report-swift-0072.md | 2024-08-23 | Status report: Project Swift | Project: Project Swift\n4. files/2024/02/2024-02-22-email-swift-0253.md | 2024-02-22 | Update: Project Swift | Project Swift status changed to on hold.\n5. files/2025/11/2025-11-16-email-swift-0520.md | 2025-11-16 | Update: Project Swift | Project Swift: budget changed from 1,990,000 USD to $2,770,000 after the finance review.",
+    "tokens": 337
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/11/2025-11-21-email-swift-0525.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/11/2025-11-21-email-swift-0525.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Swift\nDate: 2025-11-21\nType: email\nFrom: Victor Fontaine\n\nHi all,\n\nProject Swift is now completed; it wrapped up on Nov 21, 2025.\n\nThe standard reporting templates still apply.\nThe decision log has been updated accordingly.\nWe will revisit this at the next quarterly planning session.\nHappy to walk anyone through the reasoning in more detail.\nApologies for the late notice on this one.\nFinance has been looped in and has the details.\nPlease update any dashboards or trackers that reference this.\nThanks to everyone who contributed to the review this week.\nI will share the updated plan in the usual channel.\nLet me know if you have any questions.\nNo action is needed from most of you.\nPlease flag any concerns before the end of the week.\n",
+    "tokens": 174
+   },
+   {
+    "assistant": "The final answer is: Project Swift is now completed.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Swift is now completed.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Swift is now completed."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   21,
+   48,
+   12,
+   24
+  ]
+ },
+ {
+  "id": "company_b-eval-0290",
+  "question": "By what date is Project Alder scheduled to be done?",
+  "gold": "2025-12-09",
+  "qtype": "stale",
+  "answer": "The Project Alder is scheduled to be completed by 2025-12-02.",
+  "correct": false,
+  "reward": 0.06925,
+  "ended": "answer",
+  "tokens_read": 615,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Alder\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Alder",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Alder':\n1. files/2025/06/2025-06-15-status-report-black-alder-0199.md | 2025-06-15 | Status report: Project Black Alder | Project: Project Black Alder\n2. files/2025/10/2025-10-31-email-black-alder-0504.md | 2025-10-31 | Update: Project Black Alder | Project Black Alder: budget changed from $1.11M to $1.28 million after the finance review.\n3. files/2025/12/2025-12-02-email-alder-0539.md | 2025-12-02 | Update: Project Alder | Finance approved a new budget of 2,050,000 USD for Project Alder (previously 1,490,000 USD).\n4. files/2024/08/2024-08-21-email-black-alder-0320.md | 2024-08-21 | Update: Project Black Alder | Finance approved a new budget of 1,710,000 USD for Project Black Alder (previously $1.41M).\n5. files/2024/07/2024-07-07-status-report-black-alder-0196.md | 2024-07-07 | Status report: Project Black Alder | Project: Project Black Alder",
+    "tokens": 379
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-02-email-alder-0539.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-02-email-alder-0539.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Alder\nDate: 2025-12-02\nType: email\nFrom: Felix Horvat\n\nHi all,\n\nFinance approved a new budget of 2,050,000 USD for Project Alder (previously 1,490,000 USD).\n\nNo action is needed from most of you.\nLet me know if you have any questions.\nThanks to everyone who contributed to the review this week.\nPlease update any dashboards or trackers that reference this.\nWe will revisit this at the next quarterly planning session.\nHappy to walk anyone through the reasoning in more detail.\nFinance has been looped in and has the details.\nPlease flag any concerns before the end of the week.\nApologies for the late notice on this one.\nThe decision log has been updated accordingly.\nThe standard reporting templates still apply.\nI will share the updated plan in the usual channel.\nAny travel requests should go through the usual approval flow.\n",
+    "tokens": 201
+   },
+   {
+    "assistant": "The Project Alder is scheduled to be completed by 2025-12-02.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Project Alder is scheduled to be completed by 2025-12-02.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Project Alder is scheduled to be completed by 2025-12-02."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   48,
+   23,
+   40
+  ]
+ }
+]

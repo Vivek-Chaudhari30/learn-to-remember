@@ -1,0 +1,3037 @@
+{
+ "meta": {
+  "adapter": null,
+  "company": "company_a",
+  "condition": "v3",
+  "date": "2026-11-25 17:25:15",
+  "device": "cuda:0",
+  "dtype": "torch.bfloat16",
+  "dtype_arg": "bf16",
+  "env": {
+   "cost_budget": 4000,
+   "cost_lambda": 0.2,
+   "max_context_tokens": 4096,
+   "max_gen_tokens": 256,
+   "max_output_tokens": 400,
+   "max_turns": 6
+  },
+  "episodes_per_rollout": 64,
+  "gen_batch": 16,
+  "git_commit": "8dfe018",
+  "gpu": "NVIDIA RTX A6000",
+  "greedy": true,
+  "host": "umibozu",
+  "limit": null,
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "n_questions": 50,
+  "python": "3.12.16",
+  "seconds_per_question": 0.45556237920070997,
+  "subset": "probe",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.24.1",
+  "wall_seconds": 22.7781189600355
+ },
+ "rows": [
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    4,
+    7,
+    7,
+    7,
+    7
+   ],
+   "gold": "Stonebridge Retail",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0002",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.009600000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    52
+   ],
+   "tokens_read": 192,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1085,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    11,
+    17,
+    24,
+    24,
+    24
+   ],
+   "gold": "2024-02-25",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0016",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.00905,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    41
+   ],
+   "tokens_read": 181,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1133,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    5,
+    8,
+    8,
+    8,
+    8
+   ],
+   "gold": "Sequoia",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0024",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.00965,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    53
+   ],
+   "tokens_read": 193,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1092,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    11,
+    14,
+    14,
+    14,
+    14
+   ],
+   "gold": "2024-11-12",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0025",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.009600000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    52
+   ],
+   "tokens_read": 192,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1122,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "gold": "$1,100,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0026",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.009550000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    51
+   ],
+   "tokens_read": 191,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1153,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    29,
+    11,
+    22,
+    22,
+    22,
+    22
+   ],
+   "gold": "2024-08-22",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0031",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.0092,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    44
+   ],
+   "tokens_read": 184,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1140,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    18,
+    23,
+    23,
+    23,
+    23,
+    23
+   ],
+   "gold": "Design Systems",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0032",
+   "n_calls_total": 6,
+   "n_lookups": 0,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.008749999999999999,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [],
+   "tokens_read": 175,
+   "tools": [
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1133,
+   "used_files": false,
+   "used_notes": false,
+   "valid_answer": false,
+   "valid_calls": 0,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "gold": "Aisha Rossi",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0048",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.00905,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    41
+   ],
+   "tokens_read": 181,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1056,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    30,
+    11,
+    29,
+    29,
+    29,
+    29
+   ],
+   "gold": "$2,430,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0054",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.00965,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    53
+   ],
+   "tokens_read": 193,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1178,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    11,
+    17,
+    17,
+    17,
+    17
+   ],
+   "gold": "2024-09-16",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0056",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "lookup",
+   "repeated_calls": 0,
+   "reward": -0.0091,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    42
+   ],
+   "tokens_read": 182,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1118,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    4,
+    7,
+    6,
+    14,
+    6
+   ],
+   "gold": "Daniel Kim",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0068",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.009600000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    52
+   ],
+   "tokens_read": 192,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1095,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    61,
+    58,
+    54,
+    9,
+    12,
+    12
+   ],
+   "gold": "Seoul",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0073",
+   "n_calls_total": 6,
+   "n_lookups": 3,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.0092,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    40,
+    39,
+    35
+   ],
+   "tokens_read": 184,
+   "tools": [
+    "search_notes",
+    "search_notes",
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1221,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 3,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    6,
+    12,
+    12,
+    12,
+    12
+   ],
+   "gold": "Aisha Rossi",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0079",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.0091,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    42
+   ],
+   "tokens_read": 182,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1094,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    5,
+    7,
+    7,
+    7,
+    7
+   ],
+   "gold": "Nadia Xu",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0082",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.009550000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    51
+   ],
+   "tokens_read": 191,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1090,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    17,
+    17,
+    17,
+    17,
+    17,
+    17
+   ],
+   "gold": "Engineering Manager",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0090",
+   "n_calls_total": 6,
+   "n_lookups": 0,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.008749999999999999,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [],
+   "tokens_read": 175,
+   "tools": [
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1106,
+   "used_files": false,
+   "used_notes": false,
+   "valid_answer": false,
+   "valid_calls": 0,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "gold": "Aisha Rossi",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0092",
+   "n_calls_total": 6,
+   "n_lookups": 0,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.008749999999999999,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [],
+   "tokens_read": 175,
+   "tools": [
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1087,
+   "used_files": false,
+   "used_notes": false,
+   "valid_answer": false,
+   "valid_calls": 0,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    31,
+    3,
+    6,
+    6,
+    6,
+    6
+   ],
+   "gold": "Engineering Manager",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0097",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.00935,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    47
+   ],
+   "tokens_read": 187,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1076,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    5,
+    7,
+    4,
+    4,
+    4
+   ],
+   "gold": "Iris Svoboda",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0110",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.009550000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    51
+   ],
+   "tokens_read": 191,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1078,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    27,
+    5,
+    8,
+    8,
+    8,
+    8
+   ],
+   "gold": "Grace Adeyemi",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0113",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.00895,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    39
+   ],
+   "tokens_read": 179,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1070,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    3,
+    12,
+    12,
+    12,
+    12
+   ],
+   "gold": "Engineering Manager",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0118",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "multihop",
+   "repeated_calls": 0,
+   "reward": -0.009,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    40
+   ],
+   "tokens_read": 180,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1087,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    31,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "gold": "1",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0126",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.023100000000000002,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    322
+   ],
+   "tokens_read": 462,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1333,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    29,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "gold": "8",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0128",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.00895,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    39
+   ],
+   "tokens_read": 179,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1106,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    2,
+    5,
+    5,
+    5,
+    5
+   ],
+   "gold": "1",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0129",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.009,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    40
+   ],
+   "tokens_read": 180,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1057,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "gold": "1",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0136",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.023400000000000004,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    328
+   ],
+   "tokens_read": 468,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1340,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    27,
+    2,
+    10,
+    10,
+    10,
+    10
+   ],
+   "gold": "3",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0138",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.0092,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    44
+   ],
+   "tokens_read": 184,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1079,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    29,
+    3,
+    9,
+    9,
+    9,
+    9
+   ],
+   "gold": "1",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0154",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.024800000000000003,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    356
+   ],
+   "tokens_read": 496,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1394,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    2,
+    5,
+    5,
+    5,
+    5
+   ],
+   "gold": "2",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0158",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.00925,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    45
+   ],
+   "tokens_read": 185,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1062,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    30,
+    15,
+    32,
+    32,
+    32,
+    32
+   ],
+   "gold": "9",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0159",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.0091,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    42
+   ],
+   "tokens_read": 182,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1184,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    30,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "gold": "4",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0165",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.02305,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    321
+   ],
+   "tokens_read": 461,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1328,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    30,
+    15,
+    32,
+    32,
+    32,
+    32
+   ],
+   "gold": "7",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0168",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "aggregate",
+   "repeated_calls": 0,
+   "reward": -0.00915,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    43
+   ],
+   "tokens_read": 183,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1185,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    11,
+    4,
+    4,
+    4,
+    4
+   ],
+   "gold": "2022-06-29",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0177",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.009500000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    50
+   ],
+   "tokens_read": 190,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1080,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    29,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "gold": "Diego Weber",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0179",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.00915,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    43
+   ],
+   "tokens_read": 183,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1053,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "gold": "Seoul",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0192",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.009,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    40
+   ],
+   "tokens_read": 180,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1104,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    6,
+    8,
+    5,
+    5,
+    5
+   ],
+   "gold": "Jasper",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0194",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.00965,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    53
+   ],
+   "tokens_read": 193,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1084,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    13,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "gold": "Riverbend Pharma",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0203",
+   "n_calls_total": 6,
+   "n_lookups": 0,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.008749999999999999,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [],
+   "tokens_read": 175,
+   "tools": [
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1062,
+   "used_files": false,
+   "used_notes": false,
+   "valid_answer": false,
+   "valid_calls": 0,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    27,
+    7,
+    10,
+    6,
+    10,
+    6
+   ],
+   "gold": "Logistics",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0208",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.009300000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    46
+   ],
+   "tokens_read": 186,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1077,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    4,
+    10,
+    11,
+    11,
+    11
+   ],
+   "gold": "Oslo",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0216",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.009,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    40
+   ],
+   "tokens_read": 180,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1080,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    3,
+    6,
+    6,
+    6,
+    6
+   ],
+   "gold": "Customer Success",
+   "heldout": true,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0219",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.009,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    40
+   ],
+   "tokens_read": 180,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1062,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    29,
+    4,
+    7,
+    7,
+    7,
+    7
+   ],
+   "gold": "Ana Toivonen",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0227",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.00905,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    41
+   ],
+   "tokens_read": 181,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1070,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    23,
+    23,
+    23,
+    23,
+    23
+   ],
+   "gold": "$280,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0231",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "gap",
+   "repeated_calls": 0,
+   "reward": -0.00965,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    53
+   ],
+   "tokens_read": 193,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1170,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    28,
+    28,
+    28,
+    28,
+    28
+   ],
+   "gold": "$360,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0246",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.009600000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    52
+   ],
+   "tokens_read": 192,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1195,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "gold": "Lucas Silva",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0253",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.009,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    40
+   ],
+   "tokens_read": 180,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1057,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    13,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "gold": "Kofi Gallo",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0255",
+   "n_calls_total": 6,
+   "n_lookups": 0,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.008749999999999999,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [],
+   "tokens_read": 175,
+   "tools": [
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1028,
+   "used_files": false,
+   "used_notes": false,
+   "valid_answer": false,
+   "valid_calls": 0,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    3,
+    9,
+    9,
+    9,
+    9
+   ],
+   "gold": "Security",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0260",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.00905,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    41
+   ],
+   "tokens_read": 181,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1074,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    30,
+    11,
+    29,
+    29,
+    29,
+    29
+   ],
+   "gold": "$3,780,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0261",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.009550000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    51
+   ],
+   "tokens_read": 191,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1176,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    29,
+    4,
+    7,
+    7,
+    7,
+    7
+   ],
+   "gold": "Maria Mensah",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0263",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.0092,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    44
+   ],
+   "tokens_read": 184,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1075,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    28,
+    28,
+    28,
+    28,
+    28
+   ],
+   "gold": "$1,420,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0266",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.009550000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    51
+   ],
+   "tokens_read": 191,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1194,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    5,
+    11,
+    5,
+    11,
+    5
+   ],
+   "gold": "Group Product Manager",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0268",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.0091,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    42
+   ],
+   "tokens_read": 182,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1074,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    28,
+    40,
+    40,
+    40,
+    40,
+    40
+   ],
+   "gold": "completed",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0272",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.009,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    40
+   ],
+   "tokens_read": 180,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1235,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  },
+  {
+   "answer": null,
+   "condition": "v3",
+   "correct": false,
+   "ended": "turn_limit",
+   "gen_lens": [
+    32,
+    23,
+    23,
+    23,
+    23,
+    23
+   ],
+   "gold": "$3,400,000",
+   "heldout": false,
+   "hit_gen_cap": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "id": "company_a-eval-0273",
+   "n_calls_total": 6,
+   "n_lookups": 1,
+   "n_turns": 6,
+   "qtype": "stale",
+   "repeated_calls": 0,
+   "reward": -0.009600000000000001,
+   "seconds": 0.45454694407992063,
+   "tokens_per_lookup": [
+    52
+   ],
+   "tokens_read": 192,
+   "tools": [
+    "search_notes",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call",
+    "no_tool_call"
+   ],
+   "traj_tokens": 1169,
+   "used_files": false,
+   "used_notes": true,
+   "valid_answer": false,
+   "valid_calls": 1,
+   "zero_lookup_answer": false
+  }
+ ],
+ "summary": {
+  "by_qtype": {
+   "aggregate": {
+    "accuracy": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "ended": {
+     "turn_limit": 10
+    },
+    "fallback_rate": null,
+    "false_alarm_rate": null,
+    "gen_tokens_per_turn": {
+     "max": 32,
+     "mean": 13.416666666666666,
+     "median": 9.0
+    },
+    "lookups_per_q": {
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "value": 1.0
+    },
+    "max_traj_tokens": 1394,
+    "mean_reward": {
+     "ci95": [
+      -0.01946525,
+      -0.010525
+     ],
+     "value": -0.014900000000000002
+    },
+    "mean_tokens_read": {
+     "ci95": [
+      210.5,
+      389.305
+     ],
+     "value": 298.0
+    },
+    "mean_turns": {
+     "ci95": [
+      6.0,
+      6.0
+     ],
+     "value": 6.0
+    },
+    "median_tokens_per_lookup": {
+     "ci95": [
+      42.0,
+      324.5
+     ],
+     "value": 44.5
+    },
+    "n": 10,
+    "repeated_calls_per_q": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "seconds_per_question": 0.4545469440799207,
+    "turns_hit_gen_cap": 0.0,
+    "valid_call_rate": {
+     "ci95": [
+      0.16666666666666666,
+      0.16666666666666666
+     ],
+     "value": 0.16666666666666666
+    },
+    "zero_lookup_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    }
+   },
+   "gap": {
+    "accuracy": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "ended": {
+     "turn_limit": 10
+    },
+    "fallback_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "false_alarm_rate": null,
+    "gen_tokens_per_turn": {
+     "max": 32,
+     "mean": 12.15,
+     "median": 10.0
+    },
+    "lookups_per_q": {
+     "ci95": [
+      0.7,
+      1.0
+     ],
+     "value": 0.9
+    },
+    "max_traj_tokens": 1170,
+    "mean_reward": {
+     "ci95": [
+      -0.009389999999999999,
+      -0.00903
+     ],
+     "value": -0.009205000000000001
+    },
+    "mean_tokens_read": {
+     "ci95": [
+      180.6,
+      187.8
+     ],
+     "value": 184.1
+    },
+    "mean_turns": {
+     "ci95": [
+      6.0,
+      6.0
+     ],
+     "value": 6.0
+    },
+    "median_tokens_per_lookup": {
+     "ci95": [
+      40.0,
+      51.5
+     ],
+     "value": 43.0
+    },
+    "n": 10,
+    "repeated_calls_per_q": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "seconds_per_question": 0.4545469440799207,
+    "turns_hit_gen_cap": 0.0,
+    "valid_call_rate": {
+     "ci95": [
+      0.11666666666666667,
+      0.16666666666666666
+     ],
+     "value": 0.15
+    },
+    "zero_lookup_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    }
+   },
+   "lookup": {
+    "accuracy": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "ended": {
+     "turn_limit": 10
+    },
+    "fallback_rate": null,
+    "false_alarm_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "gen_tokens_per_turn": {
+     "max": 32,
+     "mean": 17.75,
+     "median": 19.0
+    },
+    "lookups_per_q": {
+     "ci95": [
+      0.7,
+      1.0
+     ],
+     "value": 0.9
+    },
+    "max_traj_tokens": 1178,
+    "mean_reward": {
+     "ci95": [
+      -0.009505000000000001,
+      -0.00913
+     ],
+     "value": -0.00932
+    },
+    "mean_tokens_read": {
+     "ci95": [
+      182.6,
+      190.1
+     ],
+     "value": 186.4
+    },
+    "mean_turns": {
+     "ci95": [
+      6.0,
+      6.0
+     ],
+     "value": 6.0
+    },
+    "median_tokens_per_lookup": {
+     "ci95": [
+      41.5,
+      53.0
+     ],
+     "value": 51.0
+    },
+    "n": 10,
+    "repeated_calls_per_q": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "seconds_per_question": 0.4545469440799207,
+    "turns_hit_gen_cap": 0.0,
+    "valid_call_rate": {
+     "ci95": [
+      0.11666666666666667,
+      0.16666666666666666
+     ],
+     "value": 0.15
+    },
+    "zero_lookup_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    }
+   },
+   "multihop": {
+    "accuracy": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "ended": {
+     "turn_limit": 10
+    },
+    "fallback_rate": null,
+    "false_alarm_rate": null,
+    "gen_tokens_per_turn": {
+     "max": 61,
+     "mean": 14.416666666666666,
+     "median": 12.0
+    },
+    "lookups_per_q": {
+     "ci95": [
+      0.6,
+      1.5
+     ],
+     "value": 1.0
+    },
+    "max_traj_tokens": 1221,
+    "mean_reward": {
+     "ci95": [
+      -0.00936,
+      -0.00899
+     ],
+     "value": -0.009179999999999999
+    },
+    "mean_tokens_read": {
+     "ci95": [
+      179.8,
+      187.2
+     ],
+     "value": 183.6
+    },
+    "mean_turns": {
+     "ci95": [
+      6.0,
+      6.0
+     ],
+     "value": 6.0
+    },
+    "median_tokens_per_lookup": {
+     "ci95": [
+      39.0,
+      51.0
+     ],
+     "value": 41.0
+    },
+    "n": 10,
+    "repeated_calls_per_q": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "seconds_per_question": 0.4545469440799207,
+    "turns_hit_gen_cap": 0.0,
+    "valid_call_rate": {
+     "ci95": [
+      0.1,
+      0.25
+     ],
+     "value": 0.16666666666666666
+    },
+    "zero_lookup_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    }
+   },
+   "stale": {
+    "accuracy": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "ended": {
+     "turn_limit": 10
+    },
+    "fallback_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "false_alarm_rate": null,
+    "gen_tokens_per_turn": {
+     "max": 40,
+     "mean": 19.166666666666668,
+     "median": 23.0
+    },
+    "lookups_per_q": {
+     "ci95": [
+      0.7,
+      1.0
+     ],
+     "value": 0.9
+    },
+    "max_traj_tokens": 1235,
+    "mean_reward": {
+     "ci95": [
+      -0.009425,
+      -0.009065
+     ],
+     "value": -0.00924
+    },
+    "mean_tokens_read": {
+     "ci95": [
+      181.3,
+      188.5
+     ],
+     "value": 184.8
+    },
+    "mean_turns": {
+     "ci95": [
+      6.0,
+      6.0
+     ],
+     "value": 6.0
+    },
+    "median_tokens_per_lookup": {
+     "ci95": [
+      40.5,
+      51.5
+     ],
+     "value": 44.0
+    },
+    "n": 10,
+    "repeated_calls_per_q": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    },
+    "seconds_per_question": 0.4545469440799207,
+    "turns_hit_gen_cap": 0.0,
+    "valid_call_rate": {
+     "ci95": [
+      0.11666666666666667,
+      0.16666666666666666
+     ],
+     "value": 0.15
+    },
+    "zero_lookup_rate": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "value": 0.0
+    }
+   }
+  },
+  "condition": "v3",
+  "overall": {
+   "accuracy": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "value": 0.0
+   },
+   "ended": {
+    "turn_limit": 50
+   },
+   "fallback_rate": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "value": 0.0
+   },
+   "false_alarm_rate": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "value": 0.0
+   },
+   "gen_tokens_per_turn": {
+    "max": 61,
+    "mean": 15.38,
+    "median": 12.0
+   },
+   "lookups_per_q": {
+    "ci95": [
+     0.82,
+     1.06
+    ],
+    "value": 0.94
+   },
+   "max_traj_tokens": 1394,
+   "mean_reward": {
+    "ci95": [
+     -0.011510025000000004,
+     -0.009468975000000001
+    ],
+    "value": -0.010369000000000001
+   },
+   "mean_tokens_read": {
+    "ci95": [
+     189.3795,
+     230.20049999999998
+    ],
+    "value": 207.38
+   },
+   "mean_turns": {
+    "ci95": [
+     6.0,
+     6.0
+    ],
+    "value": 6.0
+   },
+   "median_tokens_per_lookup": {
+    "ci95": [
+     42.0,
+     51.0
+    ],
+    "value": 44.0
+   },
+   "n": 50,
+   "repeated_calls_per_q": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "value": 0.0
+   },
+   "seconds_per_question": 0.45454694407992075,
+   "turns_hit_gen_cap": 0.0,
+   "valid_call_rate": {
+    "ci95": [
+     0.13666666666666666,
+     0.17666666666666667
+    ],
+    "value": 0.15666666666666668
+   },
+   "zero_lookup_rate": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "value": 0.0
+   }
+  }
+ }
+}

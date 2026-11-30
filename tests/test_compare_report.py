@@ -91,9 +91,10 @@ def test_report_fills_what_exists_and_says_not_run_otherwise(tmp_path):
     assert NOT_RUN in text.split("### RQ3")[1]                     # no drift runs
 
 
-def test_report_on_repo_with_no_results_is_all_not_run():
+def test_report_with_the_real_spec_and_no_results_is_all_not_run(tmp_path):
+    # The repo now holds the real results, so an empty folder stands in for "no results".
     from learn_to_remember.model_utils import load_config
     spec = load_config(os.path.join(ROOT, "configs", "report.yaml"))
-    text = build_report(spec, ROOT)
+    text = build_report(spec, str(tmp_path))
     assert "Model: not run." in text
     assert text.count(NOT_RUN) > 20

@@ -1,0 +1,669 @@
+[
+ {
+  "id": "company_a-eval-0044",
+  "question": "Which client is contract C-7011 with?",
+  "gold": "Ironwood Pharma",
+  "qtype": "lookup",
+  "answer": "The client for contract C-7011 is Ironwood Pharma.",
+  "correct": true,
+  "reward": 1.06485,
+  "ended": "answer",
+  "tokens_read": 703,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-7011\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-7011"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-7011':\n1. notes/contracts/c-7011 | C-7011 | as_of 2024-09-30 | client: Ironwood Pharma\n2. notes/index/contracts | Index: contracts | as_of 2024-09-30 | - C-7011: notes/contracts/c-7011\n3. notes/clients/ironwood-pharma | Ironwood Pharma | as_of 2024-09-30 | - C-7011\n4. notes/contracts/c-7720 | C-7720 | as_of 2024-09-30 | client: Stonebridge Retail\n5. notes/contracts/c-8036 | C-8036 | as_of 2024-09-30 | client: Riverbend Media",
+    "tokens": 211
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-7011\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-7011"
+    },
+    "error": null,
+    "observation": "# C-7011\nnote_id: notes/contracts/c-7011\ntype: contract\nas_of: 2024-09-30\nclient: Ironwood Pharma\nvalue: $1,880,000\nsigned_date: 2023-10-27\nproject: Project Night Flint\nsources:\n- files/2024/01/2024-01-04-client-accounts-ironwood-pharma-0032.md\n",
+    "tokens": 118
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-04-client-accounts-ironwood-pharma-0032.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-04-client-accounts-ironwood-pharma-0032.md"
+    },
+    "error": null,
+    "observation": "# Client account: Ironwood Pharma\nDate: 2024-01-04\nType: client accounts\n\nClient: Ironwood Pharma\nIndustry: pharmaceuticals\nHeadquarters: Toronto\nAccount manager: Arjun Esposito\n\nContracts on file:\n- C-5920: 250,000 USD, signed July 9, 2023, covering Project Heron\n- C-8856: $450,000, signed 2023-01-06, covering Project Night Flint\n- C-7011: 1,880,000 USD, signed Oct 27, 2023, covering Project Night Flint\n- C-7503: $1.62M, signed September 30, 2022, covering Project Heron\nStakeholder communication continues on the usual cadence.\nDocumentation was refreshed for the current milestone.\nTesting coverage improved slightly over the last cycle.\nOpen questions are listed in the project wiki.\nMarco Abbasi mentioned that Project Beryl will present at the next all-hands.\nDependencies with other teams are tracked in the shared board.\nVendor coordination is proceeding as planned.\nMetrics are reviewed weekly by the project leads.\nNo new security findings were raised this period.\nThe team held its regular demo for interested stakeholders.\nOverall delivery remains on the agreed scope.\nOffice hours for questions continue on Thursday afternoons.\nWe will send a follow-up once the remaining questions are answered.\nWe are trying to keep these updates short and easy to scan.\nA short survey about tooling will go out later this month.\nThanks for keeping the trackers and tickets up to date.\nThis summary will also be linked from the weekly newsletter.\n",
+    "tokens": 374
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The client for contract C-7011 is Ironwood Pharma.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The client for contract C-7011 is Ironwood Pharma."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   29,
+   53,
+   33
+  ]
+ },
+ {
+  "id": "company_a-eval-0247",
+  "question": "Who is Diego Ferreira's manager?",
+  "gold": "Mateo Sato",
+  "qtype": "lookup",
+  "answer": "Diego Ferreira's manager is Noah Yamada.",
+  "correct": false,
+  "reward": 0.084,
+  "ended": "answer",
+  "tokens_read": 320,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Diego Ferreira\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Diego Ferreira",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Diego Ferreira':\n1. notes/people/diego-ferreira | Diego Ferreira | as_of 2024-09-30 | team: Logistics\n2. notes/people/noah-yamada | Noah Yamada | as_of 2024-09-30 | manager: Diego Ferreira\n3. notes/people/marco-gallo | Marco Gallo | as_of 2024-09-30 | manager: Diego Ferreira\n4. notes/offices/madrid | Madrid office | as_of 2024-09-30 | - Diego Ferreira\n5. notes/index/people | Index: people | as_of 2024-09-30 | - Diego Ferreira: notes/people/diego-ferreira",
+    "tokens": 178
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/noah-yamada\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/noah-yamada"
+    },
+    "error": null,
+    "observation": "# Noah Yamada\nnote_id: notes/people/noah-yamada\ntype: person\nas_of: 2024-09-30\nteam: Logistics\nrole: Software Engineer\nmanager: Diego Ferreira\nstart_date: 2024-04-20\noffice: Madrid\nsources:\n- files/2024/04/2024-04-06-hr-announcement-noah-yamada-0292.md\n- files/2024/09/2024-09-21-hr-announcement-logistics-0345.md\n",
+    "tokens": 142
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Diego Ferreira's manager is Noah Yamada.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Diego Ferreira's manager is Noah Yamada."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   29,
+   27,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0065",
+  "question": "Who leads the team responsible for Project Juniper?",
+  "gold": "Zara Haddad",
+  "qtype": "multihop",
+  "answer": "The team responsible for Project Juniper is led by Zara Haddad, as indicated in the note and email updates.",
+  "correct": true,
+  "reward": 1.0505,
+  "ended": "answer",
+  "tokens_read": 990,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Juniper\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Juniper",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Juniper':\n1. notes/projects/juniper | Project Juniper | as_of 2024-09-30 | owner: Zara Haddad\n2. notes/index/projects | Index: projects | as_of 2024-09-30 | - Project Juniper: notes/projects/juniper\n3. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Project Wren (active)\n4. notes/offices/madrid | Madrid office | as_of 2024-09-30 | - Project Falcon (active)\n5. notes/clients/ironwood-pharma | Ironwood Pharma | as_of 2024-09-30 | - Project Heron (active)",
+    "tokens": 179
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/juniper\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/juniper"
+    },
+    "error": null,
+    "observation": "# Project Juniper\nnote_id: notes/projects/juniper\ntype: project\nas_of: 2024-09-30\nowner: Zara Haddad\nbudget: $5,920,000\nstatus: planning\nstart_date: 2024-01-22\nend_date: 2024-08-05\nclient: none (internal)\nsources:\n- files/2024/02/2024-02-19-email-juniper-0275.md\n- files/2024/05/2024-05-01-status-report-juniper-0128.md\n- files/2024/08/2024-08-07-status-report-juniper-0129.md\n",
+    "tokens": 194
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Juniper\", \"k\": 5, \"since\": \"2024-01-22\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Juniper",
+     "k": 5,
+     "since": "2024-01-22"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Juniper' since 2024-01-22:\n1. files/2024/11/2024-11-18-status-report-juniper-0130.md | 2024-11-18 | Status report: Project Juniper | Project: Project Juniper\n2. files/2025/05/2025-05-10-email-juniper-0431.md | 2025-05-10 | Update: Project Juniper | The owner of Project Juniper changes from Zara Haddad to Arjun Kuznetsov.\n3. files/2025/10/2025-10-17-email-juniper-0503.md | 2025-10-17 | Update: Project Juniper | Project Juniper status changed to active.\n4. files/2025/06/2025-06-23-email-juniper-0448.md | 2025-06-23 | Update: Project Juniper | The budget for Project Juniper has been revised from $5.92M to $4,390,000.\n5. files/2025/11/2025-11-21-email-juniper-0535.md | 2025-11-21 | Update: Project Juniper | Project Juniper is now completed; it wrapped up on 21 Nov 2025.",
+    "tokens": 364
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/11/2025-11-21-email-juniper-0535.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/11/2025-11-21-email-juniper-0535.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Juniper\nDate: 2025-11-21\nType: email\nFrom: Zara Haddad\n\nHi all,\n\nProject Juniper is now completed; it wrapped up on 21 Nov 2025.\n\nPlease flag any concerns before the end of the week.\nI will share the updated plan in the usual channel.\nPlease update any dashboards or trackers that reference this.\nSofia Lund mentioned that Project Quartz will present at the next all-hands.\nThanks to everyone who contributed to the review this week.\nApologies for the late notice on this one.\nFinance has been looped in and has the details.\nWe will revisit this at the next quarterly planning session.\nNo action is needed from most of you.\nThe decision log has been updated accordingly.\nHappy to walk anyone through the reasoning in more detail.\nThe standard reporting templates still apply.\nLet me know if you have any questions.\nAs always, the shared calendar has the latest meeting times.\nComments on the draft process document are still welcome.\nWe are trying to keep these updates short and easy to scan.\nA recording of the last review is available for anyone who missed it.\nThe support rotation for next month has been posted.\n",
+    "tokens": 253
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The team responsible for Project Juniper is led by Zara Haddad, as indicated in the note and email updates.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The team responsible for Project Juniper is led by Zara Haddad, as indicated in the note and email updates."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   25,
+   43,
+   49,
+   43
+  ]
+ },
+ {
+  "id": "company_a-eval-0082",
+  "question": "Who is the owner of the project that contract C-4003 covers?",
+  "gold": "Nadia Xu",
+  "qtype": "multihop",
+  "answer": "The owner of the project that contract C-4003 covers is Project Basalt.",
+  "correct": false,
+  "reward": 0.05385,
+  "ended": "answer",
+  "tokens_read": 923,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-4003\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-4003",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-4003':\n1. notes/contracts/c-4003 | C-4003 | as_of 2024-09-30 | value: $2,330,000\n2. notes/index/contracts | Index: contracts | as_of 2024-09-30 | - C-4003: notes/contracts/c-4003\n3. notes/contracts/c-7720 | C-7720 | as_of 2024-09-30 | client: Stonebridge Retail\n4. notes/contracts/c-8036 | C-8036 | as_of 2024-09-30 | client: Riverbend Media\n5. notes/contracts/c-3007 | C-3007 | as_of 2024-09-30 | client: Stonebridge Retail",
+    "tokens": 220
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-4003\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-4003"
+    },
+    "error": null,
+    "observation": "# C-4003\nnote_id: notes/contracts/c-4003\ntype: contract\nas_of: 2024-09-30\nvalue: $2,330,000\nsigned_date: 2023-07-03\nproject: Project Basalt\nsources:\n- files/2024/01/2024-01-04-client-accounts-highland-logistics-0031.md\n- files/2024/03/2024-03-09-contract-summary-c-4003-0282.md\n",
+    "tokens": 148
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"project Basalt\", \"k\": 5, \"since\": \"2024-01-04\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "project Basalt",
+     "k": 5,
+     "since": "2024-01-04"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'project Basalt' since 2024-01-04:\n1. files/2024/01/2024-01-04-client-accounts-highland-logistics-0031.md | 2024-01-04 | Client account: Highland Logistics | - C-7766: $830 thousand, signed Mar 11, 2023, covering Project Basalt\n2. files/2025/11/2025-11-07-email-basalt-0520.md | 2025-11-07 | Update: Project Basalt | Project Basalt is now completed; it wrapped up on 7 Nov 2025.\n3. files/2024/05/2024-05-09-status-report-basalt-0061.md | 2024-05-09 | Status report: Project Basalt | Project: Project Basalt\n4. files/2025/10/2025-10-22-email-basalt-0506.md | 2025-10-22 | Update: Project Basalt | Project Basalt: budget changed from 3,270,000 USD to $4,020,000 after the finance review.\n5. files/2024/01/2024-01-17-status-report-basalt-0060.md | 2024-01-17 | Status report: Project Basalt | Project: Project Basalt",
+    "tokens": 381
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/11/2025-11-07-email-basalt-0520.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/11/2025-11-07-email-basalt-0520.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Basalt\nDate: 2025-11-07\nType: email\nFrom: Nadia Xu\n\nHi all,\n\nProject Basalt is now completed; it wrapped up on 7 Nov 2025.\n\nThe standard reporting templates still apply.\nFinance has been looped in and has the details.\nI will share the updated plan in the usual channel.\nLet me know if you have any questions.\nNo action is needed from most of you.\nThe decision log has been updated accordingly.\nThanks to everyone who contributed to the review this week.\nApologies for the late notice on this one.\nPlease flag any concerns before the end of the week.\nWe will revisit this at the next quarterly planning session.\nPlease update any dashboards or trackers that reference this.\nHappy to walk anyone through the reasoning in more detail.\n",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The owner of the project that contract C-4003 covers is Project Basalt.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The owner of the project that contract C-4003 covers is Project Basalt."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   32,
+   29,
+   43,
+   49,
+   37
+  ]
+ },
+ {
+  "id": "company_a-eval-0166",
+  "question": "How many of the Dublin office's projects are in the planning stage?",
+  "gold": "1",
+  "qtype": "aggregate",
+  "answer": "The Dublin office has 1 project in the planning stage, which is Project Little Lyra.",
+  "correct": true,
+  "reward": 1.0707,
+  "ended": "answer",
+  "tokens_read": 586,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Dublin office projects planning stage\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Dublin office projects planning stage",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Dublin office projects planning stage':\n1. notes/teams/finance-systems | Finance Systems team | as_of 2024-09-30 | office: Dublin\n2. notes/clients/riverbend-pharma | Riverbend Pharma | as_of 2024-09-30 | hq_city: Dublin\n3. notes/offices/madrid | Madrid office | as_of 2024-09-30 | projects (7):\n4. notes/offices/toronto | Toronto office | as_of 2024-09-30 | projects (5):\n5. notes/offices/seoul | Seoul office | as_of 2024-09-30 | projects (21):",
+    "tokens": 172
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/teams/finance-systems\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/teams/finance-systems"
+    },
+    "error": null,
+    "observation": "# Finance Systems team\nnote_id: notes/teams/finance-systems\ntype: team\nas_of: 2024-09-30\noffice: Dublin\nlead: Grace Adeyemi\nmembers (4):\n- Ravi Juarez\n- Grace Adeyemi\n- Mateo Iyer\n- Hana Fischer\nprojects (1):\n- Project Little Lyra (planning)\nsources:\n- files/2024/01/2024-01-02-directory-dublin-0003.md\n",
+    "tokens": 120
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Little Lyra\", \"k\": 1, \"since\": \"2024-01-02\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Little Lyra",
+     "k": 1,
+     "since": "2024-01-02"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Project Little Lyra' since 2024-01-02:\n1. files/2024/06/2024-06-16-status-report-little-lyra-0079.md | 2024-06-16 | Status report: Project Little Lyra | Project: Project Little Lyra",
+    "tokens": 86
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/06/2024-06-16-status-report-little-lyra-0079.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/06/2024-06-16-status-report-little-lyra-0079.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Little Lyra\nDate: 2024-06-16\nType: status report\nFrom: Hana Fischer\n\nProject: Project Little Lyra\nOwner: Hana Fischer\nTeam: Finance Systems\nStatus: planning\nBudget: $2,080,000\nStart date: February 29, 2024\nTarget end date: Jan 30, 2025\nClient: Highland Logistics\n\nOpen questions are listed in the project wiki.\nThe team held its regular demo for interested stakeholders.\nDependencies with other teams are tracked in the shared board.\nDavid Sato and Nadia Xu are pairing on documentation this week.\nStakeholder communication continues on the usual cadence.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nNo new security findings were raised this period.\nVendor coordination is proceeding as planned.\nDocumentation was refreshed for the current milestone.\nTesting coverage improved slightly over the last cycle.\n",
+    "tokens": 208
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Dublin office has 1 project in the planning stage, which is Project Little Lyra.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Dublin office has 1 project in the planning stage, which is Project Little Lyra."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   31,
+   27,
+   44,
+   52,
+   37
+  ]
+ },
+ {
+  "id": "company_a-eval-0158",
+  "question": "How many teams are based in the Madrid office?",
+  "gold": "2",
+  "qtype": "aggregate",
+  "answer": "The Madrid office is led by Mateo Sato, who took over effective 2025-12-12.",
+  "correct": false,
+  "reward": 0.05945,
+  "ended": "answer",
+  "tokens_read": 811,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Madrid\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Madrid"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Madrid':\n1. notes/index/offices | Index: offices | as_of 2024-09-30 | - Madrid office: notes/offices/madrid\n2. notes/offices/madrid | Madrid office | as_of 2024-09-30 | head: Mateo Sato\n3. notes/people/noah-yamada | Noah Yamada | as_of 2024-09-30 | office: Madrid\n4. notes/teams/customer-success | Customer Success team | as_of 2024-09-30 | office: Madrid\n5. notes/people/diego-ferreira | Diego Ferreira | as_of 2024-09-30 | office: Madrid",
+    "tokens": 171
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/index/offices\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/index/offices"
+    },
+    "error": null,
+    "observation": "# Index: offices\nnote_id: notes/index/offices\nas_of: 2024-09-30\n\n- Madrid office: notes/offices/madrid\n- Seoul office: notes/offices/seoul\n- Toronto office: notes/offices/toronto\n",
+    "tokens": 60
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Madrid\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Madrid"
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Madrid':\n1. files/2024/01/2024-01-03-team-roster-customer-success-0018.md | 2024-01-03 | Team roster: Customer Success | - Mateo Sato | Engineering Manager | Madrid | September 15, 2021 | Ethan Vidal\n2. files/2024/01/2024-01-03-team-roster-logistics-0012.md | 2024-01-03 | Team roster: Logistics | - Victor Iyer | Engineering Manager | Madrid | 2017-04-03 | Mateo Sato\n3. files/2024/01/2024-01-02-directory-madrid-0006.md | 2024-01-02 | Office directory: Madrid | Office: Madrid\n4. files/2025/12/2025-12-12-hr-announcement-madrid-0573.md | 2025-12-12 | New office head: Madrid | Effective today, Mateo Sato takes over as head of the Madrid office.\n5. files/2025/12/2025-12-15-year-end-review-madrid-0671.md | 2025-12-15 | Year-end portfolio review: Madrid office | Projects run by teams in the Madrid office, with current status:",
+    "tokens": 358
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-12-hr-announcement-madrid-0573.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-12-hr-announcement-madrid-0573.md"
+    },
+    "error": null,
+    "observation": "# New office head: Madrid\nDate: 2025-12-12\nType: hr announcement\n\nEffective today, Mateo Sato takes over as head of the Madrid office.\nMateo Sato will report to Ethan Vidal.\nThe following people now report to Mateo Sato:\n- Diego Ferreira\n\nPlease make them feel welcome.\nThank you for your continued support during these changes.\nAccess requests are being handled by IT.\nUpdated org charts will follow in the internal directory.\nThis announcement is shared with the whole company.\nOnboarding materials are available on the intranet.\nReach out to People Operations with any questions.\nManagers have been briefed on the change.\nAs always, the shared calendar has the latest meeting times.\nHoliday schedules may affect response times over the coming weeks.\nPlease keep customer details out of public channels.\nIf anything here looks wrong, reply directly and we will correct it.\nAny travel requests should go through the usual approval flow.\nThis summary will also be linked from the weekly newsletter.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 222
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The Madrid office is led by Mateo Sato, who took over effective 2025-12-12.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The Madrid office is led by Mateo Sato, who took over effective 2025-12-12."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   21,
+   24,
+   21,
+   52,
+   45
+  ]
+ },
+ {
+  "id": "company_a-eval-0214",
+  "question": "How much is contract C-2715 worth now?",
+  "gold": "$1,750,000",
+  "qtype": "gap",
+  "answer": "Contract C-2715 is worth $1,750,000 now.",
+  "correct": true,
+  "reward": 1.0641,
+  "ended": "answer",
+  "tokens_read": 718,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-2715\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-2715"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-2715':\n1. notes/contracts/c-7720 | C-7720 | as_of 2024-09-30 | client: Stonebridge Retail\n2. notes/contracts/c-8036 | C-8036 | as_of 2024-09-30 | client: Riverbend Media\n3. notes/contracts/c-3007 | C-3007 | as_of 2024-09-30 | client: Stonebridge Retail\n4. notes/contracts/c-8749 | C-8749 | as_of 2024-09-30 | client: Pinehill Energy\n5. notes/contracts/c-4003 | C-4003 | as_of 2024-09-30 | value: $2,330,000",
+    "tokens": 216
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-4003\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-4003"
+    },
+    "error": null,
+    "observation": "# C-4003\nnote_id: notes/contracts/c-4003\ntype: contract\nas_of: 2024-09-30\nvalue: $2,330,000\nsigned_date: 2023-07-03\nproject: Project Basalt\nsources:\n- files/2024/01/2024-01-04-client-accounts-highland-logistics-0031.md\n- files/2024/03/2024-03-09-contract-summary-c-4003-0282.md\n",
+    "tokens": 148
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"contract C-2715\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "contract C-2715",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'contract C-2715':\n1. files/2025/01/2025-01-15-contract-summary-c-2715-0387.md | 2025-01-15 | Contract summary: C-2715 | Contract C-2715 with Crescent Capital has been signed.",
+    "tokens": 88
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/01/2025-01-15-contract-summary-c-2715-0387.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/01/2025-01-15-contract-summary-c-2715-0387.md"
+    },
+    "error": null,
+    "observation": "# Contract summary: C-2715\nDate: 2025-01-15\nType: contract summary\nFrom: Tomas Gupta\n\nContract C-2715 with Crescent Capital has been signed.\nSigned on: 15 Jan 2025\nTotal value: 1,750,000 USD\nLinked project: Project Nebula\n\nDocumentation was refreshed for the current milestone.\nStakeholder communication continues on the usual cadence.\nOverall delivery remains on the agreed scope.\nOpen questions are listed in the project wiki.\nTesting coverage improved slightly over the last cycle.\nDependencies with other teams are tracked in the shared board.\nNo new security findings were raised this period.\nThe team held its regular demo for interested stakeholders.\nVendor coordination is proceeding as planned.\nMetrics are reviewed weekly by the project leads.\nPlease keep customer details out of public channels.\nHoliday schedules may affect response times over the coming weeks.\nThe support rotation for next month has been posted.\nAs always, the shared calendar has the latest meeting times.\nA short survey about tooling will go out later this month.\nAny travel requests should go through the usual approval flow.\nOffice hours for questions continue on Thursday afternoons.\nIf anything here looks wrong, reply directly and we will correct it.\n",
+    "tokens": 266
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Contract C-2715 is worth $1,750,000 now.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Contract C-2715 is worth $1,750,000 now."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   29,
+   32,
+   54,
+   39
+  ]
+ },
+ {
+  "id": "company_a-eval-0194",
+  "question": "What project is contract C-3030 linked to?",
+  "gold": "Jasper",
+  "qtype": "gap",
+  "answer": "Contract C-3030 is linked to Project Hazel.",
+  "correct": false,
+  "reward": 0.0833,
+  "ended": "answer",
+  "tokens_read": 334,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"contract C-3030\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "contract C-3030"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'contract C-3030':\n1. notes/contracts/c-7720 | C-7720 | as_of 2024-09-30 | client: Stonebridge Retail\n2. notes/contracts/c-8036 | C-8036 | as_of 2024-09-30 | client: Riverbend Media\n3. notes/contracts/c-3007 | C-3007 | as_of 2024-09-30 | client: Stonebridge Retail\n4. notes/contracts/c-8749 | C-8749 | as_of 2024-09-30 | client: Pinehill Energy\n5. notes/contracts/c-4003 | C-4003 | as_of 2024-09-30 | value: $2,330,000",
+    "tokens": 216
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/contracts/c-3007\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/contracts/c-3007"
+    },
+    "error": null,
+    "observation": "# C-3007\nnote_id: notes/contracts/c-3007\ntype: contract\nas_of: 2024-09-30\nclient: Stonebridge Retail\nvalue: $1,800,000\nsigned_date: 2024-01-28\nproject: Project Hazel\nsources:\n- files/2024/01/2024-01-28-contract-summary-c-3007-0264.md\n",
+    "tokens": 118
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Contract C-3030 is linked to Project Hazel.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Contract C-3030 is linked to Project Hazel."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   26,
+   29,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0275",
+  "question": "What is Maria Popescu's current job title?",
+  "gold": "Engineering Manager",
+  "qtype": "stale",
+  "answer": "The current job title of Maria Popescu is Engineering Manager.",
+  "correct": true,
+  "reward": 1.0687,
+  "ended": "answer",
+  "tokens_read": 626,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Maria Popescu\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Maria Popescu"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Maria Popescu':\n1. notes/people/maria-popescu | Maria Popescu | as_of 2024-09-30 | team: Payments\n2. notes/index/people | Index: people | as_of 2024-09-30 | - Maria Popescu: notes/people/maria-popescu\n3. notes/people/yuki-popescu | Yuki Popescu | as_of 2024-09-30 | team: Design Systems\n4. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Maria Popescu\n5. notes/teams/design-systems | Design Systems team | as_of 2024-09-30 | - Yuki Popescu",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/maria-popescu\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/maria-popescu"
+    },
+    "error": null,
+    "observation": "# Maria Popescu\nnote_id: notes/people/maria-popescu\ntype: person\nas_of: 2024-09-30\nteam: Payments\nrole: Senior Data Analyst\nmanager: James Abbasi\nstart_date: 2023-07-22\noffice: Seoul\nsources:\n- files/2024/01/2024-01-03-team-roster-payments-0020.md\n- files/2024/05/2024-05-07-hr-announcement-maria-popescu-0301.md\n",
+    "tokens": 143
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Maria Popescu\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Maria Popescu",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Maria Popescu':\n1. files/2025/12/2025-12-17-team-roster-billing-0679.md | 2025-12-17 | Year-end roster: Billing | Lead: Maria Popescu",
+    "tokens": 69
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-17-team-roster-billing-0679.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-17-team-roster-billing-0679.md"
+    },
+    "error": null,
+    "observation": "# Year-end roster: Billing\nDate: 2025-12-17\nType: team roster\n\nTeam: Billing (Seoul office)\nLead: Maria Popescu\n\nMembers (name | role | manager):\n- Victor Ivanova | Senior Engineering Manager | Maria Popescu\n- Maria Popescu | Engineering Manager | James Castillo\n- Ravi Dalton | Software Engineer | Maria Popescu\n- Lucas Yamada | Lead Data Analyst | Maria Popescu\n- Arjun Esposito | Senior Product Designer | Maria Popescu\n- Hana Osei | Lead Data Analyst | Maria Popescu\n- Nadia Toivonen | Senior Data Analyst | Maria Popescu\n- Mateo Eriksen | Senior Product Designer | Maria Popescu\n\nProjects run by the team:\n- Project Cedar: completed\n- Project Comet: planning\n- Project Aspen: completed\n\nThis announcement is shared with the whole company.\n",
+    "tokens": 198
+   },
+   {
+    "assistant": "The current job title of Maria Popescu is Engineering Manager.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The current job title of Maria Popescu is Engineering Manager.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The current job title of Maria Popescu is Engineering Manager."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   27,
+   29,
+   50,
+   14,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0240",
+  "question": "What budget is Project Aspen currently working with?",
+  "gold": "$790,000",
+  "qtype": "stale",
+  "answer": "Project Aspen is currently working with a budget of $1,190,000.",
+  "correct": false,
+  "reward": 0.0714,
+  "ended": "answer",
+  "tokens_read": 572,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Aspen\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Aspen"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Aspen':\n1. notes/projects/aspen | Project Aspen | as_of 2024-09-30 | owner: Lucas Yamada\n2. notes/index/projects | Index: projects | as_of 2024-09-30 | - Project Aspen: notes/projects/aspen\n3. notes/offices/seoul | Seoul office | as_of 2024-09-30 | - Project Aspen (planning)\n4. notes/offices/madrid | Madrid office | as_of 2024-09-30 | - Project Falcon (active)\n5. notes/clients/ironwood-pharma | Ironwood Pharma | as_of 2024-09-30 | - Project Heron (active)",
+    "tokens": 172
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/aspen\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/aspen"
+    },
+    "error": null,
+    "observation": "# Project Aspen\nnote_id: notes/projects/aspen\ntype: project\nas_of: 2024-09-30\nowner: Lucas Yamada\nteam: Billing\nbudget: $1,190,000\nstatus: planning\nstart_date: 2024-09-21\nend_date: 2025-10-09\nclient: Westgate Insurance\nsources:\n- files/2024/08/2024-08-22-kickoff-memo-aspen-0334.md\n- files/2024/09/2024-09-07-status-report-aspen-0233.md\n",
+    "tokens": 163
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Aspen\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Aspen",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Project Aspen':\n1. files/2025/09/2025-09-13-email-aspen-0478.md | 2025-09-13 | Update: Project Aspen | The owner of Project Aspen changes from Hana Osei to Lucas Yamada.",
+    "tokens": 74
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/09/2025-09-13-email-aspen-0478.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/09/2025-09-13-email-aspen-0478.md"
+    },
+    "error": null,
+    "observation": "# Update: Project Aspen\nDate: 2025-09-13\nType: email\nFrom: Lucas Yamada\n\nHi all,\n\nThe owner of Project Aspen changes from Hana Osei to Lucas Yamada.\n\nFinance has been looped in and has the details.\nSeparately, Daniel Osei shared a short demo of Project Condor.\nWe will revisit this at the next quarterly planning session.\nThe standard reporting templates still apply.\nThe decision log has been updated accordingly.\nLet me know if you have any questions.\nPlease flag any concerns before the end of the week.\nNo action is needed from most of you.\nHappy to walk anyone through the reasoning in more detail.\nThanks to everyone who contributed to the review this week.\nPlease update any dashboards or trackers that reference this.\n",
+    "tokens": 163
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Aspen is currently working with a budget of $1,190,000.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Aspen is currently working with a budget of $1,190,000."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   21,
+   24,
+   27,
+   48,
+   38
+  ]
+ }
+]

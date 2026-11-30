@@ -1,0 +1,690 @@
+[
+ {
+  "id": "company_a-eval-0204",
+  "question": "When is Project Plover expected to finish?",
+  "gold": "2024-03-20",
+  "qtype": "lookup",
+  "answer": "Project Plover is expected to finish on 2024-03-20.",
+  "correct": true,
+  "reward": 1.03845,
+  "ended": "answer",
+  "tokens_read": 1231,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Plover\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Plover",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Plover':\n1. notes/projects/plover | Project Plover | as_of 2025-06-30 | owner: Diego Romero\n2. notes/contracts/c-4513 | C-4513 | as_of 2025-06-30 | project: Project Plover\n3. notes/teams/payments | Payments team | as_of 2025-06-30 | - Project Plover (cancelled)\n4. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Plover: notes/projects/plover\n5. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Plover (cancelled)",
+    "tokens": 177
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/plover\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/plover"
+    },
+    "error": null,
+    "observation": "# Project Plover\nnote_id: notes/projects/plover\ntype: project\nas_of: 2025-06-30\nowner: Diego Romero\nteam: Payments\nbudget: $4,170,000\nstatus: cancelled\nstart_date: 2023-06-25\nend_date: 2024-03-20\nclient: Crescent Capital\nsources:\n- files/2024/06/2024-06-01-status-report-plover-0067.md\n- files/2024/09/2024-09-01-meeting-notes-seoul-0598.md\n- files/2024/09/2024-09-05-meeting-notes-seoul-0599.md\n",
+    "tokens": 193
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Plover\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Plover",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Plover':\n1. files/2024/01/2024-01-25-status-report-plover-0066.md | 2024-01-25 | Status report: Project Plover | Project: Project Plover\n2. files/2024/04/2024-04-06-email-plover-0293.md | 2024-04-06 | Update: Project Plover | Project Plover is now on hold.\n3. files/2024/06/2024-06-01-status-report-plover-0067.md | 2024-06-01 | Status report: Project Plover | Project: Project Plover\n4. files/2024/01/2024-01-04-client-accounts-stonebridge-retail-0037.md | 2024-01-04 | Client account: Stonebridge Retail | Chloe Vidal mentioned that Project Plover will present at the next all-hands.\n5. files/2024/01/2024-01-04-client-accounts-riverbend-pharma-0039.md | 2024-01-04 | Client account: Riverbend Pharma | Separately, Ravi Juarez shared a short demo of Project Plover.",
+    "tokens": 331
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-04-client-accounts-stonebridge-retail-0037.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-04-client-accounts-stonebridge-retail-0037.md"
+    },
+    "error": null,
+    "observation": "# Client account: Stonebridge Retail\nDate: 2024-01-04\nType: client accounts\n\nClient: Stonebridge Retail\nIndustry: retail\nHeadquarters: Singapore\nAccount manager: Lucas Yamada\n\nContracts on file:\n- C-5431: $1.73M, signed Feb 8, 2023, covering Project Hazel\n- C-8597: $1.81 million, signed July 27, 2022, covering Project Hazel\n- C-6570: $710K, signed 2022-06-29, covering Project Quartz\n- C-8520: 470,000 USD, signed 27 Jul 2022, covering Project Quartz\n- C-7720: 1,810,000 USD, signed September 20, 2023, covering Project Quartz\nTesting coverage improved slightly over the last cycle.\nChloe Vidal mentioned that Project Plover will present at the next all-hands.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nDependencies with other teams are tracked in the shared board.\nDocumentation was refreshed for the current milestone.\nOpen questions are listed in the project wiki.\n",
+    "tokens": 286
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-04-client-accounts-riverbend-pharma-0039.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-04-client-accounts-riverbend-pharma-0039.md"
+    },
+    "error": null,
+    "observation": "# Client account: Riverbend Pharma\nDate: 2024-01-04\nType: client accounts\n\nClient: Riverbend Pharma\nIndustry: pharmaceuticals\nHeadquarters: Dublin\nAccount manager: Yuki Hughes\n\nContracts on file:\n- C-7178: $690K, signed Jul 21, 2023, covering Project Crane\nDocumentation was refreshed for the current milestone.\nOpen questions are listed in the project wiki.\nDependencies with other teams are tracked in the shared board.\nTesting coverage improved slightly over the last cycle.\nSeparately, Ravi Juarez shared a short demo of Project Plover.\nThe team held its regular demo for interested stakeholders.\nNo new security findings were raised this period.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nVendor coordination is proceeding as planned.\nStakeholder communication continues on the usual cadence.\nA recording of the last review is available for anyone who missed it.\nThanks for keeping the trackers and tickets up to date.\nA short survey about tooling will go out later this month.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 244
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Plover is expected to finish on 2024-03-20.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Plover is expected to finish on 2024-03-20."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   24,
+   28,
+   53,
+   54,
+   38
+  ]
+ },
+ {
+  "id": "company_a-eval-0179",
+  "question": "Who does Tomas Larsen currently report to?",
+  "gold": "Diego Weber",
+  "qtype": "lookup",
+  "answer": "Tomas Larsen currently reports to Diego Weber.",
+  "correct": false,
+  "reward": 0.0825,
+  "ended": "answer",
+  "tokens_read": 350,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Tomas Larsen\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Tomas Larsen"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Tomas Larsen':\n1. notes/people/tomas-larsen | Tomas Larsen | as_of 2025-06-30 | team: Design Systems\n2. notes/clients/harborview-insurance | Harborview Insurance | as_of 2025-06-30 | account_manager: Tomas Larsen\n3. notes/people/tomas-gupta | Tomas Gupta | as_of 2025-06-30 | role: Data Analyst\n4. notes/teams/design-systems | Design Systems team | as_of 2025-06-30 | - Tomas Larsen\n5. notes/offices/toronto | Toronto office | as_of 2025-06-30 | - Tomas Larsen",
+    "tokens": 175
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/tomas-larsen\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/tomas-larsen"
+    },
+    "error": null,
+    "observation": "# Tomas Larsen\nnote_id: notes/people/tomas-larsen\ntype: person\nas_of: 2025-06-30\nteam: Design Systems\nrole: Product Designer\nmanager: Diego Weber\nstart_date: 2015-01-13\noffice: Toronto\nsources:\n- files/2024/01/2024-01-03-team-roster-design-systems-0010.md\n- files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md\n- files/2025/02/2025-02-24-hr-announcement-design-systems-0402.md\n",
+    "tokens": 175
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Tomas Larsen currently reports to Diego Weber.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Tomas Larsen currently reports to Diego Weber."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   27,
+   28
+  ]
+ },
+ {
+  "id": "company_a-eval-0115",
+  "question": "Which office is the team behind Project Mesa based in?",
+  "gold": "Dublin",
+  "qtype": "multihop",
+  "answer": "The team behind Project Mesa is based in the Dublin office.",
+  "correct": true,
+  "reward": 1.0662500000000001,
+  "ended": "answer",
+  "tokens_read": 675,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Mesa\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Mesa"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Mesa':\n1. notes/projects/mesa | Project Mesa | as_of 2025-06-30 | owner: Ravi Juarez\n2. notes/clients/harborview-analytics | Harborview Analytics | as_of 2025-06-30 | - Project Mesa (active)\n3. notes/offices/dublin | Dublin office | as_of 2025-06-30 | - Project Mesa (active)\n4. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Mesa: notes/projects/mesa\n5. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Wren (active)",
+    "tokens": 172
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/mesa\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/mesa"
+    },
+    "error": null,
+    "observation": "# Project Mesa\nnote_id: notes/projects/mesa\ntype: project\nas_of: 2025-06-30\nowner: Ravi Juarez\nteam: Finance Systems\nbudget: $3,220,000\nstatus: active\nstart_date: 2025-04-12\nend_date: 2025-10-31\nclient: Harborview Analytics\nsources:\n- files/2025/02/2025-02-26-kickoff-memo-mesa-0404.md\n- files/2025/03/2025-03-03-status-report-mesa-0247.md\n- files/2025/05/2025-05-13-email-mesa-0433.md\n",
+    "tokens": 196
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Mesa\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Mesa",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Project Mesa':\n1. files/2025/02/2025-02-26-kickoff-memo-mesa-0404.md | 2025-02-26 | Kickoff: Project Mesa | We are starting a new project, Project Mesa.",
+    "tokens": 73
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/02/2025-02-26-kickoff-memo-mesa-0404.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/02/2025-02-26-kickoff-memo-mesa-0404.md"
+    },
+    "error": null,
+    "observation": "# Kickoff: Project Mesa\nDate: 2025-02-26\nType: kickoff memo\nFrom: Ravi Juarez\n\nWe are starting a new project, Project Mesa.\nIt will be run by the Finance Systems team, with Ravi Juarez as owner.\nApproved budget: $3.22M.\nCurrent status: planning.\nPlanned start: April 12, 2025; target end: 2025-10-31.\nThe client is Harborview Analytics.\n\nNo new security findings were raised this period.\nKofi Gallo and Asha Ortiz are pairing on documentation this week.\nDocumentation was refreshed for the current milestone.\nThe team held its regular demo for interested stakeholders.\nTesting coverage improved slightly over the last cycle.\nStakeholder communication continues on the usual cadence.\nOverall delivery remains on the agreed scope.\nVendor coordination is proceeding as planned.\nMetrics are reviewed weekly by the project leads.\n",
+    "tokens": 199
+   },
+   {
+    "assistant": "The team behind Project Mesa is based in the Dublin office.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The team behind Project Mesa is based in the Dublin office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The team behind Project Mesa is based in the Dublin office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   21,
+   24,
+   27,
+   52,
+   13,
+   30
+  ]
+ },
+ {
+  "id": "company_a-eval-0090",
+  "question": "What role does the person Samuel Haddad reports to hold?",
+  "gold": "Engineering Manager",
+  "qtype": "multihop",
+  "answer": "Samuel Haddad holds the role of Group Product Manager.",
+  "correct": false,
+  "reward": 0.08180000000000001,
+  "ended": "answer",
+  "tokens_read": 364,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Samuel Haddad\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Samuel Haddad",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Samuel Haddad':\n1. notes/people/samuel-haddad | Samuel Haddad | as_of 2025-06-30 | team: Infrastructure\n2. notes/clients/westgate-retail | Westgate Retail | as_of 2025-06-30 | account_manager: Samuel Haddad\n3. notes/people/samuel-iyer | Samuel Iyer | as_of 2025-06-30 | team: Marketing Tech\n4. notes/offices/denver | Denver office | as_of 2025-06-30 | - Samuel Haddad\n5. notes/projects/ibis | Project Ibis | as_of 2025-06-30 | owner: Samuel Haddad",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/samuel-haddad\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/samuel-haddad"
+    },
+    "error": null,
+    "observation": "# Samuel Haddad\nnote_id: notes/people/samuel-haddad\ntype: person\nas_of: 2025-06-30\nteam: Infrastructure\nrole: Group Product Manager\nmanager: Aisha Rossi\nstart_date: 2016-11-30\noffice: Denver\nsources:\n- files/2024/01/2024-01-03-team-roster-infrastructure-0014.md\n- files/2024/02/2024-02-09-hr-announcement-samuel-haddad-0271.md\n- files/2024/08/2024-08-02-hr-announcement-samuel-haddad-0328.md\n",
+    "tokens": 183
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Samuel Haddad holds the role of Group Product Manager.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Samuel Haddad holds the role of Group Product Manager."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   30,
+   28,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0122",
+  "question": "How many people are currently based in the Oslo office?",
+  "gold": "7",
+  "qtype": "aggregate",
+  "answer": "There are 7 people currently based in the Oslo office.",
+  "correct": true,
+  "reward": 1.06895,
+  "ended": "answer",
+  "tokens_read": 621,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Oslo office\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Oslo office",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Oslo office':\n1. files/2024/01/2024-01-03-team-roster-partnerships-0007.md | 2024-01-03 | Team roster: Partnerships | Members (name | role | office | start date | manager):\n2. files/2024/01/2024-01-02-directory-oslo-0001.md | 2024-01-02 | Office directory: Oslo | Office: Oslo\n3. files/2025/12/2025-12-15-year-end-review-oslo-0661.md | 2025-12-15 | Year-end portfolio review: Oslo office | Projects run by teams in the Oslo office, with current status:\n4. files/2025/12/2025-12-20-year-end-review-oslo-0662.md | 2025-12-20 | Year-end headcount: Oslo office | Everyone based in the Oslo office at year end:\n5. files/2024/03/2024-03-28-hr-announcement-asha-ortiz-0289.md | 2024-03-28 | Welcome: Asha Ortiz | Please welcome Asha Ortiz, who joins the Partnerships team in Oslo as Software Engineer.",
+    "tokens": 334
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-20-year-end-review-oslo-0662.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-20-year-end-review-oslo-0662.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Oslo office\nDate: 2025-12-20\nType: year end review\n\nOffice head: Aisha Mwangi\nEveryone based in the Oslo office at year end:\n- Aisha Mwangi (Partnerships)\n- Grace Marsh (Partnerships)\n- Sara Wright (Partnerships)\n- Kofi Gallo (Partnerships)\n- Omar Lambert (Partnerships)\n- David Sato (Partnerships)\n- Arjun Walsh (Partnerships)\n\nTesting coverage improved slightly over the last cycle.\nOverall delivery remains on the agreed scope.\nStakeholder communication continues on the usual cadence.\nDocumentation was refreshed for the current milestone.\nVendor coordination is proceeding as planned.\nMetrics are reviewed weekly by the project leads.\nNo new security findings were raised this period.\nOpen questions are listed in the project wiki.\nDependencies with other teams are tracked in the shared board.\nThe team held its regular demo for interested stakeholders.\nWe are trying to keep these updates short and easy to scan.\nThanks for keeping the trackers and tickets up to date.\nIf anything here looks wrong, reply directly and we will correct it.\nAny travel requests should go through the usual approval flow.\nAs always, the shared calendar has the latest meeting times.\nHoliday schedules may affect response times over the coming weeks.\nWe will send a follow-up once the remaining questions are answered.\n",
+    "tokens": 287
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"There are 7 people currently based in the Oslo office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "There are 7 people currently based in the Oslo office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   50,
+   30
+  ]
+ },
+ {
+  "id": "company_a-eval-0144",
+  "question": "What is the headcount of the Toronto office?",
+  "gold": "15",
+  "qtype": "aggregate",
+  "answer": "The headcount of the Toronto office is 16 people.",
+  "correct": false,
+  "reward": 0.05210000000000001,
+  "ended": "answer",
+  "tokens_read": 958,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Toronto office headcount\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Toronto office headcount"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Toronto office headcount':\n1. notes/index/offices | Index: offices | as_of 2025-06-30 | - Toronto office: notes/offices/toronto\n2. notes/offices/toronto | Toronto office | as_of 2025-06-30 | head: Nora Ahmed\n3. notes/people/aisha-svoboda | Aisha Svoboda | as_of 2025-06-30 | office: Toronto\n4. notes/people/ana-sharma | Ana Sharma | as_of 2025-06-30 | office: Toronto\n5. notes/people/chloe-vidal | Chloe Vidal | as_of 2025-06-30 | office: Toronto",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/index/offices\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/index/offices"
+    },
+    "error": null,
+    "observation": "# Index: offices\nnote_id: notes/index/offices\nas_of: 2025-06-30\n\n- Denver office: notes/offices/denver\n- Dublin office: notes/offices/dublin\n- Madrid office: notes/offices/madrid\n- Oslo office: notes/offices/oslo\n- Seoul office: notes/offices/seoul\n- Toronto office: notes/offices/toronto\n",
+    "tokens": 92
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/offices/toronto\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/offices/toronto"
+    },
+    "error": null,
+    "observation": "# Toronto office\nnote_id: notes/offices/toronto\ntype: office\nas_of: 2025-06-30\nhead: Nora Ahmed\nteams (2):\n- Design Systems\n- Mobile Apps\nprojects (6):\n- Project Nova (active)\n- Project Nebula (completed)\n- Project Sequoia (active)\n- Project Tern (completed)\n- Project Cobalt (completed)\n- Project Rowan (planning)\npeople (16):\n- Diego Weber\n- Nora Ahmed\n- Ines Carvalho\n- Fatima Young\n- Priya Weber\n- Ana Toivonen\n- Tomas Larsen\n- Yuki Dubois\n- Ana Keller\n- Chloe Vidal\n- Asha Ortiz\n- Yuki Popescu\n- Aisha Svoboda\n- Laura Fischer\n- Maria Mensah\n- Ana Sharma\nsources:\n- files/2024/01/2024-01-02-directory-toronto-0004.md\n- files/2024/05/2024-05-07-hr-announcement-toronto-0300.md\n",
+    "tokens": 254
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-02-directory-toronto-0004.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-02-directory-toronto-0004.md"
+    },
+    "error": null,
+    "observation": "# Office directory: Toronto\nDate: 2024-01-02\nType: directory\n\nOffice: Toronto\nOffice head: Diego Weber\n\nTeams based in Toronto:\n- Design Systems (lead: Diego Weber)\n- Mobile Apps (lead: Nora Ahmed)\nReach out to People Operations with any questions.\nManagers have been briefed on the change.\nThanks to Arjun Esposito for help with the Project Pulsar review.\nThis announcement is shared with the whole company.\nThank you for your continued support during these changes.\nPlease make them feel welcome.\nAccess requests are being handled by IT.\nOnboarding materials are available on the intranet.\nUpdated org charts will follow in the internal directory.\nThe internal wiki has background reading for new joiners.\nWe will send a follow-up once the remaining questions are answered.\nOffice hours for questions continue on Thursday afternoons.\nAny travel requests should go through the usual approval flow.\nA short survey about tooling will go out later this month.\nWe are trying to keep these updates short and easy to scan.\nComments on the draft process document are still welcome.\nThe support rotation for next month has been posted.\nHoliday schedules may affect response times over the coming weeks.\n",
+    "tokens": 249
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/05/2024-05-07-hr-announcement-toronto-0300.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/05/2024-05-07-hr-announcement-toronto-0300.md"
+    },
+    "error": null,
+    "observation": "# New office head: Toronto\nDate: 2024-05-07\nType: hr announcement\n\nEffective today, Nora Ahmed takes over as head of the Toronto office.\nNora Ahmed will report to Ethan Vidal.\nThe following people now report to Nora Ahmed:\n- Diego Weber\n\nThank you for your continued support during these changes.\nHana Fischer and Arjun Esposito are pairing on documentation this week.\nAccess requests are being handled by IT.\nUpdated org charts will follow in the internal directory.\nManagers have been briefed on the change.\nPlease make them feel welcome.\nOnboarding materials are available on the intranet.\nThis announcement is shared with the whole company.\nReach out to People Operations with any questions.\nOffice hours for questions continue on Thursday afternoons.\nA recording of the last review is available for anyone who missed it.\nWe are trying to keep these updates short and easy to scan.\n",
+    "tokens": 189
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The headcount of the Toronto office is 16 people.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The headcount of the Toronto office is 16 people."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   23,
+   24,
+   26,
+   49,
+   52,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0283",
+  "question": "How much budget does Project Jasper have right now?",
+  "gold": "$3,110,000",
+  "qtype": "gap",
+  "answer": "Project Jasper has a budget of $3.11 million after the finance review.",
+  "correct": true,
+  "reward": 1.0636,
+  "ended": "answer",
+  "tokens_read": 728,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Jasper\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Jasper",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Jasper':\n1. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Aspen: notes/projects/aspen\n2. notes/offices/seoul | Seoul office | as_of 2025-06-30 | - Project Wren (active)\n3. notes/teams/payments | Payments team | as_of 2025-06-30 | - Project Wren (active)\n4. notes/offices/madrid | Madrid office | as_of 2025-06-30 | - Project Falcon (active)\n5. notes/offices/denver | Denver office | as_of 2025-06-30 | - Project Basalt (active)",
+    "tokens": 171
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Project Jasper\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Project Jasper",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 files for 'Project Jasper':\n1. files/2025/09/2025-09-01-status-report-jasper-0253.md | 2025-09-01 | Status report: Project Jasper | Project: Project Jasper\n2. files/2025/08/2025-08-24-kickoff-memo-jasper-0467.md | 2025-08-24 | Kickoff: Project Jasper | We are starting a new project, Project Jasper.\n3. files/2025/11/2025-11-28-contract-summary-c-3030-0544.md | 2025-11-28 | Contract summary: C-3030 | Linked project: Project Jasper\n4. files/2025/12/2025-12-21-team-roster-finance-systems-0683.md | 2025-12-21 | Year-end roster: Finance Systems | - Project Jasper: planning\n5. files/2025/12/2025-12-06-meeting-notes-dublin-0655.md | 2025-12-06 | Weekly portfolio sync: Dublin office | 1. Project Jasper: budget changed from 4,140,000 USD to $3.11 million after the finance review.",
+    "tokens": 342
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-06-meeting-notes-dublin-0655.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-06-meeting-notes-dublin-0655.md"
+    },
+    "error": null,
+    "observation": "# Weekly portfolio sync: Dublin office\nDate: 2025-12-06\nType: meeting notes\n\nAttendees: Laura Patel, Zara Costa, Ana Garcia, Arjun Kuznetsov\n\nDecisions:\n1. Project Jasper: budget changed from 4,140,000 USD to $3.11 million after the finance review.\n\nSeveral attendees joined remotely.\nNotes are shared with everyone on the invite.\nHiring updates were deferred to the staff meeting.\nRisks were discussed briefly; nothing new was escalated.\nThe group agreed to keep the agenda short going forward.\nQuestions on tooling were taken offline.\nAction items from last week were reviewed and owners confirmed.\nThe retro format will be tried again next month.\nThe next sync is scheduled for the same time next week.\nA reminder was given to keep the tracker current.\nAs always, the shared calendar has the latest meeting times.\nA recording of the last review is available for anyone who missed it.\nThe quarterly planning templates are available in the shared drive.\n",
+    "tokens": 215
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Project Jasper has a budget of $3.11 million after the finance review.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Project Jasper has a budget of $3.11 million after the finance review."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   27,
+   27,
+   51,
+   35
+  ]
+ },
+ {
+  "id": "company_a-eval-0219",
+  "question": "What team does Fatima Keller currently belong to?",
+  "gold": "Customer Success",
+  "qtype": "gap",
+  "answer": "Fatima Keller currently belongs to the Design Systems team.",
+  "correct": false,
+  "reward": 0.044950000000000004,
+  "ended": "answer",
+  "tokens_read": 1101,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Fatima Keller\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Fatima Keller"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Fatima Keller':\n1. notes/people/ana-keller | Ana Keller | as_of 2025-06-30 | team: Design Systems\n2. notes/people/fatima-young | Fatima Young | as_of 2025-06-30 | team: Mobile Apps\n3. notes/people/fatima-yilmaz | Fatima Yilmaz | as_of 2025-06-30 | team: Logistics\n4. notes/offices/toronto | Toronto office | as_of 2025-06-30 | - Fatima Young\n5. notes/index/people | Index: people | as_of 2025-06-30 | - Ana Keller: notes/people/ana-keller",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/ana-keller\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/ana-keller"
+    },
+    "error": null,
+    "observation": "# Ana Keller\nnote_id: notes/people/ana-keller\ntype: person\nas_of: 2025-06-30\nteam: Design Systems\nrole: Senior Software Engineer\nmanager: Diego Weber\nstart_date: 2019-01-17\noffice: Toronto\nsources:\n- files/2024/01/2024-01-03-team-roster-design-systems-0010.md\n- files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md\n- files/2025/02/2025-02-24-hr-announcement-design-systems-0402.md\n",
+    "tokens": 174
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/01/2024-01-03-team-roster-design-systems-0010.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/01/2024-01-03-team-roster-design-systems-0010.md"
+    },
+    "error": null,
+    "observation": "# Team roster: Design Systems\nDate: 2024-01-03\nType: team roster\n\nTeam: Design Systems\nLead: Diego Weber\n\nMembers (name | role | office | start date | manager):\n- Diego Weber | Senior Engineering Manager | Toronto | 10 Jan 2019 | Ethan Vidal\n- Ines Carvalho | Senior Data Analyst | Toronto | May 4, 2018 | Diego Weber\n- Priya Weber | Software Engineer | Toronto | 2021-08-27 | Diego Weber\n- Tomas Larsen | Product Designer | Toronto | January 13, 2015 | Diego Weber\n- Ana Keller | Senior Software Engineer | Toronto | Jan 17, 2019 | Diego Weber\n- Victor Ueda | Group Product Manager | Toronto | February 7, 2018 | Diego Weber\nManagers have been briefed on the change.\nUpdated org charts will follow in the internal directory.\nThis announcement is shared with the whole company.\nOnboarding materials are available on the intranet.\nAccess requests are being handled by IT.\nThank you for your continued support during these changes.\nReach out to People Operations with any questions.\nPlease make them feel welcome.\nIf anything here looks wrong, reply directly and we will correct it.\n",
+    "tokens": 282
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/01/2025-01-29-hr-announcement-design-systems-0393.md"
+    },
+    "error": null,
+    "observation": "# New team lead: Design Systems\nDate: 2025-01-29\nType: hr announcement\n\nEffective today, Yuki Dubois takes over as lead of the Design Systems team.\nYuki Dubois moves into the role of Engineering Manager.\nYuki Dubois will report to Nora Ahmed.\nThe following people now report to Yuki Dubois:\n- Diego Weber\n- Ines Carvalho\n- Priya Weber\n- Tomas Larsen\n- Ana Keller\n- Victor Ueda\n- Asha Ortiz\n- Yuki Popescu\n\nUpdated org charts will follow in the internal directory.\nOnboarding materials are available on the intranet.\nAccess requests are being handled by IT.\nPlease make them feel welcome.\nThis announcement is shared with the whole company.\nReach out to People Operations with any questions.\nThank you for your continued support during these changes.\nManagers have been briefed on the change.\nThis summary will also be linked from the weekly newsletter.\nOffice hours for questions continue on Thursday afternoons.\nThanks for keeping the trackers and tickets up to date.\nPlease keep customer details out of public channels.\nAs always, the shared calendar has the latest meeting times.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 259
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/02/2025-02-24-hr-announcement-design-systems-0402.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/02/2025-02-24-hr-announcement-design-systems-0402.md"
+    },
+    "error": null,
+    "observation": "# New team lead: Design Systems\nDate: 2025-02-24\nType: hr announcement\n\nEffective today, Diego Weber takes over as lead of the Design Systems team.\nDiego Weber will report to Nora Ahmed.\nThe following people now report to Diego Weber:\n- Yuki Dubois\n- Ines Carvalho\n- Priya Weber\n- Tomas Larsen\n- Ana Keller\n- Victor Ueda\n- Asha Ortiz\n- Yuki Popescu\n\nThis announcement is shared with the whole company.\nThank you for your continued support during these changes.\nReach out to People Operations with any questions.\nOnboarding materials are available on the intranet.\nAccess requests are being handled by IT.\nPlease make them feel welcome.\nManagers have been briefed on the change.\nUpdated org charts will follow in the internal directory.\nHoliday schedules may affect response times over the coming weeks.\nA short survey about tooling will go out later this month.\nAs always, the shared calendar has the latest meeting times.\n",
+    "tokens": 212
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Fatima Keller currently belongs to the Design Systems team.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Fatima Keller currently belongs to the Design Systems team."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   22,
+   26,
+   51,
+   52,
+   52,
+   29
+  ]
+ },
+ {
+  "id": "company_a-eval-0255",
+  "question": "Who manages the Riverbend Motors account?",
+  "gold": "Kofi Gallo",
+  "qtype": "stale",
+  "answer": "Kofi Gallo is taking over as the account manager for the Riverbend Motors account.",
+  "correct": true,
+  "reward": 1.06935,
+  "ended": "answer",
+  "tokens_read": 613,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Riverbend Motors account manager\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Riverbend Motors account manager"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Riverbend Motors account manager':\n1. notes/clients/riverbend-motors | Riverbend Motors | as_of 2025-06-30 | account_manager: James Lucero\n2. notes/index/clients | Index: clients | as_of 2025-06-30 | - Riverbend Motors: notes/clients/riverbend-motors\n3. notes/clients/brightwater-motors | Brightwater Motors | as_of 2025-06-30 | account_manager: David Sato\n4. notes/clients/riverbend-media | Riverbend Media | as_of 2025-06-30 | account_manager: Yuki Hughes\n5. notes/clients/riverbend-pharma | Riverbend Pharma | as_of 2025-06-30 | account_manager: Mei Ortiz",
+    "tokens": 204
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/clients/riverbend-motors\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/clients/riverbend-motors"
+    },
+    "error": null,
+    "observation": "# Riverbend Motors\nnote_id: notes/clients/riverbend-motors\ntype: client\nas_of: 2025-06-30\nindustry: automotive\nhq_city: Chicago\naccount_manager: James Lucero\ncontracts (0):\nprojects (0):\nsources:\n- files/2024/01/2024-01-04-client-accounts-riverbend-motors-0033.md\n",
+    "tokens": 103
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Riverbend Motors\", \"k\": 1, \"since\": \"2025-06-30\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Riverbend Motors",
+     "k": 1,
+     "since": "2025-06-30"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Riverbend Motors' since 2025-06-30:\n1. files/2025/10/2025-10-02-email-riverbend-motors-0483.md | 2025-10-02 | Account handover: Riverbend Motors | Kofi Gallo is taking over as account manager for Riverbend Motors from James Lucero.",
+    "tokens": 102
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/10/2025-10-02-email-riverbend-motors-0483.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/10/2025-10-02-email-riverbend-motors-0483.md"
+    },
+    "error": null,
+    "observation": "# Account handover: Riverbend Motors\nDate: 2025-10-02\nType: email\n\nHi all,\n\nKofi Gallo is taking over as account manager for Riverbend Motors from James Lucero.\nPlease route client requests accordingly.\n\nLet me know if you have any questions.\nWe will revisit this at the next quarterly planning session.\nHappy to walk anyone through the reasoning in more detail.\nThe standard reporting templates still apply.\nFinance has been looped in and has the details.\nThe decision log has been updated accordingly.\nI will share the updated plan in the usual channel.\nApologies for the late notice on this one.\nNo action is needed from most of you.\nThanks to everyone who contributed to the review this week.\nPlease flag any concerns before the end of the week.\nPlease update any dashboards or trackers that reference this.\nA short survey about tooling will go out later this month.\nA recording of the last review is available for anyone who missed it.\n",
+    "tokens": 204
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Kofi Gallo is taking over as the account manager for the Riverbend Motors account.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Kofi Gallo is taking over as the account manager for the Riverbend Motors account."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   25,
+   30,
+   44,
+   53,
+   37
+  ]
+ },
+ {
+  "id": "company_a-eval-0264",
+  "question": "Is Project Wren active, on hold, completed, cancelled or in planning?",
+  "gold": "completed",
+  "qtype": "stale",
+  "answer": null,
+  "correct": false,
+  "reward": -0.05055,
+  "ended": "turn_limit",
+  "tokens_read": 1011,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Project Wren\", \"k\": 5}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Project Wren",
+     "k": 5
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Project Wren':\n1. notes/projects/wren | Project Wren | as_of 2025-06-30 | owner: Iris Svoboda\n2. notes/contracts/c-2418 | C-2418 | as_of 2025-06-30 | project: Project Wren\n3. notes/clients/granite-insurance | Granite Insurance | as_of 2025-06-30 | - Project Wren (active)\n4. notes/teams/payments | Payments team | as_of 2025-06-30 | - Project Wren (active)\n5. notes/index/projects | Index: projects | as_of 2025-06-30 | - Project Wren: notes/projects/wren",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/projects/wren\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/projects/wren"
+    },
+    "error": null,
+    "observation": "# Project Wren\nnote_id: notes/projects/wren\ntype: project\nas_of: 2025-06-30\nowner: Iris Svoboda\nteam: Payments\nbudget: $2,480,000\nstatus: active\nstart_date: 2024-02-26\nend_date: 2025-11-10\nclient: Granite Insurance\nsources:\n- files/2025/02/2025-02-14-status-report-wren-0046.md\n- files/2025/06/2025-06-01-status-report-wren-0047.md\n- files/2025/06/2025-06-11-email-wren-0443.md\n",
+    "tokens": 192
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"status-report-wren\", \"k\": 3}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "status-report-wren",
+     "k": 3
+    },
+    "error": null,
+    "observation": "Top 3 files for 'status-report-wren':\n1. files/2024/01/2024-01-13-status-report-wren-0043.md | 2024-01-13 | Status report: Project Wren | Project: Project Wren\n2. files/2025/02/2025-02-14-status-report-wren-0046.md | 2025-02-14 | Status report: Project Wren | Project: Project Wren\n3. files/2025/10/2025-10-04-status-report-wren-0048.md | 2025-10-04 | Status report: Project Wren | Project: Project Wren",
+    "tokens": 184
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/02/2025-02-14-status-report-wren-0046.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/02/2025-02-14-status-report-wren-0046.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Wren\nDate: 2025-02-14\nType: status report\nFrom: Iris Svoboda\n\nProject: Project Wren\nOwner: Iris Svoboda\nTeam: Payments\nStatus: active\nBudget: $2,480,000\nStart date: February 26, 2024\nTarget end date: August 30, 2025\nClient: Granite Insurance\n\nOpen questions are listed in the project wiki.\nAna Keller mentioned that Project Quartz will present at the next all-hands.\nTesting coverage improved slightly over the last cycle.\nVendor coordination is proceeding as planned.\nNo new security findings were raised this period.\nMetrics are reviewed weekly by the project leads.\nOverall delivery remains on the agreed scope.\nThe team held its regular demo for interested stakeholders.\nDependencies with other teams are tracked in the shared board.\nStakeholder communication continues on the usual cadence.\nDocumentation was refreshed for the current milestone.\nComments on the draft process document are still welcome.\nOffice hours for questions continue on Thursday afternoons.\n",
+    "tokens": 229
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"email-wren\", \"k\": 3}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "email-wren",
+     "k": 3
+    },
+    "error": null,
+    "observation": "Top 3 files for 'email-wren':\n1. files/2025/10/2025-10-26-email-wren-0512.md | 2025-10-26 | Update: Project Wren | Project Wren is now completed; it wrapped up on 2025-10-26.\n2. files/2024/03/2024-03-15-email-wren-0285.md | 2024-03-15 | Update: Project Wren | Project Wren is now active.\n3. files/2025/10/2025-10-08-email-wren-0489.md | 2025-10-08 | Update: Project Wren | Finance approved a new budget of $1,270,000 for Project Wren (previously 1,750,000 USD).",
+    "tokens": 225
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/10/2025-10-26-email-wren-0512.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/10/2025-10-26-email-wren-0512.md"
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   28,
+   24,
+   29,
+   49,
+   28,
+   48
+  ]
+ }
+]

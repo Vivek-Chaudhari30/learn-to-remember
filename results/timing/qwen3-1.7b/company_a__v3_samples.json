@@ -1,0 +1,154 @@
+[
+ {
+  "id": "company_a-eval-0030",
+  "question": "What is Fatima Yilmaz's current job title?",
+  "gold": "Design Lead",
+  "qtype": "lookup",
+  "answer": "Fatima Yilmaz's current job title is Design Lead.",
+  "correct": true,
+  "reward": 1.0695000000000001,
+  "ended": "answer",
+  "tokens_read": 610,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Fatima Yilmaz\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Fatima Yilmaz"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Fatima Yilmaz':\n1. notes/people/fatima-yilmaz | Fatima Yilmaz | as_of 2025-09-30 | team: Logistics\n2. notes/people/fatima-adeyemi | Fatima Adeyemi | as_of 2025-09-30 | team: Mobile Apps\n3. notes/teams/logistics | Logistics team | as_of 2025-09-30 | - Fatima Yilmaz\n4. notes/people/fatima-young | Fatima Young | as_of 2025-09-30 | team: Mobile Apps\n5. notes/offices/madrid | Madrid office | as_of 2025-09-30 | - Fatima Yilmaz",
+    "tokens": 181
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/fatima-yilmaz\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/fatima-yilmaz"
+    },
+    "error": null,
+    "observation": "# Fatima Yilmaz\nnote_id: notes/people/fatima-yilmaz\ntype: person\nas_of: 2025-09-30\nteam: Logistics\nrole: Design Lead\nmanager: Diego Ferreira\nstart_date: 2021-08-12\noffice: Madrid\nsources:\n- files/2024/01/2024-01-03-team-roster-logistics-0012.md\n- files/2024/09/2024-09-21-hr-announcement-logistics-0345.md\n",
+    "tokens": 141
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"Fatima Yilmaz\", \"k\": 1}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "Fatima Yilmaz",
+     "k": 1
+    },
+    "error": null,
+    "observation": "Top 1 files for 'Fatima Yilmaz':\n1. files/2024/06/2024-06-11-status-report-flint-0159.md | 2024-06-11 | Status report: Project Flint | From: Fatima Yilmaz",
+    "tokens": 70
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2024/06/2024-06-11-status-report-flint-0159.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2024/06/2024-06-11-status-report-flint-0159.md"
+    },
+    "error": null,
+    "observation": "# Status report: Project Flint\nDate: 2024-06-11\nType: status report\nFrom: Fatima Yilmaz\n\nProject: Project Flint\nOwner: Fatima Yilmaz\nTeam: Logistics\nStatus: active\nBudget: $2.87 million\nStart date: 10 Aug 2023\nTarget end date: September 22, 2024\nClient: internal project\n\nSofia Lund mentioned that Project Garnet will present at the next all-hands.\nThe team held its regular demo for interested stakeholders.\nVendor coordination is proceeding as planned.\nOverall delivery remains on the agreed scope.\nMetrics are reviewed weekly by the project leads.\nDependencies with other teams are tracked in the shared board.\nOpen questions are listed in the project wiki.\nTesting coverage improved slightly over the last cycle.\nStakeholder communication continues on the usual cadence.\nDocumentation was refreshed for the current milestone.\nNo new security findings were raised this period.\nAs always, the shared calendar has the latest meeting times.\n",
+    "tokens": 218
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"Fatima Yilmaz's current job title is Design Lead.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "Fatima Yilmaz's current job title is Design Lead."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   24,
+   28,
+   30,
+   49,
+   31
+  ]
+ },
+ {
+  "id": "company_a-eval-0008",
+  "question": "In which office does Amara Mwangi work?",
+  "gold": "Seoul",
+  "qtype": "lookup",
+  "answer": "The office where Amara Mwangi works is the Toronto office.",
+  "correct": false,
+  "reward": 0.06970000000000001,
+  "ended": "answer",
+  "tokens_read": 606,
+  "turns": [
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_notes\", \"arguments\": {\"query\": \"Amara Mwangi\"}}\n</tool_call>",
+    "tool": "search_notes",
+    "args": {
+     "query": "Amara Mwangi"
+    },
+    "error": null,
+    "observation": "Top 5 notes for 'Amara Mwangi':\n1. notes/people/amara-mwangi | Amara Mwangi | as_of 2025-09-30 | role: Product Designer\n2. notes/teams/security | Security team | as_of 2025-09-30 | - Amara Mwangi\n3. notes/people/amara-kuznetsov | Amara Kuznetsov | as_of 2025-09-30 | team: Customer Success\n4. notes/clients/highland-logistics | Highland Logistics | as_of 2025-09-30 | account_manager: Amara Mwangi\n5. notes/people/aisha-mwangi | Aisha Mwangi | as_of 2025-09-30 | team: Partnerships",
+    "tokens": 185
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_note\", \"arguments\": {\"note_id\": \"notes/people/amara-mwangi\"}}\n</tool_call>",
+    "tool": "read_note",
+    "args": {
+     "note_id": "notes/people/amara-mwangi"
+    },
+    "error": null,
+    "observation": "# Amara Mwangi\nnote_id: notes/people/amara-mwangi\ntype: person\nas_of: 2025-09-30\nrole: Product Designer\nmanager: James Castillo\nstart_date: 2021-10-08\noffice: Seoul\nsources:\n- files/2024/01/2024-01-03-team-roster-security-0015.md\n",
+    "tokens": 100
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"search_files\", \"arguments\": {\"query\": \"office\", \"k\": 1, \"since\": \"2025-09-30\"}}\n</tool_call>",
+    "tool": "search_files",
+    "args": {
+     "query": "office",
+     "k": 1,
+     "since": "2025-09-30"
+    },
+    "error": null,
+    "observation": "Top 1 files for 'office' since 2025-09-30:\n1. files/2025/12/2025-12-23-year-end-review-toronto-0668.md | 2025-12-23 | Year-end headcount: Toronto office | Office head: Diego Weber",
+    "tokens": 81
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"read_file\", \"arguments\": {\"path\": \"files/2025/12/2025-12-23-year-end-review-toronto-0668.md\"}}\n</tool_call>",
+    "tool": "read_file",
+    "args": {
+     "path": "files/2025/12/2025-12-23-year-end-review-toronto-0668.md"
+    },
+    "error": null,
+    "observation": "# Year-end headcount: Toronto office\nDate: 2025-12-23\nType: year end review\n\nOffice head: Diego Weber\nEveryone based in the Toronto office at year end:\n- Diego Weber (Design Systems)\n- Fatima Young (Mobile Apps)\n- Priya Weber (Design Systems)\n- Ana Toivonen (Mobile Apps)\n- Tomas Larsen (Design Systems)\n- Yuki Dubois (Design Systems)\n- Ana Keller (Design Systems)\n- Chloe Vidal (Mobile Apps)\n- Asha Ortiz (Design Systems)\n- Yuki Popescu (Design Systems)\n- Aisha Svoboda (Mobile Apps)\n- Laura Fischer (Design Systems)\n- Maria Mensah (Mobile Apps)\n- Ana Sharma (Mobile Apps)\n- Fatima Adeyemi (Mobile Apps)\n\nMetrics are reviewed weekly by the project leads.\nStakeholder communication continues on the usual cadence.\nVendor coordination is proceeding as planned.\nNo new security findings were raised this period.\n",
+    "tokens": 205
+   },
+   {
+    "assistant": "The office where Amara Mwangi works is the Toronto office.",
+    "tool": null,
+    "args": null,
+    "error": "no_tool_call",
+    "observation": "Error: no tool call found. Call a tool using <tool_call>{\"name\": ..., \"arguments\": {...}}</tool_call>, and use the answer tool to give your final answer.",
+    "tokens": 35
+   },
+   {
+    "assistant": "<tool_call>\n{\"name\": \"answer\", \"arguments\": {\"text\": \"The office where Amara Mwangi works is the Toronto office.\"}}\n</tool_call>",
+    "tool": "answer",
+    "args": {
+     "text": "The office where Amara Mwangi works is the Toronto office."
+    },
+    "error": null,
+    "observation": "",
+    "tokens": 0
+   }
+  ],
+  "gen_lens": [
+   24,
+   27,
+   41,
+   51,
+   15,
+   32
+  ]
+ }
+]
