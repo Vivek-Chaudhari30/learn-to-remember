@@ -6,6 +6,8 @@
 - [train_notes_l0](train_notes_l0.png)
 - [train_notes_l0.5](train_notes_l0.5.png)
 - [train_v0_l0.2](train_v0_l0.2.png)
+- [headline_improvement](headline_improvement.png)
+- [train_main_accuracy](train_main_accuracy.png)
 - [train_lambda_sweep](train_lambda_sweep.png)
 - [rq1_notes_x_training](rq1_notes_x_training.png)
 - [rq2_cost_tradeoff](rq2_cost_tradeoff.png)

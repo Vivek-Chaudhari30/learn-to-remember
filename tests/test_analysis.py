@@ -204,7 +204,8 @@ def test_paired_examples_are_fixed_and_use_saved_trajectories(full_root):
 # --------------------------------------------------------------------------- #
 EXPECTED = {"train_notes_l0.2", "train_notes_l0", "train_notes_l0.5", "train_overfit",
             "train_lambda_sweep", "rq1_notes_x_training", "rq2_cost_tradeoff", "rq3_drift",
-            "rq4_transfer", "rq5_behavior_by_qtype", "rq5_lookups"}
+            "rq4_transfer", "rq5_behavior_by_qtype", "rq5_lookups",
+            "headline_improvement", "train_main_accuracy"}
 
 
 def test_make_all_draws_every_figure_with_full_results(full_root, tmp_path):

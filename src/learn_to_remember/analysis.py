@@ -269,3 +269,28 @@ def availability(spec: dict, root: str) -> list[tuple[str, str, str, bool]]:
            [(f"notes_l{lam}", A, "v3") for lam in ("0", "0.5")] + \
            [("v0_l0.2", A, v) for v in VERSIONS] + [("v0_l0.2", B, "v3")]
     return [(r, c, k, runs.get(r, c, k) is not None) for r, c, k in want]
+
+
+def headline_data(runs: Runs) -> dict:
+    """Trained - base, paired on the same questions: the README's summary figure.
+    Each item: label, before/after accuracy, and paired_diff's diff and CI."""
+    from .compare import paired_diff
+    pairs = [
+        ("company A, with notes (v3)", ("base", A, "v3"), ("notes_l0.2", A, "v3"), None),
+        ("company A, no notes", ("base", A, "no_notes"), ("nonotes_l0.2", A, "no_notes"), None),
+        ("multihop questions (A, v3)", ("base", A, "v3"), ("notes_l0.2", A, "v3"), "multihop"),
+        ("unseen company B (v3)", ("base", B, "v3"), ("notes_l0.2", B, "v3"), None),
+    ]
+    items, missing = [], []
+    for label, ka, kb, qtype in pairs:
+        ra, rb = runs.get(*ka), runs.get(*kb)
+        if ra is None or rb is None:
+            missing.append(label)
+            continue
+        d = paired_diff(ra["rows"], rb["rows"], qtype=qtype)
+        sel = (lambda rows: [r for r in rows if qtype is None or r["qtype"] == qtype])
+        acc = (lambda rows: float(np.mean([r["correct"] for r in sel(rows)])))
+        items.append({"label": label, "before": acc(ra["rows"]), "after": acc(rb["rows"]),
+                      "diff": d["diff"], "ci95": d["ci95"], "excludes_zero": d["excludes_zero"],
+                      "n": d["n"]})
+    return {"items": items, "missing": missing}

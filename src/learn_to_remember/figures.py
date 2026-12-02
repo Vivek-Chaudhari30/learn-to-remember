@@ -276,6 +276,59 @@ def fig_lookups(d: dict):
     return fig
 
 
+def fig_headline(d: dict):
+    """Paired accuracy change (trained - base) with 95% CI, one row per comparison."""
+    items = d["items"]
+    if not items:
+        return None
+    fig, ax = plt.subplots(figsize=(7.6, 0.62 * len(items) + 1.5))
+    ys = list(range(len(items)))[::-1]
+    for y, it in zip(ys, items):
+        v, lo, hi = 100 * it["diff"], 100 * it["ci95"][0], 100 * it["ci95"][1]
+        ax.barh(y, v, color=ORANGE if it["excludes_zero"] else MUTED, height=0.55)
+        ax.errorbar(v, y, xerr=[[v - lo], [hi - v]], color=INK2, lw=1.2, capsize=3)
+        ax.text(hi + 0.4, y, f"{v:+.1f} pts  ({100 * it['before']:.1f}% → "
+                f"{100 * it['after']:.1f}%)", va="center", fontsize=8.5, color=INK)
+    ax.axvline(0, color=INK2, lw=0.8)
+    ax.set_yticks(ys, [it["label"] for it in items])
+    ax.grid(axis="x", color=GRID, lw=0.6)
+    ax.grid(axis="y", visible=False)
+    lo_all = min(100 * it["ci95"][0] for it in items)
+    hi_all = max(100 * it["ci95"][1] for it in items)
+    ax.set_xlim(min(-2.0, lo_all - 1), hi_all + 10.5)
+    ax.set_xlabel("accuracy change after GRPO training, points (paired, 95% CI)")
+    ax.set_title("What GRPO training improved (trained λ=0.2 − base Qwen3-1.7B)", loc="left")
+    _footnote(fig, d["missing"], "Orange: CI excludes 0. Grey: CI touches 0 (not shown).")
+    fig.tight_layout(rect=(0, 0.06, 1, 1))
+    return fig
+
+
+def fig_train_accuracy(curves: dict | None, run: str):
+    """Training-batch fraction correct and reward for one run, per step + trailing mean."""
+    if not curves or not curves["series"]:
+        return None
+    ser, steps = curves["series"], curves["step"]
+    keys = [k for k in ("frac_correct", "reward_mean") if k in ser]
+    if not keys:
+        return None
+    fig, axes = plt.subplots(1, len(keys), figsize=(4.4 * len(keys), 3.3), squeeze=False)
+    for ax, key in zip(axes[0], keys):
+        s = ser[key]
+        xs = [x for x, v in zip(steps, s["raw"]) if v is not None]
+        ax.plot(xs, [v for v in s["raw"] if v is not None], color=ORANGE, lw=0.8, alpha=0.35)
+        ax.plot(steps, s["smooth"], color=ORANGE, lw=2.2)
+        ax.set_title(s["label"], fontsize=9.5, loc="left")
+        ax.set_xlabel("training step")
+        if key in RATE_KEYS:
+            ax.set_ylim(-0.02, 1.02)
+    fig.suptitle(f"Main training run ({run}): training batches, steps {steps[0]}–{steps[-1]}",
+                 x=0.01, ha="left", fontweight="bold")
+    _footnote(fig, [], "Faint: per step (8 questions × 8 samples). Solid: trailing mean over "
+                       f"{curves['window']} steps. Held-out eval accuracy is in the figure above.")
+    fig.tight_layout(rect=(0, 0.07, 1, 0.95))
+    return fig
+
+
 # --------------------------------------------------------------------------- #
 # Everything
 # --------------------------------------------------------------------------- #
@@ -287,6 +340,8 @@ def make_all(spec: dict, root: str, out_dir: str, *, dpi: int = 150) -> dict:
     figs = {f"train_{run}": (lambda c=c, run=run: fig_train(c, run))
             for run, c in train.items()}
     figs.update({
+        "headline_improvement": lambda: fig_headline(an.headline_data(runs)),
+        "train_main_accuracy": lambda: fig_train_accuracy(train.get("notes_l0.2"), "notes_l0.2"),
         "train_lambda_sweep": lambda: fig_lambda_curves(train),
         "rq1_notes_x_training": lambda: fig_rq1(an.rq1_data(runs)),
         "rq2_cost_tradeoff": lambda: fig_rq2(an.rq2_data(runs)),

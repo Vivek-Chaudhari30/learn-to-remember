@@ -26,6 +26,16 @@ Can a small model learn, from reward alone, *how to use* a notes index: look up 
 
 **Short answer: partly.** GRPO training made the model more accurate (+5 points with notes, +3 without), mostly by getting much better at multi-step questions. It did not learn to use the notes *better than the raw files*, the cost penalty did not cut reading, and transfer to the unseen company is only suggestive.
 
+### What training improved (GPU run, RTX A6000)
+
+![What GRPO training improved](figures/headline_improvement.png)
+
+Each bar is the paired change in eval accuracy, trained model minus the untrained Qwen3-1.7B, on the same questions (company A: 293, company B: 300). Orange bars have a 95% CI that excludes 0. The biggest gain is on multihop questions, which nearly doubled. On the unseen company B the gain points the same way, but its CI touches 0.
+
+![Main training run](figures/train_main_accuracy.png)
+
+The main run (notes v3, λ = 0.2) over its 200 steps. These are the training batches, so they are noisy. Fraction correct rose from 0.22 over the first 10 steps to 0.36 over the last 20; held-out accuracy went from 34.5% to 39.6%. Every other run's curves are in [`figures/`](figures/INDEX.md).
+
 How to read the numbers: every number is greedy decoding on the full eval sets (company A: 293 questions, company B: 300), with 95% bootstrap CIs over questions. Comparisons between runs are paired on the same questions, with a bootstrap CI on the difference and an exact McNemar p for accuracy. A difference counts only when its CI excludes 0. "Points" are accuracy percentage points.
 
 | | Question | Hypothesis (spec) | Result | Supported? |
